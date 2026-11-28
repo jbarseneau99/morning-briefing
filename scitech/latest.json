@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated_at": "2026-11-28T12:19:54-0500",
+ "updated_at": "2026-11-28T13:22:54-0500",
  "built_at": "2026-11-28T05:24:26-0500",
  "stories": [
   {
@@ -1783,6 +1783,20 @@
   },
   {
    "n": 128,
+   "title": "The Reason NVIDIA's First GPU Was So Iconic - Engadget",
+   "desc": "NVIDIA's first GPU was the start of a major graphics card revolution.",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+   "dt": "Nov 28",
+   "img": "18c0bc2dcb.jpg",
+   "id": "u18c0bc2dcb",
+   "added_at": "2026-11-28T13:22:54-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 129,
    "title": "IQM and QAI team up to bring quantum computing to Korean data centers",
    "desc": "IQM and QAI partner to deploy a 54-qubit quantum computer in Seoul, bringing quantum computing to commercial AI data center infrastructure.",
    "src": "eeNews Europe",
@@ -1796,7 +1810,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 129,
+   "n": 130,
    "title": "New research establishes fundamental complexity limit for quantum circuit optimization",
    "desc": "Quantum circuit optimization is an important research area, as the computational resources required to execute quantum algorithms remain a major challenge.",
    "src": "Phys.org",
@@ -1810,7 +1824,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 130,
+   "n": 131,
    "title": "Quantum computer scaling advances",
    "desc": "Quantum computer firms IBM, PsiQuantum and Quantinuum are pushing hard to deliver scalable systems over the next few years.",
    "src": "eeNews Europe",
@@ -1824,7 +1838,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 131,
+   "n": 132,
    "title": "Quantum: 'Five years, that's all we got…'",
    "desc": "Futuristic computing had a major presence in Chicago supercomputer show this year",
    "src": "The Register",
@@ -1838,7 +1852,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 132,
+   "n": 133,
    "title": "Guest Post: The Encryption Upgrade Needs a Backup Plan",
    "desc": "Guest Post By Companies preparing for quantum computers may have to confront a threat that requires no quantum computer at all.",
    "src": "The Quantum Insider",
@@ -1852,7 +1866,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 133,
+   "n": 134,
    "title": "Quantum computing 101: from Schrödinger’s cat to qubits",
    "desc": "What is a qubit, why do quantum computers need to be colder than outer space, and what will they really be able to do? A plain-English guide to quantum computing, from Schrödinger’s cat to post-quantum cryptography.",
    "src": "Thequantuminsider",
