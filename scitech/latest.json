@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T16:15:37-0500",
+ "updated_at": "2026-11-29T17:21:37-0500",
  "built_at": "2026-11-29T05:35:00-0500",
  "stories": [
   {
@@ -1237,6 +1237,20 @@
   },
   {
    "n": 89,
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "desc": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
+   "src": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "dt": "Nov 29",
+   "img": "5e8e56494b.jpg",
+   "id": "u5e8e56494b",
+   "added_at": "2026-11-29T17:21:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 90,
    "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
    "desc": "There’s something undeniably fun about a little moped-style electric bike. Maybe it’s the chunky tires, the long bench seat, or the way they look like miniature motorcycles while still offering the practicality of an electric bicycle. Whatever the reason, these little rides have become increasingly ",
    "src": "Electrek",
@@ -1250,7 +1264,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 90,
+   "n": 91,
    "title": "Solar System Planet and Dwarf Planet Estimates – NextBigFuture.com",
    "desc": "How complete is our list of planet and dwarf planets in the solar system ? There are the 8 known Mercury or Larger planets. Over 900 km to Mercury size is nearly complete out to about 100 AU, except for the Milky Way band. 2026 ED138 shows that gap is real. There should be about ... Read more",
    "src": "Nextbigfuture",
@@ -1264,7 +1278,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "5 charging mistakes that could ruin your phone's battery life - Engadget",
    "desc": "Avoid these habits to get the most out of your phone's battery.",
    "src": "Engadget",
@@ -1278,7 +1292,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo — for 40% off, you get a 120 Hz IPS display, aluminum shell, and 21-hour batte",
    "desc": "Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99",
    "src": "Tomshardware",
@@ -1292,7 +1306,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
    "desc": "The luddites like to question the capabilities of EVs in emergency situations, but gas cars aren’t immune to disaster, either. Panic-buying can wipe out local fuel supplies in hours, and when the power goes down, gas pumps go down right along with it. That knowledge begs the question: what’s the mos",
    "src": "Electrek",
@@ -1306,7 +1320,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 94,
+   "n": 95,
    "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
    "desc": "Between increasingly extreme weather , rising electricity demands, and the rapid expansion of data centers, energy independence is starting to look less like a talking point for doomsday preppers and more like sound planning. That shift in thinking is driving more homeowners than ever towards solar-",
    "src": "Electrek",
@@ -1320,7 +1334,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 95,
+   "n": 96,
    "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
    "desc": "Offering less than 35 miles of range and a 40 mph top speed from its 9.5 kW electric motor and 4.3 kWh lead-acid battery pack, the Volvo Elbil made was a far cry from the company’s cutting-edge EX60 – but when it made its debut in November 1976? The Elbil concept was the start of something much bigg",
    "src": "Electrek",
@@ -1334,7 +1348,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 96,
+   "n": 97,
    "title": "When batteries fail, can data centers contain the fire?",
    "desc": "What a full-scale UPS battery fire test reveals about propagation, heat exposure, and re-ignition",
    "src": "Data Center Dynamics",
@@ -1348,7 +1362,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 97,
+   "n": 98,
    "title": "AI data centers are moving into downtown skyscrapers — developers propose 11- to 13-story urban towers despite heavy floor retrofits and ele",
    "desc": "Putting data centers in skyscrapers looks like a good idea, but they come with more challenges and constraints compared to what sprawling sites face.",
    "src": "Tomshardware",
@@ -1362,7 +1376,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 98,
+   "n": 99,
    "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
    "desc": "I’ve tested a lot of weird and wonderful cycling accessories over the years . Some are genuinely useful innovations, while others are solutions desperately searching for a problem. When I first heard about TriEye sunglasses, which feature tiny integrated rearview mirrors that let cyclists see what’s",
    "src": "Electrek",
@@ -1376,7 +1390,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 99,
+   "n": 100,
    "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller — uses PWM tricks and SRAM caching for a 24x speed boost, outputs Rick Astley",
    "desc": "Low-level hardware enthusiast creates the tiniest USB GPU with 20 cents of components — \"high-res\" text and low-rest graphics with little more than a microcontroller",
    "src": "Tomshardware",
@@ -1390,7 +1404,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 100,
+   "n": 101,
    "title": "Are Intel Arc GPUs still worth buying in 2026? - Engadget",
    "desc": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
    "src": "Engadget",
@@ -1404,7 +1418,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 101,
+   "n": 102,
    "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops — Gigabyte China allegedly told investigators it fired the e",
    "desc": "An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display.",
    "src": "Tomshardware",
@@ -1418,7 +1432,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 102,
+   "n": 103,
    "title": "Prompt Engineering for Odysseus",
    "desc": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers t",
    "src": "IEEE Spectrum",
@@ -1432,7 +1446,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 103,
+   "n": 104,
    "title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’ — alarm came too late to save the GPU",
    "desc": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
    "src": "Tomshardware",

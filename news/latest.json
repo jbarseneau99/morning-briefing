@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T16:15:37-0500",
+ "updated_at": "2026-11-29T17:21:37-0500",
  "built_at": "2026-11-29T05:35:00-0500",
  "stories": [
   {
@@ -865,6 +865,38 @@
    "region": "Latin America",
    "topic": "Society & justice",
    "cat": "Latin America",
+   "sub": ""
+  },
+  {
+   "n": 55,
+   "title": "France beat Springboks to win Nations Championship in all-time classic",
+   "desc": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
+   "dt": "Nov 29",
+   "img": "88b5df2f74.jpg",
+   "id": "u88b5df2f74",
+   "added_at": "2026-11-29T17:21:37-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Society & justice",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 56,
+   "title": "Egypt football fans pay tribute to victims of road tragedy",
+   "desc": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+   "dt": "Nov 29",
+   "img": "c985d5dc43.jpg",
+   "id": "uc985d5dc43",
+   "added_at": "2026-11-29T17:21:37-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Society & justice",
+   "cat": "Africa",
    "sub": ""
   }
  ]
