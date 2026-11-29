@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated_at": "2026-11-28T19:15:57-0500",
+ "updated_at": "2026-11-28T20:18:34-0500",
  "built_at": "2026-11-28T05:24:26-0500",
  "stories": [
   {
@@ -977,6 +977,38 @@
    "region": "Latin America",
    "topic": "Society & justice",
    "cat": "Latin America",
+   "sub": ""
+  },
+  {
+   "n": 62,
+   "title": "Edwin Sifuna: Can Kenya’s rising political star turn popularity into a presidential bid?",
+   "desc": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+   "dt": "Nov 28",
+   "img": "01d6a18d87.jpg",
+   "id": "u01d6a18d87",
+   "added_at": "2026-11-28T20:18:34-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Politics & elections",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 63,
+   "title": "Can the US regain influence in the Sahel?",
+   "desc": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+   "dt": "Nov 28",
+   "img": "e598cdefd9.jpg",
+   "id": "ue598cdefd9",
+   "added_at": "2026-11-28T20:18:34-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Geopolitics & conflict",
+   "cat": "Africa",
    "sub": ""
   }
  ]
