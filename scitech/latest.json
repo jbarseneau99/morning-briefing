@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T09:17:55-0500",
+ "updated_at": "2026-11-29T10:15:40-0500",
  "built_at": "2026-11-29T05:35:00-0500",
  "stories": [
   {
@@ -1385,6 +1385,20 @@
    "img": "7c0a91ae84.jpg",
    "id": "u7c0a91ae84",
    "added_at": "2026-11-29T09:17:55-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 100,
+   "title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’ — alarm came too late to save the GPU",
+   "desc": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+   "dt": "Nov 29",
+   "img": "89c9727bf7.jpg",
+   "id": "u89c9727bf7",
+   "added_at": "2026-11-29T10:15:40-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
