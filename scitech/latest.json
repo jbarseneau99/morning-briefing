@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T08:15:07-0500",
+ "updated_at": "2026-11-29T09:17:55-0500",
  "built_at": "2026-11-29T05:35:00-0500",
  "stories": [
   {
@@ -537,6 +537,20 @@
   },
   {
    "n": 39,
+   "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+   "desc": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+   "src": "Marketwatch",
+   "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+   "dt": "Nov 29",
+   "img": "231eb5d336.jpg",
+   "id": "u231eb5d336",
+   "added_at": "2026-11-29T09:17:55-0500",
+   "new": true,
+   "cat": "Investments and deals",
+   "sub": "Public markets & IPOs"
+  },
+  {
+   "n": 40,
    "title": "Google halts 'illegal construction' of Belgian AI data centre",
    "desc": "The legal row comes as global backlash against data centres grows over environmental concerns.",
    "src": "BBC",
@@ -550,7 +564,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 40,
+   "n": 41,
    "title": "Trump says US regulator plans to mandate use of ‘super intelligence’ term",
    "desc": "Trump says SEC plans to mandate use of ‘super intelligence’ term in place of AI in official and corporate communications.",
    "src": "The Straits Times",
@@ -564,7 +578,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 41,
+   "n": 42,
    "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
    "desc": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process.",
    "src": "Phys.org",
@@ -578,7 +592,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 42,
+   "n": 43,
    "title": "Exploding Microscopic Black Holes Warmed Young Universe",
    "desc": "A study suggests evaporating primordial micro black holes could have heated gas in the early universe.",
    "src": "Universe Today",
@@ -592,7 +606,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 43,
+   "n": 44,
    "title": "New Model Suggests Earth-Class Planet Lurks Beyond Pluto",
    "desc": "A new model argues an Earth-mass planet could lurk in the outer solar system beyond Pluto.",
    "src": "Universe Today",
@@ -606,7 +620,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 44,
+   "n": 45,
    "title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
    "desc": "The dust particles contain mineralogy that has been altered by water containing heavy isotopes of oxygen.",
    "src": "Space.com",
@@ -620,7 +634,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 45,
+   "n": 46,
    "title": "The Outer Solar System May Have Provided Earth's \"Core Carbon\"",
    "desc": "A research team that includes Yale cosmochemist Damanveer Grewal makes the first observational estimate of the isotopic composition of carbon in Earth’s core.",
    "src": "Universe Today",
@@ -634,7 +648,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 46,
+   "n": 47,
    "title": "NASA’s Giant Pressure Cooker Reveals How Venus Hides Clues to Its Potential Watery Past",
    "desc": "NASA lab experiments simulating Venus's surface show how minerals could hide evidence of past water.",
    "src": "Universe Today",
@@ -648,7 +662,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 47,
+   "n": 48,
    "title": "Leith Hill's hidden stone that helped Darwin study earthworms",
    "desc": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
    "src": "BBC",
@@ -662,7 +676,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 48,
+   "n": 49,
    "title": "Amateur astronomers and AI spot a potential dwarf planet",
    "desc": "A software engineer and his colleagues used large language models to find what could be a hidden world",
    "src": "Scientific American",
@@ -676,7 +690,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 49,
+   "n": 50,
    "title": "NASA flattened half of asteroid Dimorphos and left a 'big surprise' behind, new images reveal",
    "desc": "Debut images from ESA's Hera mission show a stadium-size crater and hundreds of new boulders in orbit around asteroid Dimorphos, which NASA attacked with its DART spacecraft in 2022.",
    "src": "Live Science",
@@ -690,7 +704,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 50,
+   "n": 51,
    "title": "Why does holding a magnet near a candle make the flame move?",
    "desc": "How can a magnet influence a flame? It's less to do with chemistry and more the surrounding air.",
    "src": "Live Science",
@@ -704,7 +718,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 51,
+   "n": 52,
    "title": "Plant-inspired adhesive joins tiny blood vessels without stitches",
    "desc": "Sewing together a blood vessel just a millimeter wide is delicate work. The connection must withstand each pulse while limiting damage to the vessel's inner lining.",
    "src": "Phys.org",
@@ -718,7 +732,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 52,
+   "n": 53,
    "title": "Why damaged nerves struggle to heal may come down to a single protein",
    "desc": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers.",
    "src": "ScienceDaily",
@@ -732,7 +746,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 53,
+   "n": 54,
    "title": "Brain scans reveal that autistic brains are far more diverse than expected",
    "desc": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism.",
    "src": "ScienceDaily",
@@ -746,7 +760,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 54,
+   "n": 55,
    "title": "Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests",
    "desc": "People may have been getting high off cannabis earlier than previously thought—at least 2,800 years ago, a new study suggests.",
    "src": "Phys.org",
@@ -760,7 +774,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
    "desc": "Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave.",
    "src": "Phys.org",
@@ -774,7 +788,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "Hair dye that turns your head into a brain-computer interface",
    "desc": "eHAIR coats strands in conductive polymers to amplify EEG signals without gels.",
    "src": "Tom's Hardware",
@@ -788,7 +802,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Former Philippines president Rodrigo Duterte's murder trial re-opens memories of violent drug war",
    "desc": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
    "src": "BBC",
@@ -802,7 +816,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "Who are Philippine ex-president Duterte’s alleged drug war ‘co-perpetrators’?",
    "desc": "The court named eight men, who were all key officials during the 2016-2022 Duterte presidency.",
    "src": "The Straits Times",
@@ -816,7 +830,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "No mercy for those using Malaysian military assets for drug trafficking: PM Anwar",
    "desc": "Anwar's statement comes after drugs were found at Subang Air Base before they were to be loaded onto an aircraft.",
    "src": "The Straits Times",
@@ -830,7 +844,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
    "desc": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
    "src": "Spaceflightnow",
@@ -844,7 +858,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
    "desc": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago.",
    "src": "ScienceDaily",
@@ -858,7 +872,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "Why squeezing a rock can pull it apart",
    "desc": "When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together.",
    "src": "Phys.org",
@@ -872,7 +886,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 63,
+   "n": 64,
    "title": "Watch: Flight aborts landing at LAX due to earthquake",
    "desc": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
    "src": "BBC",
@@ -886,7 +900,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 64,
+   "n": 65,
    "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
    "desc": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city's airport.The quake was centered off the coast of Manhattan Beach, a city near Los Angeles, the US Geological Survey reported",
    "src": "France 24",
@@ -900,7 +914,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 65,
+   "n": 66,
    "title": "How a fungus that survived Chernobyl could help trap and destroy toxic chemicals",
    "desc": "This fungus species is particularly resistant to radiation",
    "src": "Scientific American",
@@ -914,7 +928,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 66,
+   "n": 67,
    "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
    "desc": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized.",
    "src": "Phys.org",
@@ -928,7 +942,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 67,
+   "n": 68,
    "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
    "desc": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027.",
    "src": "Tom's Hardware",
@@ -942,7 +956,7 @@
    "sub": "Space"
   },
   {
-   "n": 68,
+   "n": 69,
    "title": "Iran reportedly used Starlink in military operations against U.S.",
    "desc": "Iran reportedly used Starlink terminals in operations against US forces early in the war; SpaceX later imposed new restrictions.",
    "src": "TechCrunch",
@@ -956,7 +970,7 @@
    "sub": "Space"
   },
   {
-   "n": 69,
+   "n": 70,
    "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
    "desc": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
    "src": "Spaceflight Now",
@@ -970,7 +984,7 @@
    "sub": "Space"
   },
   {
-   "n": 70,
+   "n": 71,
    "title": "SpaceX scrubs launch for U.S. Space Force’s data network",
    "desc": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force.",
    "src": "Spaceflight Now",
@@ -984,7 +998,7 @@
    "sub": "Space"
   },
   {
-   "n": 71,
+   "n": 72,
    "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
    "desc": "A SpaceX Falcon 9 is set to loft Northrop Grumman's enlarged Cygnus XL cargo craft to the ISS on Nov. 29.",
    "src": "NASASpaceflight",
@@ -998,7 +1012,7 @@
    "sub": "Space"
   },
   {
-   "n": 72,
+   "n": 73,
    "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
    "desc": "Aerogels made from regolith and recycled paper could help keep astronauts safe from the moon's harsh climate.",
    "src": "Space.com",
@@ -1012,7 +1026,7 @@
    "sub": "Space"
   },
   {
-   "n": 73,
+   "n": 74,
    "title": "AI data centers in space: Millions of satellites and so many unknowns",
    "desc": "SpaceX is seeking approval to launch a million satellites into orbit to build AI data centers in space. Experts are skeptical, citing many unanswered questions. At the top of the list: Who owns the sky?",
    "src": "DW",
@@ -1026,7 +1040,7 @@
    "sub": "Space"
   },
   {
-   "n": 74,
+   "n": 75,
    "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
    "desc": "A SpaceX Falcon 9 rocket will launch Northrop Grumman's robotic Cygnus XL to the International Space Station today (Nov. 29), and you can watch the action live.",
    "src": "Space.com",
@@ -1040,7 +1054,7 @@
    "sub": "Space"
   },
   {
-   "n": 75,
+   "n": 76,
    "title": "Our best budget Celestron telescope is now $75 off",
    "desc": "Our expert thinks the Celestron StarSense Explorer DX 130AZ is the best budget telescope for galaxies, star clusters and other cosmic wonders. Now it's even cheaper with this Black Friday deal.",
    "src": "Space.com",
@@ -1054,7 +1068,7 @@
    "sub": "Space"
   },
   {
-   "n": 76,
+   "n": 77,
    "title": "Can Orbital AI Data Centers Ever Beat Earth on Price?",
    "desc": "Over the past few days we’ve been covering a series of papers by Dr. Slava Turyshev, a physicist at NASA’s Jet Propulsion Laboratory, about the realities of orbital data centers. After looking at the launch feasibility, replacement cost, and possibility of powering them via nuclear reactors, a final",
    "src": "Universetoday",
@@ -1068,7 +1082,7 @@
    "sub": "Space"
   },
   {
-   "n": 77,
+   "n": 78,
    "title": "Google DeepMind chief says recent leap in AI capabilities comes from self-improvement",
    "desc": "Koray Kavukcuoglu credits recursive self-improvement for the capability jump behind four recent Gemini models.",
    "src": "Financial Times",
@@ -1082,7 +1096,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 78,
+   "n": 79,
    "title": "Samsung gears up to debut its first humanoid robot",
    "desc": "Samsung showed a prototype focused on full-body control to its board last week and plans to unveil it at CES in January.",
    "src": "Reuters",
@@ -1096,7 +1110,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 79,
+   "n": 80,
    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
    "desc": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
    "src": "TechCrunch",
@@ -1110,7 +1124,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 80,
+   "n": 81,
    "title": "Code-driven AI illustrations from frontier LLMs beat image models for usefulness",
    "desc": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …",
    "src": "Simon Willison's Weblog",
@@ -1124,7 +1138,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 81,
+   "n": 82,
    "title": "New agent framework facilitates biological database retrieval and integration",
    "desc": "Biological research questions often span multiple bioinformatics databases, which differ in data structures, access interfaces and coverage.",
    "src": "Phys.org",
@@ -1138,7 +1152,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 82,
+   "n": 83,
    "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
    "desc": "The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
    "src": "The New York Times",
@@ -1152,7 +1166,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 83,
+   "n": 84,
    "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the mo",
    "desc": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs — Artificial intelligence is helping to drill wells faster and replacing workers in some of the most dan",
    "src": "Techmeme",
@@ -1166,7 +1180,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 84,
+   "n": 85,
    "title": "China’s ageing villages play host to AI talent hubs",
    "desc": "China’s local authorities are rebranding sparsely populated localities as AI talent hubs.",
    "src": "The Straits Times",
@@ -1180,7 +1194,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 85,
+   "n": 86,
    "title": "3D-printed molar clip turns silent mouth movements into AI prompts — InvisiSpeech hits 91.54% accuracy using OpenAI Whisper",
    "desc": "The InvisiSpeech is a silent speech recognition device that allows you to execute voice commands without anyone hearing them.",
    "src": "Tomshardware",
@@ -1194,7 +1208,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 86,
+   "n": 87,
    "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
    "desc": "There’s something undeniably fun about a little moped-style electric bike. Maybe it’s the chunky tires, the long bench seat, or the way they look like miniature motorcycles while still offering the practicality of an electric bicycle. Whatever the reason, these little rides have become increasingly ",
    "src": "Electrek",
@@ -1208,7 +1222,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 87,
+   "n": 88,
    "title": "Solar System Planet and Dwarf Planet Estimates – NextBigFuture.com",
    "desc": "How complete is our list of planet and dwarf planets in the solar system ? There are the 8 known Mercury or Larger planets. Over 900 km to Mercury size is nearly complete out to about 100 AU, except for the Milky Way band. 2026 ED138 shows that gap is real. There should be about ... Read more",
    "src": "Nextbigfuture",
@@ -1222,7 +1236,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 88,
+   "n": 89,
    "title": "5 charging mistakes that could ruin your phone's battery life - Engadget",
    "desc": "Avoid these habits to get the most out of your phone's battery.",
    "src": "Engadget",
@@ -1236,7 +1250,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 89,
+   "n": 90,
    "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo — for 40% off, you get a 120 Hz IPS display, aluminum shell, and 21-hour batte",
    "desc": "Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99",
    "src": "Tomshardware",
@@ -1250,7 +1264,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 90,
+   "n": 91,
    "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
    "desc": "The luddites like to question the capabilities of EVs in emergency situations, but gas cars aren’t immune to disaster, either. Panic-buying can wipe out local fuel supplies in hours, and when the power goes down, gas pumps go down right along with it. That knowledge begs the question: what’s the mos",
    "src": "Electrek",
@@ -1264,7 +1278,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
    "desc": "Between increasingly extreme weather , rising electricity demands, and the rapid expansion of data centers, energy independence is starting to look less like a talking point for doomsday preppers and more like sound planning. That shift in thinking is driving more homeowners than ever towards solar-",
    "src": "Electrek",
@@ -1278,7 +1292,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
    "desc": "Offering less than 35 miles of range and a 40 mph top speed from its 9.5 kW electric motor and 4.3 kWh lead-acid battery pack, the Volvo Elbil made was a far cry from the company’s cutting-edge EX60 – but when it made its debut in November 1976? The Elbil concept was the start of something much bigg",
    "src": "Electrek",
@@ -1292,7 +1306,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "When batteries fail, can data centers contain the fire?",
    "desc": "What a full-scale UPS battery fire test reveals about propagation, heat exposure, and re-ignition",
    "src": "Data Center Dynamics",
@@ -1306,7 +1320,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 94,
+   "n": 95,
    "title": "AI data centers are moving into downtown skyscrapers — developers propose 11- to 13-story urban towers despite heavy floor retrofits and ele",
    "desc": "Putting data centers in skyscrapers looks like a good idea, but they come with more challenges and constraints compared to what sprawling sites face.",
    "src": "Tomshardware",
@@ -1320,7 +1334,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 95,
+   "n": 96,
    "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller — uses PWM tricks and SRAM caching for a 24x speed boost, outputs Rick Astley",
    "desc": "Low-level hardware enthusiast creates the tiniest USB GPU with 20 cents of components — \"high-res\" text and low-rest graphics with little more than a microcontroller",
    "src": "Tomshardware",
@@ -1334,7 +1348,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 96,
+   "n": 97,
    "title": "Are Intel Arc GPUs still worth buying in 2026? - Engadget",
    "desc": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
    "src": "Engadget",
@@ -1348,7 +1362,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 97,
+   "n": 98,
    "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops — Gigabyte China allegedly told investigators it fired the e",
    "desc": "An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display.",
    "src": "Tomshardware",
@@ -1357,6 +1371,20 @@
    "img": "0856e3ef6d.jpg",
    "id": "u0856e3ef6d",
    "added_at": "2026-11-29T08:15:07-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 99,
+   "title": "Prompt Engineering for Odysseus",
+   "desc": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers t",
+   "src": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+   "dt": "Nov 28",
+   "img": "7c0a91ae84.jpg",
+   "id": "u7c0a91ae84",
+   "added_at": "2026-11-29T09:17:55-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
