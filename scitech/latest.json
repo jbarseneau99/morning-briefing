@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "updated_at": "2026-11-30T14:24:41-0500",
+ "updated_at": "2026-11-30T15:24:21-0500",
  "built_at": "2026-11-30T05:33:00-0500",
  "stories": [
   {
@@ -1489,6 +1489,20 @@
   },
   {
    "n": 107,
+   "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+   "desc": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
+   "src": "The New York Times",
+   "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+   "dt": "Nov 30",
+   "img": "",
+   "id": "u674a160b6e",
+   "added_at": "2026-11-30T15:24:21-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 108,
    "title": "Can Taiwan's nuclear vote keep up with AI-driven power demand?",
    "desc": "The November referendum gives Taiwan's government a mandate to change energy policy. Getting nuclear electricity back onto the grid will take safety reviews, new operating licenses, and time.",
    "src": "DigiTimes",
@@ -1502,7 +1516,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 108,
+   "n": 109,
    "title": "SpaceX Colossus 2 Gets Another Gigawatt from TVA",
    "desc": "SpaceX gets a gigawatt of power from Tennessee. This is enough to power two minihard data centers. 440,000 to 500,000 Blackwell GPUs. Enough for $50-60 billion per year of leased AI compute.",
    "src": "NextBigFuture",
@@ -1516,7 +1530,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 109,
+   "n": 110,
    "title": "Why put datacenters in space when you could microwave a hole in the ground?",
    "desc": "Quaise's bid to tap Earth's deep heat could give Musk's orbital ambitions some unwelcome competition",
    "src": "The Register",
@@ -1530,7 +1544,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 110,
+   "n": 111,
    "title": "In sunny Indonesia, a power struggle over solar energy exports risks hurting investors",
    "desc": "Supplier of floating solar components says neither the export plan nor the home market gives investors any certainty.",
    "src": "The Straits Times",
@@ -1544,7 +1558,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 111,
+   "n": 112,
    "title": "VoltaSphere plans US manufacturing as non-China battery demand rises",
    "desc": "The US drone industry is accelerating efforts to build a non-China supply chain, making battery components in propulsion systems a key entry point for Taiwan suppliers.",
    "src": "DigiTimes",
@@ -1558,7 +1572,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 112,
+   "n": 113,
    "title": "Are We Closer Than We Think to World War III?",
    "desc": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.",
    "src": "The New York Times",
@@ -1572,7 +1586,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 113,
+   "n": 114,
    "title": "Taiwan votes in favour of return to nuclear energy",
    "desc": "Taiwanese voters have backed the use of nuclear power and for an end to the government's nuclear phase-out policy, preliminary results of a national referendum indicate.",
    "src": "World Nuclear News",
@@ -1586,7 +1600,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 114,
+   "n": 115,
    "title": "Amazon's giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
    "desc": "The official 2026 Amazon Cyber Monday main event is now live ! This is it, the final 24-hours of the biggest deal season of the year has arrived and the clock starts ticking now. With AirPods Pro 3 now live again at a wild $100 off , crazy $400 price drops on M5 MacBook Air , the now even lower deal",
    "src": "9To5Toys",
@@ -1600,7 +1614,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 115,
+   "n": 116,
    "title": "Could this leaked body-on-frame 4x4 PHEV preview the next Nissan Xterra?",
    "desc": "High fuel prices and the success of Nissan’s latest, EV-first plug-in hybrid Rogue are driving the automaker to a bit of a renaissance, and its US dealers are clamoring for a new, rugged off-roader. Now, the Chinese government may have given us our first glimpse of what a reborn Xterra PHEV could lo",
    "src": "Electrek",
@@ -1614,7 +1628,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 116,
+   "n": 117,
    "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
    "desc": "For the past few weeks, we’ve been asking Electrek readers what the majority Democrats of the incoming Congress should get to work doing about EVs, now that they have the numbers to push back against an administration that’s seemed determined to keep oil in the driver’s seat. After more than 2,500 r",
    "src": "Electrek",
@@ -1628,7 +1642,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 117,
+   "n": 118,
    "title": "Canon to re-enter ArF lithography market as semiconductor equipment demand rises",
    "desc": "Canon will reenter the argon fluoride (ArF) semiconductor lithography market in early December, when it begins accepting orders for the new FPA-6300AS6 system.",
    "src": "DigiTimes",
@@ -1642,7 +1656,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield",
    "desc": "This week's coverage (November 23 to November 29) highlights how AI-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments;",
    "src": "DigiTimes",
@@ -1656,7 +1670,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "What Taiwan Can Teach America About Building a Chip Industry",
    "desc": "As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can — and cannot — accomplish.",
    "src": "The New York Times",
@@ -1670,7 +1684,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "Lite-On targets premium AR glasses market with single-chip RGB microLED modules",
    "desc": "Augmented reality (AR) smart glasses are emerging as a key high-value application for microLED technology.",
    "src": "DigiTimes",
@@ -1684,7 +1698,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap",
    "desc": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it close the…",
    "src": "South China Morning Post",
@@ -1698,7 +1712,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "Are US AI chip curbs backfiring? China’s self-reliance push forecast to speed up",
    "desc": "Investors are piling back into Chinese chip stocks at a time when some Wall Street banks are betting that tighter technology curbs by the United States will speed up Beijing’s push for semiconductor self-reliance, rather than stall its ambitions. “China’s AI trade is not over, but the likely winners",
    "src": "South China Morning Post",
@@ -1712,7 +1726,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 123,
+   "n": 124,
    "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
    "desc": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum . Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics software and pulled out the top 25 perc",
    "src": "IEEE Spectrum",
@@ -1726,7 +1740,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "Samsung to reveal 500-plus-layer NAND with 1.5Tb per die in February — 50% more capacity per chip and 21% faster I/O than its 400-plus-layer",
    "desc": "Samsung will present a 500-plus-layer, 1.5Tb TLC 3D NAND die at ISSCC 2027 with 42 Gb/mm² density and 6.8 Gb/s per-pin I/O.",
    "src": "Tomshardware",
@@ -1740,7 +1754,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "We're making a second buy in our other chip stock",
    "desc": "We made the move now that we're no longer restricted from trading the stock.",
    "src": "CNBC",
@@ -1754,7 +1768,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 126,
+   "n": 127,
    "title": "Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at",
    "desc": "Ina Fried / Axios : Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation — A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another star",
    "src": "Techmeme",
@@ -1768,7 +1782,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 127,
+   "n": 128,
    "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
    "desc": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks.",
    "src": "Phys.org",
@@ -1782,7 +1796,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 128,
+   "n": 129,
    "title": "French National Quantum Update: November 2026",
    "desc": "Executive Summary France’s quantum sector made several steps to move plans forward for larger quantum computers in November, with Alice & Bob raising its target for error-corrected qubits and a government-backed consortium taking…",
    "src": "The Quantum Insider",
@@ -1796,7 +1810,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 129,
+   "n": 130,
    "title": "Canada wants to be a quantum computing powerhouse. First, it must secure the materials",
    "desc": "Super-fast machines may be a few years away from achieving their promise, but the chips and critical minerals that power them are in demand today",
    "src": "The Globe and Mail",
@@ -1810,7 +1824,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 130,
+   "n": 131,
    "title": "UK-based quantum error correction startup Riverlane raised a $140M Series D led by Planet First at a $1.2B+ valuation, taking its total fund",
    "desc": "Mike Wheatley / SiliconANGLE : UK-based quantum error correction startup Riverlane raised a $140M Series D led by Planet First at a $1.2B+ valuation, taking its total funding to $250M+ — Quantum computers are one of the few technologies with the potential to match the impact of artificial intelligen",
    "src": "Techmeme",
@@ -1824,7 +1838,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 131,
+   "n": 132,
    "title": "Riverlane Raises $140 Million in Series D Funding",
    "desc": "Insider Brief PRESS RELEASE — Riverlane, the global leader in quantum error correction (QEC) products and technology, today announced that it has raised $140 million in Series D funding from a consortium of leading investors and strategic technology partners. Following this transaction, Riverlane’s ",
    "src": "Thequantuminsider",
@@ -1838,7 +1852,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 132,
+   "n": 133,
    "title": "Anthropic Major Breakthrough in Codebreaking, RSA ? Lattices? Bitcoin – NextBigFuture.com",
    "desc": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop – convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists",
    "src": "Nextbigfuture",
@@ -1852,7 +1866,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 133,
+   "n": 134,
    "title": "Quantum X Labs Taps Odem to Manufacture Hardware for Neutral-Atom Quantum Computers - HPCwire",
    "desc": "TEL AVIV, Israel, Nov. 30, 2026 — Quantum X Labs, a quantum technology company developing quantum computing, quantum sensing, quantum error correction and quantum applications technologies, today announced that it has entered into a manufacturing and sales agreement with Odem, a company backed by Ke",
    "src": "HPCwire",
@@ -1866,7 +1880,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 134,
+   "n": 135,
    "title": "Riverlane Raises $140M Series D for Quantum Error Correction - HPCwire",
    "desc": "AMD Ventures and NVIDIA among investors CAMBRIDGE, England and COLLEGE PARK, Md., Nov. 30, 2026 — Riverlane today announced that it has raised $140 million in Series D funding from a consortium of leading investors and strategic technology partners. Following this transaction, Riverlane’s valuation ",
    "src": "HPCwire",
@@ -1880,7 +1894,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 135,
+   "n": 136,
    "title": "Mitsubishi Electric Develops FPGA-Based Control System for Neutral-Atom Quantum Computers - HPCwire",
    "desc": "Rapid measurement and control of large numbers of atoms expected to help scale quantum computers TOKYO, Nov. 30, 2026 – Mitsubishi Electric Corporation today announced that it has developed a quantum measurement and control system for neutral-atom quantum computers that can efficiently process large",
    "src": "HPCwire",
@@ -1894,7 +1908,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 136,
+   "n": 137,
    "title": "Diraq Finalizes $38M CHIPS R&D Award with US Department of Commerce - HPCwire",
    "desc": "The award accelerates R&D for the U.S. production of chips for Diraq’s fault-tolerant silicon quantum computers. Nov. 30, 2026 — Diraq has announced the finalization of an agreement with the United States Department of Commerce’s CHIPS Research and Development Office for up to $38 million in federal",
    "src": "HPCwire",
