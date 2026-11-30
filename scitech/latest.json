@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T18:18:47-0500",
+ "updated_at": "2026-11-29T19:15:48-0500",
  "built_at": "2026-11-29T05:35:00-0500",
  "stories": [
   {
@@ -1455,6 +1455,20 @@
    "img": "89c9727bf7.jpg",
    "id": "u89c9727bf7",
    "added_at": "2026-11-29T10:15:40-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 105,
+   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+   "desc": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+   "dt": "Nov 29",
+   "img": "c1d0af2314.jpg",
+   "id": "uc1d0af2314",
+   "added_at": "2026-11-29T19:15:48-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
