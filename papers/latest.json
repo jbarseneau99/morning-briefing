@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T21:21:48-0500",
+ "updated_at": "2026-11-29T22:22:42-0500",
  "built_at": "2026-11-29T05:35:00-0500",
  "stories": [
   {
@@ -885,6 +885,22 @@
   },
   {
    "n": 56,
+   "title": "RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction",
+   "desc": "Maintaining manufacturing machines is costly and hard to schedule: operators must reserve a maintenance window, procure replacement parts, and decide which machine to service first. Data-driven remaining-useful-life (RUL) estimation predicts when a machine wil",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2611.36076",
+   "dt": "Nov 26",
+   "img": "",
+   "id": "u073c3b34f8",
+   "added_at": "2026-11-29T22:22:42-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 57,
    "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
    "desc": "The artificial intelligence platform ORIDTP enabled de novo design of potent dual-target therapeutic peptides, generating candidate anti-obesity, antidiabetic and anticancer peptides with strong in vivo efficacy and…",
    "src": "Nature",
@@ -900,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Supramolecular protein block copolymers encode presynaptic active-zone nanolattices",
    "desc": "Presynaptic active-zone scaffold protein condensates form ordered nanoscale lattices through block-copolymer-like microphase separation.",
    "src": "Nature Nanotechnology",
@@ -916,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "Structural basis of RNA-guided DNA integration by type I CAST systems",
    "desc": "Structural analyses reveal the mechanism underlying RNA-guided DNA integration by type I CRISPR-associated transposases (CASTs) and provide a framework for developing CASTs into&nbsp;site-specific genome-editing tools.",
    "src": "Nature",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "Heterogeneity co-evolves with architecture to determine colon cancer outcome",
    "desc": "Architectural interfaces in colorectal cancer drive cell state diversification through mechanochemical reprogramming of stem cell identities.",
    "src": "Nature",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Membraneless barriers compartmentalize RNA surveillance",
    "desc": "Zhang et al. show that P granules broadly admit RNA, whereas Mutator foci selectively associate with RNAs destined for silencing through a charge-based mechanism.",
    "src": "Nature Cell Biology",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "EI24 inhibits CD8 T cell aging and age-related disorders through suppressing ER stress and mitochondrial dysfunction",
    "desc": "T cells have characteristics of aging in aged individuals. Here the authors show that reduction of etoposide-induced protein 2.4 (EI24) in T cells is associated with aging and frailty, and T cells lacking Ei24 show…",
    "src": "Nature Communications",
@@ -980,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "Learning from Natural Images Untangles Number Sense",
    "desc": "Numerical cognition is a simple yet fundamental ability that remains challenging for modern vision-language models.",
    "src": "arXiv",
@@ -996,7 +1012,7 @@
    "topic": ""
   },
   {
-   "n": 63,
+   "n": 64,
    "title": "Differential coupling drives Turing pattern formation in neural fields: a mechanism for Parkinson's disease and deep brain stimulation",
    "desc": "Deep brain stimulation (DBS) is an effective treatment for the motor symptoms of Parkinson's disease (PD), yet its mechanism of action remains incompletely understood.",
    "src": "arXiv",
@@ -1012,7 +1028,7 @@
    "topic": ""
   },
   {
-   "n": 64,
+   "n": 65,
    "title": "Family-Constrained Metamers Reveal Symmetric and Antisymmetric Organization of Visual Encoding Models",
    "desc": "Visual encoding models are typically compared by their neural-response prediction accuracy, which does not reveal whether image changes preserving one model's predicted responses also preserve another's. We examine this directional correspondence using family-",
    "src": "arXiv",
@@ -1028,7 +1044,7 @@
    "topic": ""
   },
   {
-   "n": 65,
+   "n": 66,
    "title": "Diagnosing source-nested label confounding in pooled biological data",
    "desc": "Scientific collections increasingly pool data from independent studies, giving machine learning far more samples than any single study provides. Pooling, however, introduces a hazard. Contributing studies differ in many experimental or observational factors, i",
    "src": "arXiv",
