@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T22:22:42-0500",
+ "updated_at": "2026-11-29T23:18:22-0500",
  "built_at": "2026-11-29T05:35:00-0500",
  "stories": [
   {
@@ -957,6 +957,20 @@
   },
   {
    "n": 69,
+   "title": "7.5-magnitude earthquake near Alaska’s Aleutian Islands triggers tsunami warning",
+   "desc": "The United States Geological Survey said the earthquake occurred at a depth of 31km.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/united-states/7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued",
+   "dt": "Nov 29",
+   "img": "cc3b77ce57.jpg",
+   "id": "ucc3b77ce57",
+   "added_at": "2026-11-29T23:18:22-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Earth & Climate"
+  },
+  {
+   "n": 70,
    "title": "How a fungus that survived Chernobyl could help trap and destroy toxic chemicals",
    "desc": "This fungus species is particularly resistant to radiation",
    "src": "Scientific American",
@@ -970,7 +984,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 70,
+   "n": 71,
    "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
    "desc": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized.",
    "src": "Phys.org",
@@ -984,7 +998,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 71,
+   "n": 72,
    "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
    "desc": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027.",
    "src": "Tom's Hardware",
@@ -998,7 +1012,7 @@
    "sub": "Space"
   },
   {
-   "n": 72,
+   "n": 73,
    "title": "Iran reportedly used Starlink in military operations against U.S.",
    "desc": "Iran reportedly used Starlink terminals in operations against US forces early in the war; SpaceX later imposed new restrictions.",
    "src": "TechCrunch",
@@ -1012,7 +1026,7 @@
    "sub": "Space"
   },
   {
-   "n": 73,
+   "n": 74,
    "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
    "desc": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
    "src": "Spaceflight Now",
@@ -1026,7 +1040,7 @@
    "sub": "Space"
   },
   {
-   "n": 74,
+   "n": 75,
    "title": "SpaceX scrubs launch for U.S. Space Force’s data network",
    "desc": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force.",
    "src": "Spaceflight Now",
@@ -1040,7 +1054,7 @@
    "sub": "Space"
   },
   {
-   "n": 75,
+   "n": 76,
    "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
    "desc": "A SpaceX Falcon 9 is set to loft Northrop Grumman's enlarged Cygnus XL cargo craft to the ISS on Nov. 29.",
    "src": "NASASpaceflight",
@@ -1054,7 +1068,7 @@
    "sub": "Space"
   },
   {
-   "n": 76,
+   "n": 77,
    "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
    "desc": "Aerogels made from regolith and recycled paper could help keep astronauts safe from the moon's harsh climate.",
    "src": "Space.com",
@@ -1068,7 +1082,7 @@
    "sub": "Space"
   },
   {
-   "n": 77,
+   "n": 78,
    "title": "AI data centers in space: Millions of satellites and so many unknowns",
    "desc": "SpaceX is seeking approval to launch a million satellites into orbit to build AI data centers in space. Experts are skeptical, citing many unanswered questions. At the top of the list: Who owns the sky?",
    "src": "DW",
@@ -1082,7 +1096,7 @@
    "sub": "Space"
   },
   {
-   "n": 78,
+   "n": 79,
    "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
    "desc": "A SpaceX Falcon 9 rocket will launch Northrop Grumman's robotic Cygnus XL to the International Space Station today (Nov. 29), and you can watch the action live.",
    "src": "Space.com",
@@ -1096,7 +1110,7 @@
    "sub": "Space"
   },
   {
-   "n": 79,
+   "n": 80,
    "title": "Our best budget Celestron telescope is now $75 off",
    "desc": "Our expert thinks the Celestron StarSense Explorer DX 130AZ is the best budget telescope for galaxies, star clusters and other cosmic wonders. Now it's even cheaper with this Black Friday deal.",
    "src": "Space.com",
@@ -1110,7 +1124,7 @@
    "sub": "Space"
   },
   {
-   "n": 80,
+   "n": 81,
    "title": "Can Orbital AI Data Centers Ever Beat Earth on Price?",
    "desc": "Over the past few days we’ve been covering a series of papers by Dr. Slava Turyshev, a physicist at NASA’s Jet Propulsion Laboratory, about the realities of orbital data centers. After looking at the launch feasibility, replacement cost, and possibility of powering them via nuclear reactors, a final",
    "src": "Universetoday",
@@ -1124,7 +1138,7 @@
    "sub": "Space"
   },
   {
-   "n": 81,
+   "n": 82,
    "title": "Google DeepMind chief says recent leap in AI capabilities comes from self-improvement",
    "desc": "Koray Kavukcuoglu credits recursive self-improvement for the capability jump behind four recent Gemini models.",
    "src": "Financial Times",
@@ -1138,7 +1152,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 82,
+   "n": 83,
    "title": "Samsung gears up to debut its first humanoid robot",
    "desc": "Samsung showed a prototype focused on full-body control to its board last week and plans to unveil it at CES in January.",
    "src": "Reuters",
@@ -1152,7 +1166,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 83,
+   "n": 84,
    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
    "desc": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
    "src": "TechCrunch",
@@ -1166,7 +1180,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 84,
+   "n": 85,
    "title": "Code-driven AI illustrations from frontier LLMs beat image models for usefulness",
    "desc": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …",
    "src": "Simon Willison's Weblog",
@@ -1180,7 +1194,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 85,
+   "n": 86,
    "title": "New agent framework facilitates biological database retrieval and integration",
    "desc": "Biological research questions often span multiple bioinformatics databases, which differ in data structures, access interfaces and coverage.",
    "src": "Phys.org",
@@ -1194,7 +1208,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 86,
+   "n": 87,
    "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
    "desc": "The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
    "src": "The New York Times",
@@ -1208,7 +1222,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 87,
+   "n": 88,
    "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the mo",
    "desc": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs — Artificial intelligence is helping to drill wells faster and replacing workers in some of the most dan",
    "src": "Techmeme",
@@ -1222,7 +1236,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 88,
+   "n": 89,
    "title": "China’s ageing villages play host to AI talent hubs",
    "desc": "China’s local authorities are rebranding sparsely populated localities as AI talent hubs.",
    "src": "The Straits Times",
@@ -1236,7 +1250,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 89,
+   "n": 90,
    "title": "3D-printed molar clip turns silent mouth movements into AI prompts — InvisiSpeech hits 91.54% accuracy using OpenAI Whisper",
    "desc": "The InvisiSpeech is a silent speech recognition device that allows you to execute voice commands without anyone hearing them.",
    "src": "Tomshardware",
@@ -1250,7 +1264,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 90,
+   "n": 91,
    "title": "Jensen Huang scheduled to testify before Congress this week",
    "desc": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
    "src": "The Verge",
@@ -1264,7 +1278,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
    "desc": "There’s something undeniably fun about a little moped-style electric bike. Maybe it’s the chunky tires, the long bench seat, or the way they look like miniature motorcycles while still offering the practicality of an electric bicycle. Whatever the reason, these little rides have become increasingly ",
    "src": "Electrek",
@@ -1278,7 +1292,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "Solar System Planet and Dwarf Planet Estimates – NextBigFuture.com",
    "desc": "How complete is our list of planet and dwarf planets in the solar system ? There are the 8 known Mercury or Larger planets. Over 900 km to Mercury size is nearly complete out to about 100 AU, except for the Milky Way band. 2026 ED138 shows that gap is real. There should be about ... Read more",
    "src": "Nextbigfuture",
@@ -1292,7 +1306,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "5 charging mistakes that could ruin your phone's battery life - Engadget",
    "desc": "Avoid these habits to get the most out of your phone's battery.",
    "src": "Engadget",
@@ -1306,7 +1320,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 94,
+   "n": 95,
    "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo — for 40% off, you get a 120 Hz IPS display, aluminum shell, and 21-hour batte",
    "desc": "Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99",
    "src": "Tomshardware",
@@ -1320,7 +1334,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 95,
+   "n": 96,
    "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
    "desc": "The luddites like to question the capabilities of EVs in emergency situations, but gas cars aren’t immune to disaster, either. Panic-buying can wipe out local fuel supplies in hours, and when the power goes down, gas pumps go down right along with it. That knowledge begs the question: what’s the mos",
    "src": "Electrek",
@@ -1334,7 +1348,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 96,
+   "n": 97,
    "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
    "desc": "Between increasingly extreme weather , rising electricity demands, and the rapid expansion of data centers, energy independence is starting to look less like a talking point for doomsday preppers and more like sound planning. That shift in thinking is driving more homeowners than ever towards solar-",
    "src": "Electrek",
@@ -1348,7 +1362,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 97,
+   "n": 98,
    "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
    "desc": "Offering less than 35 miles of range and a 40 mph top speed from its 9.5 kW electric motor and 4.3 kWh lead-acid battery pack, the Volvo Elbil made was a far cry from the company’s cutting-edge EX60 – but when it made its debut in November 1976? The Elbil concept was the start of something much bigg",
    "src": "Electrek",
@@ -1362,7 +1376,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 98,
+   "n": 99,
    "title": "When batteries fail, can data centers contain the fire?",
    "desc": "What a full-scale UPS battery fire test reveals about propagation, heat exposure, and re-ignition",
    "src": "Data Center Dynamics",
@@ -1376,7 +1390,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 99,
+   "n": 100,
    "title": "AI data centers are moving into downtown skyscrapers — developers propose 11- to 13-story urban towers despite heavy floor retrofits and ele",
    "desc": "Putting data centers in skyscrapers looks like a good idea, but they come with more challenges and constraints compared to what sprawling sites face.",
    "src": "Tomshardware",
@@ -1390,7 +1404,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 100,
+   "n": 101,
    "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
    "desc": "I’ve tested a lot of weird and wonderful cycling accessories over the years . Some are genuinely useful innovations, while others are solutions desperately searching for a problem. When I first heard about TriEye sunglasses, which feature tiny integrated rearview mirrors that let cyclists see what’s",
    "src": "Electrek",
@@ -1404,7 +1418,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 101,
+   "n": 102,
    "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller — uses PWM tricks and SRAM caching for a 24x speed boost, outputs Rick Astley",
    "desc": "Low-level hardware enthusiast creates the tiniest USB GPU with 20 cents of components — \"high-res\" text and low-rest graphics with little more than a microcontroller",
    "src": "Tomshardware",
@@ -1418,7 +1432,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 102,
+   "n": 103,
    "title": "Are Intel Arc GPUs still worth buying in 2026? - Engadget",
    "desc": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
    "src": "Engadget",
@@ -1432,7 +1446,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 103,
+   "n": 104,
    "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops — Gigabyte China allegedly told investigators it fired the e",
    "desc": "An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display.",
    "src": "Tomshardware",
@@ -1446,7 +1460,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 104,
+   "n": 105,
    "title": "Prompt Engineering for Odysseus",
    "desc": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers t",
    "src": "IEEE Spectrum",
@@ -1460,7 +1474,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 105,
+   "n": 106,
    "title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’ — alarm came too late to save the GPU",
    "desc": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
    "src": "Tomshardware",
@@ -1474,7 +1488,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 106,
+   "n": 107,
    "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
    "desc": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
    "src": "CNBC",
@@ -1488,7 +1502,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 107,
+   "n": 108,
    "title": "Asia shares extend rally, Nvidia remains a risk",
    "desc": "The chip giant kicks off its closely watched developer conference in Washington on Nov 30.",
    "src": "The Straits Times",
@@ -1497,6 +1511,20 @@
    "img": "63c6fc9e96.jpg",
    "id": "u63c6fc9e96",
    "added_at": "2026-11-29T21:21:48-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 109,
+   "title": "South Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could ri",
+   "desc": "Yi Whan-woo / The Korea Times : South Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% — President Lee Jae Myung defended a greater government role in industrial development on Sunday, after the U",
+   "src": "Techmeme",
+   "url": "https://www.techmeme.com/261129/p20#a261129p20",
+   "dt": "Nov 29",
+   "img": "5559480a4d.jpg",
+   "id": "u5559480a4d",
+   "added_at": "2026-11-29T23:18:22-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
