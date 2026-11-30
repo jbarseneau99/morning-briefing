@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T20:17:59-0500",
+ "updated_at": "2026-11-29T21:21:48-0500",
  "built_at": "2026-11-29T05:35:00-0500",
  "stories": [
   {
@@ -421,6 +421,70 @@
   },
   {
    "n": 27,
+   "title": "Universal atomic spin response to arbitrary periodic optical pumping",
+   "desc": "We investigate the atomic response to arbitrary periodic pumping in a Fourier--Floquet framework. The comparison between weak- and strong-pump conditions reveals a pronounced inter-harmonic Floquet mixing in the latter. Notably, anomalous linewidth narrowing i",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35473",
+   "dt": "Nov 25",
+   "img": "",
+   "id": "u0c1da59917",
+   "added_at": "2026-11-29T21:21:48-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 28,
+   "title": "A predictive TCAD module for total-ionizing-dose effects based on partially coupled defect kinetics",
+   "desc": "Predicting total-ionizing-dose (TID) effects with technology computer-aided design (TCAD) can reduce irradiation time and support mechanism identification. Here, we integrate our previously developed analytical model of partially coupled oxide-trap and interfa",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35450",
+   "dt": "Nov 25",
+   "img": "",
+   "id": "u0dc978acee",
+   "added_at": "2026-11-29T21:21:48-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 29,
+   "title": "Dynamic Competition of Negative Bias Temperature Instability Mechanisms and Anomalous Recovery Overshoot in HfOx/AlOx-Gated InOx FETs",
+   "desc": "The complex mechanisms of negative bias temperature instability (NBTI) and recovery overshoot in ultrathin InOx field-effect transistors with SiO2 and HfOx/AlOx gate dielectrics are investigated. A HfOx/AlOx-gated device exhibits positive threshold-voltage shi",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35406",
+   "dt": "Nov 25",
+   "img": "",
+   "id": "ubc8fb6bd23",
+   "added_at": "2026-11-29T21:21:48-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 30,
+   "title": "Correlating electron microscopy and synchrotron X-ray measurements: design and implementation of a TEM-holder-compatible vacuum chamber at the Advanced Light Source",
+   "desc": "We present the design of an experimental solution that enables an air-free transfer between a commercial transmission electron microscope (TEM), under high vacuum, and the ambient pressure x-ray photoelectron spectroscopy, x-ray absorption spectroscopy, and x-",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35293",
+   "dt": "Nov 25",
+   "img": "",
+   "id": "u2b7b1170eb",
+   "added_at": "2026-11-29T21:21:48-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 31,
    "title": "High-Throughput GPU Decoding of Quantum Bivariate Bicycle Codes under Circuit-Level Noise",
    "desc": "Bivariate bicycle (BB) codes reduce the physical-qubit overhead of quantum error correction compared to other codes such as Surface codes, but circuit-level faults create dependencies across measurement rounds that limit decoding…",
    "src": "arXiv",
@@ -436,7 +500,7 @@
    "topic": ""
   },
   {
-   "n": 28,
+   "n": 32,
    "title": "Noise threshold for learning with quantum memory",
    "desc": "A quantum memory can reduce exponentially the number of experiments needed to learn a physical process, but real memories are noisy.",
    "src": "arXiv",
@@ -452,7 +516,7 @@
    "topic": ""
   },
   {
-   "n": 29,
+   "n": 33,
    "title": "Native higher-order optimization with entropy quantum computing",
    "desc": "Higher-order interactions are common in applied optimization: parity checks, radar-code sidelobes, portfolio skewness and kurtosis, and marketing-channel synergies all yield cubic or quartic objectives.",
    "src": "arXiv",
@@ -468,7 +532,7 @@
    "topic": ""
   },
   {
-   "n": 30,
+   "n": 34,
    "title": "Experimental characterisation of compilation-dependent Grover--Rudolph probability distribution loading on a three-qubit NMR processor",
    "desc": "Exact state-preparation circuits are normally judged by how closely the measured output distribution reproduces the target.",
    "src": "arXiv",
@@ -484,7 +548,7 @@
    "topic": ""
   },
   {
-   "n": 31,
+   "n": 35,
    "title": "Why do single photons produce interference fringes? The phase of a mode and the phase of a state",
    "desc": "If the phase of a photon-number state is completely undetermined, how can single photons, sent one at a time through a two-slit apparatus, build up interference fringes? These lecture notes answer this question from first…",
    "src": "arXiv",
@@ -500,7 +564,7 @@
    "topic": ""
   },
   {
-   "n": 32,
+   "n": 36,
    "title": "Dynamics of a Charged Particle on a Conformal Helicoidal Surface",
    "desc": "We study the classical and quantum motion of a charged particle on a conformal helicoidal surface embedded in four-dimensional Euclidean space. A uniform ambient magnetic field pulls back to a nonuniform surface field.",
    "src": "arXiv",
@@ -516,7 +580,7 @@
    "topic": ""
   },
   {
-   "n": 33,
+   "n": 37,
    "title": "Resource theory of pi-ordered imaginarity and its resource quantifiers",
    "desc": "Conventional resource theory of quantum imaginarity takes real density matrices as free states without ordering constraints on their diagonal populations.",
    "src": "arXiv",
@@ -532,7 +596,7 @@
    "topic": ""
   },
   {
-   "n": 34,
+   "n": 38,
    "title": "Conditional multiparameter thermometry with neutrino oscillations: MSW energy diversity and a plasma-noise benchmark",
    "desc": "We address temperature-parameter inference in a restricted two-flavor neutrino dephasing model with fixed mean electron densities.",
    "src": "arXiv",
@@ -548,7 +612,7 @@
    "topic": ""
   },
   {
-   "n": 35,
+   "n": 39,
    "title": "Exponential Analysis for Trace-Distance Errors in Quantum Information Theory",
    "desc": "We study the trace-distance error in classical-quantum soft covering, privacy amplification against quantum side information, convex splitting, and decoupling by a Haar-random unitary followed by partial trace.",
    "src": "arXiv",
@@ -564,7 +628,7 @@
    "topic": ""
   },
   {
-   "n": 36,
+   "n": 40,
    "title": "Quantum dynamics of a charged particle on rotating curved surfaces and space curves in electromagnetic fields",
    "desc": "We develop a gauge-consistent framework for a charged particle confined to a rotating curved manifold in an electromagnetic field, starting from the covariant Klein--Gordon equation.",
    "src": "arXiv",
@@ -580,7 +644,7 @@
    "topic": ""
   },
   {
-   "n": 37,
+   "n": 41,
    "title": "Foundation interatomic potentials capture structural disorder in metallic glasses",
    "desc": "Foundation machine-learning interatomic potentials transfer well across chemical and structural space, yet their reliability for highly disordered metallic states is less established.",
    "src": "arXiv",
@@ -596,7 +660,7 @@
    "topic": ""
   },
   {
-   "n": 38,
+   "n": 42,
    "title": "Anisotropic magnetic-field modulation of hysteretic sheet resistance in few-layer ferroelectric WTe2",
    "desc": "Ferroelectricity in few-layer WTe2, a polar semimetal, originates from interlayer sliding and can be probed through gate-dependent resistance hysteresis.",
    "src": "arXiv",
@@ -612,7 +676,7 @@
    "topic": ""
   },
   {
-   "n": 39,
+   "n": 43,
    "title": "Laser-induced streaking of megaelectronvolt electrons in a liquid medium",
    "desc": "Researchers demonstrate the laser-induced streaking of megaelectronvolt electrons in liquids. The effect originates from a dielectric-mediated electron–light interaction rather than plasma lensing.",
    "src": "Nature Photonics",
@@ -628,7 +692,7 @@
    "topic": ""
   },
   {
-   "n": 40,
+   "n": 44,
    "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
    "desc": "Near-infrared fluorescence imaging requires fluorophores that combine long wavelength emission with tuneable design.",
    "src": "Nature Communications",
@@ -644,7 +708,7 @@
    "topic": ""
   },
   {
-   "n": 41,
+   "n": 45,
    "title": "Fourier-Transform Photothermal Spectroscopy with Transient-Lens Detection",
    "desc": "We demonstrate Fourier-transform photothermal spectroscopy using broadband supercontinuum excitation and transient-lens detection.",
    "src": "arXiv",
@@ -660,7 +724,7 @@
    "topic": ""
   },
   {
-   "n": 42,
+   "n": 46,
    "title": "Electronic topological modes in hexagonal NbSi$_{2}$ with a double helix",
    "desc": "Chiral systems can host nontrivial topological states, including characteristic edge modes and Fermi arcs.",
    "src": "arXiv",
@@ -676,7 +740,7 @@
    "topic": ""
   },
   {
-   "n": 43,
+   "n": 47,
    "title": "Magnetization, susceptibility, and entanglement entropy in antiferromagnetic star-shaped homometallic tetranuclear and pentanuclear Cu(II) complexes",
    "desc": "We present a theoretical investigation of the magnetization, magnetic susceptibility, and quantum entanglement entropy in antiferromagnetic star-shaped tetranuclear ($Cu_4$) and pentanuclear ($Cu_5$) Cu(II) clusters, motivated by…",
    "src": "arXiv",
@@ -692,7 +756,7 @@
    "topic": ""
   },
   {
-   "n": 44,
+   "n": 48,
    "title": "When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents",
    "desc": "Amine-impregnated sorbents with the highest nominal CO2 capacity are frequently the least deployable, as amine beyond the pore-volume limit blocks active sites.",
    "src": "arXiv",
@@ -708,7 +772,7 @@
    "topic": ""
   },
   {
-   "n": 45,
+   "n": 49,
    "title": "Minimum Effective-Susceptibility Bounds for Arbitrary Polarization Transformations in Metasurfaces",
    "desc": "Metasurfaces are increasingly employed for sophisticated polarization transformations, including general unitary and nonunitary Jones operations.",
    "src": "arXiv",
@@ -724,7 +788,7 @@
    "topic": ""
   },
   {
-   "n": 46,
+   "n": 50,
    "title": "Gradient Optical Diffraction Tomography Using Deep Learning-Assisted Amplitude Estimation",
    "desc": "Gradient Optical Diffraction Tomography (GODT) enables the non-invasive reconstruction of a spatial derivative of the 3D sample's refractive index distribution, providing enhanced sensitivity to subtle refractive index variations…",
    "src": "arXiv",
@@ -740,7 +804,7 @@
    "topic": ""
   },
   {
-   "n": 47,
+   "n": 51,
    "title": "LLM-coupled interpretable tool wear monitoring with multi-evidence reasoning in CNC machining",
    "desc": "Interpretable tool wear assessment in CNC machining is challenging. Existing diagnostic models have high accuracy but provide limited guidance for tool replacement.",
    "src": "arXiv",
@@ -756,7 +820,7 @@
    "topic": ""
   },
   {
-   "n": 48,
+   "n": 52,
    "title": "ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Understanding",
    "desc": "Industrial anomaly detection (IAD), the task of identifying and localizing deviations from normal product conditions, is essential to automated quality inspection in manufacturing.",
    "src": "arXiv",
@@ -772,7 +836,7 @@
    "topic": ""
   },
   {
-   "n": 49,
+   "n": 53,
    "title": "On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI",
    "desc": "The Industrial Internet of Things (IIoT) and Artificial Intelligence (AI) are driving Industry 4.0, enhancing productivity, automation, and efficiency in manufacturing systems.",
    "src": "arXiv",
@@ -788,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 50,
+   "n": 54,
    "title": "Unsupervised and explainable authorization of change point in multivariate industrial data for trustworthy system and process monitoring",
    "desc": "The paper introduces a Change point Hypothesis Assessment for Significance in Multivariate data (CHASM) - a novel non-parametric approach for evaluating the significance of change points detected in multivariate data,…",
    "src": "arXiv",
@@ -804,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 51,
+   "n": 55,
    "title": "Transpiration-driven solvent welding for extendable 3D soft strain sensing modules",
    "desc": "Authors connect soft strain sensing modules by applying a small amount of toluene that evaporates, enabling polymer interdiffusion and conductive particle penetration to rebuild a continuous interface, supporting…",
    "src": "Nature Communications",
@@ -820,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 56,
    "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
    "desc": "The artificial intelligence platform ORIDTP enabled de novo design of potent dual-target therapeutic peptides, generating candidate anti-obesity, antidiabetic and anticancer peptides with strong in vivo efficacy and…",
    "src": "Nature",
@@ -836,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 57,
    "title": "Supramolecular protein block copolymers encode presynaptic active-zone nanolattices",
    "desc": "Presynaptic active-zone scaffold protein condensates form ordered nanoscale lattices through block-copolymer-like microphase separation.",
    "src": "Nature Nanotechnology",
@@ -852,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 58,
    "title": "Structural basis of RNA-guided DNA integration by type I CAST systems",
    "desc": "Structural analyses reveal the mechanism underlying RNA-guided DNA integration by type I CRISPR-associated transposases (CASTs) and provide a framework for developing CASTs into&nbsp;site-specific genome-editing tools.",
    "src": "Nature",
@@ -868,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 59,
    "title": "Heterogeneity co-evolves with architecture to determine colon cancer outcome",
    "desc": "Architectural interfaces in colorectal cancer drive cell state diversification through mechanochemical reprogramming of stem cell identities.",
    "src": "Nature",
@@ -884,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 60,
    "title": "Membraneless barriers compartmentalize RNA surveillance",
    "desc": "Zhang et al. show that P granules broadly admit RNA, whereas Mutator foci selectively associate with RNAs destined for silencing through a charge-based mechanism.",
    "src": "Nature Cell Biology",
@@ -900,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 61,
    "title": "EI24 inhibits CD8 T cell aging and age-related disorders through suppressing ER stress and mitochondrial dysfunction",
    "desc": "T cells have characteristics of aging in aged individuals. Here the authors show that reduction of etoposide-induced protein 2.4 (EI24) in T cells is associated with aging and frailty, and T cells lacking Ei24 show…",
    "src": "Nature Communications",
@@ -916,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 62,
    "title": "Learning from Natural Images Untangles Number Sense",
    "desc": "Numerical cognition is a simple yet fundamental ability that remains challenging for modern vision-language models.",
    "src": "arXiv",
@@ -932,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 63,
    "title": "Differential coupling drives Turing pattern formation in neural fields: a mechanism for Parkinson's disease and deep brain stimulation",
    "desc": "Deep brain stimulation (DBS) is an effective treatment for the motor symptoms of Parkinson's disease (PD), yet its mechanism of action remains incompletely understood.",
    "src": "arXiv",
@@ -941,6 +1005,38 @@
    "img": "",
    "id": "udcb6341c16",
    "added_at": "2026-11-29T05:37:07-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 64,
+   "title": "Family-Constrained Metamers Reveal Symmetric and Antisymmetric Organization of Visual Encoding Models",
+   "desc": "Visual encoding models are typically compared by their neural-response prediction accuracy, which does not reveal whether image changes preserving one model's predicted responses also preserve another's. We examine this directional correspondence using family-",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35531",
+   "dt": "Nov 25",
+   "img": "",
+   "id": "u5ddec66700",
+   "added_at": "2026-11-29T21:21:48-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 65,
+   "title": "Diagnosing source-nested label confounding in pooled biological data",
+   "desc": "Scientific collections increasingly pool data from independent studies, giving machine learning far more samples than any single study provides. Pooling, however, introduces a hazard. Contributing studies differ in many experimental or observational factors, i",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35330",
+   "dt": "Nov 25",
+   "img": "",
+   "id": "ud764b08e14",
+   "added_at": "2026-11-29T21:21:48-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",

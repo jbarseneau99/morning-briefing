@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T20:17:59-0500",
+ "updated_at": "2026-11-29T21:21:48-0500",
  "built_at": "2026-11-29T05:35:00-0500",
  "stories": [
   {
@@ -1483,6 +1483,20 @@
    "img": "c1d0af2314.jpg",
    "id": "uc1d0af2314",
    "added_at": "2026-11-29T19:15:48-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 107,
+   "title": "Asia shares extend rally, Nvidia remains a risk",
+   "desc": "The chip giant kicks off its closely watched developer conference in Washington on Nov 30.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/business/asia-shares-extend-rally-nvidia-remains-a-risk",
+   "dt": "Nov 29",
+   "img": "63c6fc9e96.jpg",
+   "id": "u63c6fc9e96",
+   "added_at": "2026-11-29T21:21:48-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
