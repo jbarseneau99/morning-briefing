@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "updated_at": "2026-11-30T21:18:23-0500",
+ "updated_at": "2026-11-30T22:17:15-0500",
  "built_at": "2026-11-30T05:33:00-0500",
  "stories": [
   {
@@ -917,6 +917,22 @@
   },
   {
    "n": 58,
+   "title": "Closed-form Action Projection for Constrained World Model Planning in Robotics",
+   "desc": "Physical control systems face hard constraints at every manipulation step, such as strict bounds on contact force and velocity. However, existing reward-driven reinforcement learning struggles to enforce these limits. This challenge is compounded in practice b",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2611.38921",
+   "dt": "Nov 28",
+   "img": "",
+   "id": "ud0b34e8a8a",
+   "added_at": "2026-11-30T22:17:15-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 59,
    "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
    "desc": "We present CytoCoScientist, an autonomous biological research system built for long-horizon scientific exploration that realizes within-task recursive self-improvement (RSI) under fixed model parameters across bioinformatics…",
    "src": "arXiv",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "Reconstructing Gene Expression Fields from Histology",
    "desc": "Spatial transcriptomics links gene expression to tissue morphology, but sequencing-based assays remain too costly and labor-intensive for routine profiling at scale.",
    "src": "arXiv",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
    "desc": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment.",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?",
    "desc": "Methods that infer cell dynamics from single-cell snapshots, from RNA velocity to optimal transport, flow matching and neural differential equations, often support their dynamics with one test: predict the fate of early cells and…",
    "src": "arXiv",
@@ -980,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
    "desc": "A person who falls asleep usually wakes up knowing that they are the same person. However, it is unclear what constitutes a self in an artificial agent, and what allows it to persist through interruptions, changes in…",
    "src": "arXiv",
@@ -996,7 +1012,7 @@
    "topic": ""
   },
   {
-   "n": 63,
+   "n": 64,
    "title": "Crouching Task, Hidden State: Why Condition Decoding Does Not Establish State Decoding",
    "desc": "Stress classifiers are commonly trained to predict experimental conditions and interpreted as readouts of internal state.",
    "src": "arXiv",
@@ -1012,7 +1028,7 @@
    "topic": ""
   },
   {
-   "n": 64,
+   "n": 65,
    "title": "An axiomatic theory of spatial and spatio-temporal receptive fields with associated predicted variabilities under geometric image transformations",
    "desc": "Receptive fields in the primary visual cortex vary in both their shape and their selectivity properties, but the principles underlying these variabilities remain an important question regarding models of vision.",
    "src": "arXiv",
@@ -1028,7 +1044,7 @@
    "topic": ""
   },
   {
-   "n": 65,
+   "n": 66,
    "title": "Multiway Analysis and Uncertainty Quantification of Muscle Activation Patterns",
    "desc": "The muscle recruitment problem in biomechanics characterizes all possible muscle activation patterns that correspond to an observed locomotion.",
    "src": "arXiv",
@@ -1044,7 +1060,7 @@
    "topic": ""
   },
   {
-   "n": 66,
+   "n": 67,
    "title": "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding",
    "desc": "A condition can be present for years before its diagnosis enters the electronic health record, so machine learning models trained and evaluated on diagnosis codes may learn who is recognized rather than who has the disease.",
    "src": "arXiv",
@@ -1060,7 +1076,7 @@
    "topic": ""
   },
   {
-   "n": 67,
+   "n": 68,
    "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
    "desc": "Brain decoding typically aligns neural recordings with features from a pretrained vision model.",
    "src": "arXiv",
