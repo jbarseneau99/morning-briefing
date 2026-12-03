@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated_at": "2026-12-03T09:21:49-0500",
+ "updated_at": "2026-12-03T10:20:04-0500",
  "built_at": "2026-12-03T05:30:00-0500",
  "stories": [
   {
@@ -1615,6 +1615,20 @@
   },
   {
    "n": 116,
+   "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
+   "desc": "",
+   "src": "The New York Times",
+   "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say",
+   "dt": "Dec 3",
+   "img": "",
+   "id": "u6767d96387",
+   "added_at": "2026-12-03T10:20:04-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 117,
    "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker move to quantum resistance",
    "desc": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
    "src": "Therecord",
@@ -1628,7 +1642,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 117,
+   "n": 118,
    "title": "An analysis of the NSA's advisory: 256-bit elliptic curves are likely broken, RSA and P-384 are a stopgap, and organizations must prioritize",
    "desc": "Filippo Valsorda : An analysis of the NSA's advisory: 256-bit elliptic curves are likely broken, RSA and P-384 are a stopgap, and organizations must prioritize moving to PQC — The NSA has just published an advisory recommending…",
    "src": "Techmeme",
@@ -1642,7 +1656,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
    "desc": "Insider Brief PRESS RELEASE — Alice & Bob, leader in fault-tolerant quantum computing, today announced it has joined the Quantum Scaling Alliance (QSA).",
    "src": "The Quantum Insider",
@@ -1656,7 +1670,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "CleanStart Introduces PQC Readiness Capabilities for Containerized Software",
    "desc": "Insider Brief PRESS RELEASE — CleanStart, a provider of verified software artifacts for modern software supply chains, today announced new post-quantum cryptography (PQC) readiness capabilities for containerized software.",
    "src": "The Quantum Insider",
@@ -1670,7 +1684,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
    "desc": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
    "src": "CNBC",
@@ -1684,7 +1698,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "Big Tech Says the Internet’s Encryption Upgrade Can't Wait",
    "desc": "Amid fresh AI security jitters, Microsoft, Cloudflare and Google are also among the companies urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
    "src": "WIRED",
@@ -1698,7 +1712,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "'Do not ignore this': AI giants urge organizations to urgently adopt post-quantum cryptography | CBC News",
    "desc": "A coalition of U.S. tech companies on Wednesday issued an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption \"as soon as possible,\" with one executive saying online, \"Do not ignore ‌this. Do not underestimate it.\"",
    "src": "CBC",
@@ -1712,7 +1726,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 123,
+   "n": 124,
    "title": "Crypto prices sink as US tech companies sound quantum-security alarm",
    "desc": "Bitcoin dropped more than 5% to about US$56,000, not far from a two-year low hit in November.",
    "src": "The Straits Times",
@@ -1726,7 +1740,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
    "desc": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecurity, ",
    "src": "Thequantuminsider",
@@ -1740,7 +1754,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "Equal1 Appoints Kelyn Brannon as Chief Financial Officer",
    "desc": "Insider Brief PRESS RELEASE — Equal1 has announced the appointment of Silicon Valley finance veteran Kelyn Brannon as Chief Financial Officer, bringing on board an executive who has helped take three technology companies public. Her appointment comes as Equal1 strengthens its leadership team to supp",
    "src": "Thequantuminsider",
