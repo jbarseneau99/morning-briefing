@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated_at": "2026-12-02T22:25:31-0500",
+ "updated_at": "2026-12-02T23:19:05-0500",
  "built_at": "2026-12-02T05:30:00-0500",
  "stories": [
   {
@@ -821,6 +821,38 @@
   },
   {
    "n": 52,
+   "title": "Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing",
+   "desc": "Heat accumulation limits productivity in wire arc additive manufacturing (WAAM): interpass cooling required for deposition quality leaves the machine idle for substantial periods. Interleaving deposition across parts can convert these intervals into productive",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.04040",
+   "dt": "Dec 2",
+   "img": "",
+   "id": "u6668027263",
+   "added_at": "2026-12-02T23:19:05-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 53,
+   "title": "Dynamic model-based verification of hardware architecture selection for a distributed industrial process control system in a chemical plant",
+   "desc": "This paper addresses the problem of hardware architecture verification for distributed industrial automated process control systems (APCS) deployed at large-scale chemical plants under conditions of incomplete information about the controlled process. The hard",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.03870",
+   "dt": "Dec 2",
+   "img": "",
+   "id": "u1a9072b747",
+   "added_at": "2026-12-02T23:19:05-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
    "title": "Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial",
    "desc": "In a phase 1 trial of cord-blood-derived NK cells plus an anti-EGFR antibody in patients with colorectal cancer with circulating tumor DNA (ctDNA)-positive minimal residual disease, the primary endpoint of ctDNA…",
    "src": "Nature Medicine",
@@ -836,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 55,
    "title": "Repurposing viral entry machinery for potent and selective protein degradation",
    "desc": "Targeted protein degradation is limited by lack of tissue-specific endocytic receptors.",
    "src": "Nature Communications",
@@ -852,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 56,
    "title": "Intramitochondrial self-assembled nanoparticles induce pyroptosis for robust antitumour immunity",
    "desc": "Short peptide derivatives self-assemble in tumour mitochondria through a GSH-responsive click reaction, triggering pyroptosis that elicits robust antitumour immunity and durable immune memory.",
    "src": "Nature Nanotechnology",
@@ -868,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 57,
    "title": "Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics",
    "desc": "A method called Spacelink reveals how the spatial patterns of gene activity in tissues relate to genetic disease risk, uncovering biology behind development and Alzheimer’s disease that standard analyses overlook.",
    "src": "Nature Communications",
@@ -884,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 58,
    "title": "Inference-time Steering in Biological Design with Multimodal Meta Flow Maps",
    "desc": "Biological design problems naturally have continuous (e.g. molecular structures), discrete (e.g. DNA residue types) and often both modalities (e.g. protein structure-sequence co-design).",
    "src": "arXiv",
@@ -900,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 59,
    "title": "Claustrum identity-defined molecular templates of HAP constituents align with individual MRI-defined human brain connectomes in 1,135 people",
    "desc": "Identifying molecular processes associated with human brain connectivity would connect macroscale imaging phenotypes with mechanisms of regional differentiation and synaptic organization.",
    "src": "arXiv",
@@ -916,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 60,
    "title": "Does Cross-Panel Pretraining Transfer Under Marker Heterogeneity? A Large-Scale Empirical Study in Clinical Flow Cytometry",
    "desc": "Flow cytometry is the primary assay for single-cell immune profiling, yet cross-study modelling remains under-explored.",
    "src": "arXiv",
@@ -932,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 61,
    "title": "GPU-parallel flicker spectroscopy of red blood cell populations",
    "desc": "The spontaneous membrane fluctuations of red blood cells (RBCs), known as flickering, provide access to membrane mechanics within Helfrich's curvature-elasticity framework.",
    "src": "arXiv",
@@ -948,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 62,
    "title": "MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping",
    "desc": "Molecular dynamics (MD) simulations often employ coarse-grained (CG) models to access larger spatial and temporal scales.",
    "src": "arXiv",
@@ -964,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 63,
    "title": "SPM 26: Advances in neuroimaging analysis and computational modelling",
    "desc": "Statistical Parametric Mapping (SPM) is an open-source software package for analysing neuroimaging data and testing hypotheses about the structure and function of the central nervous system.",
    "src": "arXiv",
