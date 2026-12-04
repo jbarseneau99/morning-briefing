@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated_at": "2026-12-04T08:23:07-0500",
+ "updated_at": "2026-12-04T09:21:46-0500",
  "built_at": "2026-12-04T05:45:00-0500",
  "stories": [
   {
@@ -621,6 +621,20 @@
   },
   {
    "n": 45,
+   "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+   "desc": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "dt": "Dec 4",
+   "img": "b1dbc236e7.jpg",
+   "id": "ub1dbc236e7",
+   "added_at": "2026-12-04T09:21:46-0500",
+   "new": true,
+   "cat": "Investments and deals",
+   "sub": "Public markets & IPOs"
+  },
+  {
+   "n": 46,
    "title": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
    "desc": "The first petrol stations started popping up a decade or two after the invention of petrol-powered cars. For satellites, this milestone is taking a lot longer. But fear not—ESA working to fix that.",
    "src": "Payload",
@@ -634,7 +648,21 @@
    "sub": "Government contracts"
   },
   {
-   "n": 46,
+   "n": 47,
+   "title": "Dominion Dynamics wins contract to deliver sea-mine detector to Royal Canadian Navy",
+   "desc": "Ottawa defence company will work with three partners on the vessel in a test of federal defence innovation programs",
+   "src": "The Globe and Mail",
+   "url": "https://www.theglobeandmail.com/business/article-dominion-dynamics-wins-sea-mine-detector-contract-royal-canadian-navy/",
+   "dt": "Dec 4",
+   "img": "713741b308.jpg",
+   "id": "u713741b308",
+   "added_at": "2026-12-04T09:21:46-0500",
+   "new": true,
+   "cat": "Investments and deals",
+   "sub": "Government contracts"
+  },
+  {
+   "n": 48,
    "title": "Most Powerful Magnet Flown in Space Tests Radiation Shielding",
    "desc": "The most powerful magnet ever flown in space is currently undergoing tests in orbit to show how superconducting technology could protect astronauts and electronics in space from harmful cosmic radiation in the future.",
    "src": "IEEE Spectrum",
@@ -648,7 +676,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 47,
+   "n": 49,
    "title": "A new ‘ultracold’ competition is heating up between the U.S. and China in space",
    "desc": "The looming retirement of the International Space Station could make the U.S. fall further behind China in ultracold atomic physics",
    "src": "Scientific American",
@@ -662,7 +690,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 48,
+   "n": 50,
    "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
    "desc": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
    "src": "WIRED",
@@ -676,7 +704,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 49,
+   "n": 51,
    "title": "Nepal floods: Survivor who can't go home 100 days on",
    "desc": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
    "src": "BBC",
@@ -690,7 +718,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 50,
+   "n": 52,
    "title": "National Trust secures Lower Hogchester on Charmouth coast",
    "desc": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
    "src": "BBC",
@@ -704,7 +732,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 51,
+   "n": 53,
    "title": "Dolphin sightings off west coast of Scotland reach record levels",
    "desc": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
    "src": "BBC",
@@ -718,7 +746,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 52,
+   "n": 54,
    "title": "Astronomers have watched exoplanets being born—and have now seen them dying, too",
    "desc": "Huge clouds of dust orbiting nearby stars hint at colliding planets—and offer lessons on Earth’s ancient history",
    "src": "Scientific American",
@@ -732,7 +760,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 53,
+   "n": 55,
    "title": "Here’s how to prepare for your digital death",
    "desc": "From log-in credentials to family photos, your digital life needs an end-of-life plan, too",
    "src": "Scientific American",
@@ -746,7 +774,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 54,
+   "n": 56,
    "title": "See the Geminid meteor shower light up the winter night sky",
    "desc": "One of the most spectacular annual meteor showers is thanks to debris from an asteroid called 3200 Phaethon burning up in Earth’s atmosphere",
    "src": "Scientific American",
@@ -760,7 +788,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 55,
+   "n": 57,
    "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
    "desc": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
    "src": "BBC",
@@ -774,7 +802,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 56,
+   "n": 58,
    "title": "Hospital use of generative AI explodes, data show",
    "desc": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
    "src": "STAT",
@@ -788,7 +816,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 57,
+   "n": 59,
    "title": "New hope in DRC after introduction of trial Ebola vaccine",
    "desc": "The development of vaccines targeting the Bundibugyo virus marks a new step in the fight against Ebola, which has left communities in DR Congo devastated. Survivors say the research is giving them hope.",
    "src": "DW",
@@ -802,7 +830,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 58,
+   "n": 60,
    "title": "Here’s how AI is hijacking the drug industry from the inside",
    "desc": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s…",
    "src": "MIT Technology Review",
@@ -816,7 +844,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 59,
+   "n": 61,
    "title": "Science advocates step up efforts to halt rule giving White House more say over research grants",
    "desc": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
    "src": "STAT",
@@ -830,7 +858,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 60,
+   "n": 62,
    "title": "I’m an ICU physician. This flu season is particularly devastating",
    "desc": "“She cooked him dinner. Two nights later, she was gone,” an ICU physician writes about this year’s devastating flu season.",
    "src": "STAT",
@@ -844,7 +872,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 61,
+   "n": 63,
    "title": "Psychedelic treatments could tip the U.S. health care system into uncharted territory",
    "desc": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
    "src": "STAT",
@@ -858,7 +886,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 62,
+   "n": 64,
    "title": "Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
    "desc": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
    "src": "STAT",
@@ -872,7 +900,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 63,
+   "n": 65,
    "title": "Congress could make it easier for physicians to work with tribal patients — then cut funding",
    "desc": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
    "src": "STAT",
@@ -886,7 +914,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 64,
+   "n": 66,
    "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
    "desc": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
    "src": "STAT",
@@ -900,7 +928,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 65,
+   "n": 67,
    "title": "Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
    "desc": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&D spending for newly launched medicines.",
    "src": "STAT",
@@ -914,7 +942,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 66,
+   "n": 68,
    "title": "Video: El Niño, climate change combine to make November abnormally warm",
    "desc": "Earth's average temperature in November has surged to unprecedented record-breaking levels that scientists call horrifying and crazy.",
    "src": "The Globe and Mail",
@@ -928,7 +956,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 67,
+   "n": 69,
    "title": "Super El Niño and climate change fuel fears of extreme Australian summer",
    "desc": "While much of the northern hemisphere is experiencing unseasonably warm winter temperatures, Australia is bracing for its first major heatwave of the summer.",
    "src": "France 24",
@@ -942,7 +970,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 68,
+   "n": 70,
    "title": "Just How Hot Could It Get?",
    "desc": "Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.",
    "src": "The New York Times",
@@ -956,7 +984,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 69,
+   "n": 71,
    "title": "UK weather: How 2026 became one of the most extraordinary years on record",
    "desc": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
    "src": "BBC",
@@ -970,7 +998,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 70,
+   "n": 72,
    "title": "UN shipping agency talks end without carbon price deal",
    "desc": "LONDON, Dec 4 - Talks at the UN's International Maritime Organization ended on Friday without a deal on a shipping carbon price, extending a deadlock that began when governments delayed a decision last year under pressure from the United States.",
    "src": "The Straits Times",
@@ -984,7 +1012,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 71,
+   "n": 73,
    "title": "AirAsia to enforce up to $4.60 carbon surcharge on international flights from Jan 15, 2027",
    "desc": "AirAsia to impose carbon surcharge on international flights from Jan 15, 2027 under Corsia rules. Read more at straitstimes.com.",
    "src": "The Straits Times",
@@ -998,7 +1026,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 72,
+   "n": 74,
    "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
    "desc": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
    "src": "Al Jazeera",
@@ -1012,7 +1040,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 73,
+   "n": 75,
    "title": "How is El Niño impacting global weather?",
    "desc": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
    "src": "BBC",
@@ -1026,7 +1054,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 74,
+   "n": 76,
    "title": "Ford issues massive recall after exhaust leaks kill two",
    "desc": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
    "src": "Ars Technica",
@@ -1040,7 +1068,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 75,
+   "n": 77,
    "title": "Singapore unlikely to import electricity from Indonesia at proposed price of 27 US cents/kWh: METI",
    "desc": "The two countries are working towards cross-border trade of 3.4GW of low-carbon electricity by 2035.",
    "src": "The Straits Times",
@@ -1054,7 +1082,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 76,
+   "n": 78,
    "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
    "desc": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
    "src": "CNBC",
@@ -1068,7 +1096,7 @@
    "sub": "Space"
   },
   {
-   "n": 77,
+   "n": 79,
    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
    "desc": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere.",
    "src": "MIT Technology Review",
@@ -1082,7 +1110,7 @@
    "sub": "Space"
   },
   {
-   "n": 78,
+   "n": 80,
    "title": "Musk's Starlink says met India security norms amid Ambani rivalry",
    "desc": "Starlink says pricing and a launch date will follow final approvals and spectrum allocation.",
    "src": "BBC",
@@ -1096,7 +1124,7 @@
    "sub": "Space"
   },
   {
-   "n": 79,
+   "n": 81,
    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
    "desc": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
    "src": "CNBC",
@@ -1110,7 +1138,7 @@
    "sub": "Space"
   },
   {
-   "n": 80,
+   "n": 82,
    "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
    "desc": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
    "src": "Spaceflight Now",
@@ -1124,7 +1152,7 @@
    "sub": "Space"
   },
   {
-   "n": 81,
+   "n": 83,
    "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
    "desc": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
    "src": "BBC",
@@ -1138,7 +1166,7 @@
    "sub": "Space"
   },
   {
-   "n": 82,
+   "n": 84,
    "title": "Russia expands military sites near Finland as tensions with Europe mount",
    "desc": "LONDON, Dec 4 - Russia has rapidly expanded several military sites along NATO's northeastern flank since Finland and Sweden joined the alliance, commercial satellite imagery shows, as spillover from the war in Ukraine fuels friction between Moscow and Europe.",
    "src": "The Straits Times",
@@ -1152,7 +1180,7 @@
    "sub": "Space"
   },
   {
-   "n": 83,
+   "n": 85,
    "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
    "desc": "The Geminid meteor shower is active from Dec. 4-20, bringing the possibility of shooting stars to the autumn night sky.",
    "src": "Space.com",
@@ -1166,7 +1194,7 @@
    "sub": "Space"
   },
   {
-   "n": 84,
+   "n": 86,
    "title": "Chinese man gives cash bouquet, Kim Jong-un visits Beijing: 7 highlights",
    "desc": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1. ‘Is it because I am a Chinese woma",
    "src": "South China Morning Post",
@@ -1180,7 +1208,7 @@
    "sub": "Space"
   },
   {
-   "n": 85,
+   "n": 87,
    "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo - NASA Science",
    "desc": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
    "src": "NASA",
@@ -1194,7 +1222,7 @@
    "sub": "Space"
   },
   {
-   "n": 86,
+   "n": 88,
    "title": "China seeks to regulate relationships between humans and robots",
    "desc": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
    "src": "BBC",
@@ -1208,7 +1236,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 87,
+   "n": 89,
    "title": "Musk admits Tesla's first Cybercab sales are partly to win MKBHD bet",
    "desc": "Elon Musk told shareholders at Tesla’s 2026 annual meeting today that the company is selling its first Cybercabs this month “partly to fulfill a personal bet.” That’s his long-running wager with YouTuber Marques Brownlee (MKBHD),…",
    "src": "Electrek",
@@ -1222,7 +1250,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 88,
+   "n": 90,
    "title": "AI Safety Has a Lot to Learn From Aviation",
    "desc": "In a post on X (formerly Twitter) on 1 October, AI pioneer Andrej Karpathy listed “thoughts, tips and tricks” for “trying to understand the outputs of language models.” Among the tricks, Karpathy said he told large language…",
    "src": "IEEE Spectrum",
@@ -1236,7 +1264,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 89,
+   "n": 91,
    "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
    "desc": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
    "src": "NPR",
@@ -1250,7 +1278,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 90,
+   "n": 92,
    "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
    "desc": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
    "src": "CNBC",
@@ -1264,7 +1292,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 91,
+   "n": 93,
    "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
    "desc": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
    "src": "BBC",
@@ -1278,7 +1306,21 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 92,
+   "n": 94,
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "desc": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "dt": "Dec 4",
+   "img": "10196f4d53.jpg",
+   "id": "u10196f4d53",
+   "added_at": "2026-12-04T09:21:46-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 95,
    "title": "Emergency at Russia's main nuclear research centre leaves 5 dead",
    "desc": "An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the country's Emergency Ministry said Friday.",
    "src": "CBC",
@@ -1292,7 +1334,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 93,
+   "n": 96,
    "title": "EC plans fusion framework, calls for new test facilities",
    "desc": "In its new strategy for developing fusion energy in the European Union, the European Commission has committed to proposing a regulatory framework for fusion before 2030 and has outlined a road map for commercializing fusion…",
    "src": "American Nuclear Society",
@@ -1306,7 +1348,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 94,
+   "n": 97,
    "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
    "desc": "But it is unclear whether a working nuclear reactor has been installed, or when the vessel would be deployed.",
    "src": "The Straits Times",
@@ -1320,7 +1362,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 95,
+   "n": 98,
    "title": "Nuclear power, clean energy and endangered species are all affected by the BAAJA bill—here’s what to know",
    "desc": "Trump is signing a massive permitting bill that has proved controversial among environmental and tribal advocates",
    "src": "Scientific American",
@@ -1334,7 +1376,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 96,
+   "n": 99,
    "title": "Huawei Digital Power advances grid-forming validation with Fraunhofer IWES and launches a BESS value quantification tool developed in collab",
    "desc": "Combining VDE FNN-based grid-forming testing with transparent techno-economic analysis with VDE to support grid stability and battery storage bankability",
    "src": "Data Center Dynamics",
@@ -1348,7 +1390,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 97,
+   "n": 100,
    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
    "desc": "The government says it supports the decision by Neso's board that fresh leadership was needed",
    "src": "BBC",
@@ -1362,7 +1404,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 98,
+   "n": 101,
    "title": "Fire at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
    "desc": "The authorities said that the situation was under control.",
    "src": "The New York Times",
@@ -1376,7 +1418,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 99,
+   "n": 102,
    "title": "Kyiv will not be broken by Russia's winter assault, mayor says",
    "desc": "KYIV, Dec 4 - Kyiv Mayor Vitali Klitschko has said Ukraine's capital will not be broken by Moscow's winter assault on its power grid and transport links as it races to shield critical infrastructure against a Russian bombing campaign.",
    "src": "The Straits Times",
@@ -1390,7 +1432,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 100,
+   "n": 103,
    "title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
    "desc": "Expected to last through to June 30 2027",
    "src": "Data Center Dynamics",
@@ -1404,7 +1446,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 101,
+   "n": 104,
    "title": "Quectel Expands European Antenna Distribution with EBDS Partnership",
    "desc": "Quectel Wireless Solutions is expanding its European antenna distribution network through a partnership with EBDS Wireless & Antennas. The agreement covers France, Belgium, the Netherlands, Luxembourg, and Switzerland. Based near Grenoble, France, EBDS specializes in industrial wireless communicatio",
    "src": "Eenewseurope",
@@ -1418,7 +1460,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 102,
+   "n": 105,
    "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
    "desc": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
    "src": "BBC",
@@ -1432,7 +1474,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 103,
+   "n": 106,
    "title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-",
    "desc": "Maggie Eastland / Bloomberg : Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen.",
    "src": "Techmeme",
@@ -1446,7 +1488,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 104,
+   "n": 107,
    "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
    "desc": "An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang’s prepared remarks for a Senate hearing on Thursday, as the chipmaker faces…",
    "src": "South China Morning Post",
@@ -1460,7 +1502,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 105,
+   "n": 108,
    "title": "Nvidia fallout hastens global investor exodus from TSMC shares",
    "desc": "Its shares have seen foreign ownership drop to around 68%, the lowest since 2005.",
    "src": "The Straits Times",
@@ -1474,7 +1516,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 106,
+   "n": 109,
    "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
    "desc": "New U.S. rules restrict remote access to advanced Nvidia computing power by Chinese companies.",
    "src": "CNBC",
@@ -1488,7 +1530,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 107,
+   "n": 110,
    "title": "Catherine O'Hara auction highlights fab fashion and quirky props collected during her career | CBC News",
    "desc": "An upcoming auction will dive into Catherine O'Hara's five-decade long career, showcasing a trove of fabulous fashions, original artwork, props, scripts and personal ephemera from the personal collection of the Canadian comedy icon, who died in January .",
    "src": "CBC",
@@ -1502,7 +1544,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 108,
+   "n": 111,
    "title": "STMicro agrees to acquire photonics specialist PICadvanced for an undisclosed sum, as it expands chip production capabilities to meet data c",
    "desc": "Mauro Orru / Wall Street Journal : STMicro agrees to acquire photonics specialist PICadvanced for an undisclosed sum, as it expands chip production capabilities to meet data center demand — The deal is for an undisclosed sum and is expected to close by the end of the year — STMicroelectronics said i",
    "src": "Techmeme",
@@ -1516,7 +1558,35 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 109,
+   "n": 112,
+   "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+   "desc": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+   "dt": "Dec 4",
+   "img": "92acf9a9df.jpg",
+   "id": "u92acf9a9df",
+   "added_at": "2026-12-04T09:21:46-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 113,
+   "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+   "desc": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "dt": "Dec 4",
+   "img": "824c17669a.jpg",
+   "id": "u824c17669a",
+   "added_at": "2026-12-04T09:21:46-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 114,
    "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
    "desc": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about…",
    "src": "The Record",
@@ -1530,7 +1600,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 110,
+   "n": 115,
    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
    "desc": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
    "src": "Ars Technica",
@@ -1544,7 +1614,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 111,
+   "n": 116,
    "title": "‘All Hands On Deck’: How to Understand the NSA’s and Big Tech’s Encryption Warnings",
    "desc": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
    "src": "WIRED",
@@ -1558,7 +1628,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 112,
+   "n": 117,
    "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
    "desc": "'This is a strategic call to arms. It is not a tactical emergency'",
    "src": "The Register",
@@ -1572,7 +1642,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 113,
+   "n": 118,
    "title": "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize post-quantum security, saying it has been \"preparing for years\" and upgr",
    "desc": "",
    "src": "Techmeme",
@@ -1586,7 +1656,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 114,
+   "n": 119,
    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
    "desc": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
    "src": "CNBC",
@@ -1600,7 +1670,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 115,
+   "n": 120,
    "title": "Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development",
    "desc": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure…",
    "src": "The Quantum Insider",
@@ -1614,7 +1684,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 116,
+   "n": 121,
    "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
    "desc": "Insider Brief PRESS RELEASE — SEALSQ Corp (Nasdaq: LAES, Euronext Growth Paris: LAES), (“SEALSQ” or “Company”), a developer of secure semiconductors, PKI, and Post-Quantum technology hardware and software products, today provided…",
    "src": "The Quantum Insider",
@@ -1628,7 +1698,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 117,
+   "n": 122,
    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
    "desc": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
    "src": "CNBC",
@@ -1642,7 +1712,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 118,
+   "n": 123,
    "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
    "desc": "Insider Brief PRESS RELEASE — The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a growing market. At the VTT Kvanttinova Hub cleanroom, companies will be able to ",
    "src": "Thequantuminsider",
