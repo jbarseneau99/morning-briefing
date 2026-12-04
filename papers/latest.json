@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated_at": "2026-12-03T21:21:23-0500",
+ "updated_at": "2026-12-03T22:25:56-0500",
  "built_at": "2026-12-03T05:30:00-0500",
  "stories": [
   {
@@ -805,6 +805,54 @@
   },
   {
    "n": 51,
+   "title": "Hybrid Holographic Acoustic Tweezers",
+   "desc": "Phased arrays of ultrasonic transducers can generate reconfigurable acoustic holograms that are used to perform dynamic, contactless manipulation with a variety of samples. However, manufacturing constraints often limit the spatial resolution of these arrays. ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05345",
+   "dt": "Dec 3",
+   "img": "",
+   "id": "ua86357a455",
+   "added_at": "2026-12-03T22:25:56-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 52,
+   "title": "The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications",
+   "desc": "Transition metal oxides (TMOs) are attractive materials for mechanical energy harvesting because of their strong electromechanical properties, tunable surface chemistry, high dielectric permittivity and compatibility with flexible substrates. This review cover",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05139",
+   "dt": "Dec 3",
+   "img": "",
+   "id": "u256204c8f4",
+   "added_at": "2026-12-03T22:25:56-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 53,
+   "title": "A Multilayer Network Analytics Framework for Assessing Structural Vulnerability in Supply Chains",
+   "desc": "Supply network analysis usually represents a supply chain as a network of firms linked by buyer--supplier relationships. This view leaves out the products that firms trade and locations where they operate, and thus underestimates risk. We propose a multilayer ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.03692",
+   "dt": "Dec 2",
+   "img": "",
+   "id": "ue0c6340d7f",
+   "added_at": "2026-12-03T22:25:56-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
    "title": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo",
    "desc": "A transiently delivered homology-directed repair booster that recruits CtIP to Cas9 cut sites and inhibits 53BP1 enables precise gene insertion in quiescent hepatocytes in vivo, restoring coagulation in…",
    "src": "Nature",
@@ -820,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 55,
    "title": "Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis",
    "desc": "The capacity of tardigrades to survive extreme dehydration is characterized by a pre-existing ultrastructure of the storage cell cytoplasm, which is densely packed with hibernating ribosomes, lipid droplets and…",
    "src": "Nature",
@@ -836,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 56,
    "title": "Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial",
    "desc": "In a phase 1 trial of cord-blood-derived NK cells plus an anti-EGFR antibody in patients with colorectal cancer with circulating tumor DNA (ctDNA)-positive minimal residual disease, the primary endpoint of ctDNA…",
    "src": "Nature Medicine",
@@ -852,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 57,
    "title": "A Compact Rooted-Tree ILP Formulation for the Balanced Minimum Evolution Problem",
    "desc": "Balanced Minimum Evolution (BME) is a distance-based criterion for phylogenetic tree reconstruction whose exact optimization is NP-hard and computationally challenging. We introduce an integer linear programming formulation based on a binary encoding of rooted",
    "src": "arXiv",
@@ -868,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 58,
    "title": "How the shape of the STDP window lets one neuron learn repeating spike patterns",
    "desc": "A leaky integrate-and-fire neuron with spike-timing-dependent plasticity (STDP) learns to detect a spike pattern that repeats at random times in Poisson activity of equal rate, and its latency moves to the pattern onset. Earlier work found its operating point ",
    "src": "arXiv",
@@ -884,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 59,
    "title": "Mechanistic Theory of Foraging on a Continuous Resource Landscape",
    "desc": "Food resources are often not found in neat, separate patches but vary continuously in space, with richer and poorer places, which animals sense through noisy cues. A mechanistic link between the cognitive process that drives an animal's movement decisions and ",
    "src": "arXiv",
@@ -900,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 60,
    "title": "Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry",
    "desc": "Dirichlet Flow Matching generates discrete data through integrating a vector field on the probability simplex. At finite step size, this incurs two approximations: an Euler discretization of the conditional flow and averaging conditional vector fields over the",
    "src": "arXiv",
@@ -916,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 61,
    "title": "G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity",
    "desc": "The artificial intelligence introduction to signal processing is constrained by the scarcity of labelled data, particularly for gait analysis which has a great impact in bio-measurement and progressive neurological conditions such as Parkinson's disease. Synth",
    "src": "arXiv",
@@ -932,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 62,
    "title": "Automated Platelet Subpopulation Analysis Using Deep Learning and Stability-Aware Clustering: Preliminary Study in Hemodialysis Patients",
    "desc": "Structural abnormalities of platelets, visible in microscopy images, could serve as biomarkers. Existing studies quantify such abnormalities with automated image analysis, but treat each subject's platelets as a single population, which may hide clinically rel",
    "src": "arXiv",
@@ -948,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 63,
    "title": "EbX: Explanation-Guided Acquisition for Active Learning under Expensive Oracles",
    "desc": "In many real-world search problems, obtaining ground-truth labels is expensive. Biological sequence design is one such problem, where the positions governing function are often unknown a priori. Although general active learning methods apply to this setting, t",
    "src": "arXiv",
