@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated_at": "2026-12-04T05:32:57-0500",
+ "updated_at": "2026-12-04T07:22:15-0500",
  "built_at": "2026-12-04T05:45:00-0500",
  "stories": [
   {
@@ -941,6 +941,22 @@
    "img": "",
    "id": "u89223f0d43",
    "added_at": "2026-12-04T05:32:57-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 60,
+   "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
+   "desc": "Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as a clinical marker. Whether lower chronological age error improves clinical discrimination remains unresolved, ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05334",
+   "dt": "Dec 3",
+   "img": "",
+   "id": "u2680407283",
+   "added_at": "2026-12-04T07:22:15-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",
