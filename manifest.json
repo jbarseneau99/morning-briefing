@@ -328,13 +328,20 @@
    "news": 66,
    "scitech": 133,
    "papers": 63
+  },
+  {
+   "date": "2026-12-03",
+   "path": "/2026-12-03/",
+   "news": 60,
+   "scitech": 138,
+   "papers": 64
   }
  ],
  "current": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "path": "/",
-  "news": 60,
-  "scitech": 138,
-  "papers": 64
+  "news": 51,
+  "scitech": 70,
+  "papers": 59
  }
 }
