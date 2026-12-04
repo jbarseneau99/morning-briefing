@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated_at": "2026-12-04T11:26:38-0500",
+ "updated_at": "2026-12-04T12:18:13-0500",
  "built_at": "2026-12-04T05:45:00-0500",
  "stories": [
   {
@@ -1349,6 +1349,20 @@
   },
   {
    "n": 97,
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "desc": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 4",
+   "img": "dfe69008c7.jpg",
+   "id": "udfe69008c7",
+   "added_at": "2026-12-04T12:18:13-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 98,
    "title": "Emergency at Russia's main nuclear research centre leaves 5 dead",
    "desc": "An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the country's Emergency Ministry said Friday.",
    "src": "CBC",
@@ -1362,7 +1376,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 98,
+   "n": 99,
    "title": "EC plans fusion framework, calls for new test facilities",
    "desc": "In its new strategy for developing fusion energy in the European Union, the European Commission has committed to proposing a regulatory framework for fusion before 2030 and has outlined a road map for commercializing fusion…",
    "src": "American Nuclear Society",
@@ -1376,7 +1390,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 99,
+   "n": 100,
    "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
    "desc": "But it is unclear whether a working nuclear reactor has been installed, or when the vessel would be deployed.",
    "src": "The Straits Times",
@@ -1390,7 +1404,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 100,
+   "n": 101,
    "title": "Nuclear power, clean energy and endangered species are all affected by the BAAJA bill—here’s what to know",
    "desc": "Trump is signing a massive permitting bill that has proved controversial among environmental and tribal advocates",
    "src": "Scientific American",
@@ -1404,7 +1418,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 101,
+   "n": 102,
    "title": "Huawei Digital Power advances grid-forming validation with Fraunhofer IWES and launches a BESS value quantification tool developed in collab",
    "desc": "Combining VDE FNN-based grid-forming testing with transparent techno-economic analysis with VDE to support grid stability and battery storage bankability",
    "src": "Data Center Dynamics",
@@ -1418,7 +1432,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 102,
+   "n": 103,
    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
    "desc": "The government says it supports the decision by Neso's board that fresh leadership was needed",
    "src": "BBC",
@@ -1432,7 +1446,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 103,
+   "n": 104,
    "title": "Fire at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
    "desc": "The authorities said that the situation was under control.",
    "src": "The New York Times",
@@ -1446,7 +1460,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 104,
+   "n": 105,
    "title": "Kyiv will not be broken by Russia's winter assault, mayor says",
    "desc": "KYIV, Dec 4 - Kyiv Mayor Vitali Klitschko has said Ukraine's capital will not be broken by Moscow's winter assault on its power grid and transport links as it races to shield critical infrastructure against a Russian bombing campaign.",
    "src": "The Straits Times",
@@ -1460,7 +1474,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 105,
+   "n": 106,
    "title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
    "desc": "Expected to last through to June 30 2027",
    "src": "Data Center Dynamics",
@@ -1474,7 +1488,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 106,
+   "n": 107,
    "title": "Quectel Expands European Antenna Distribution with EBDS Partnership",
    "desc": "Quectel Wireless Solutions is expanding its European antenna distribution network through a partnership with EBDS Wireless & Antennas. The agreement covers France, Belgium, the Netherlands, Luxembourg, and Switzerland. Based near Grenoble, France, EBDS specializes in industrial wireless communicatio",
    "src": "Eenewseurope",
@@ -1488,7 +1502,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 107,
+   "n": 108,
    "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
    "desc": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
    "src": "BBC",
@@ -1502,7 +1516,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 108,
+   "n": 109,
    "title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-",
    "desc": "Maggie Eastland / Bloomberg : Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen.",
    "src": "Techmeme",
@@ -1516,7 +1530,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 109,
+   "n": 110,
    "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
    "desc": "An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang’s prepared remarks for a Senate hearing on Thursday, as the chipmaker faces…",
    "src": "South China Morning Post",
@@ -1530,7 +1544,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 110,
+   "n": 111,
    "title": "Nvidia fallout hastens global investor exodus from TSMC shares",
    "desc": "Its shares have seen foreign ownership drop to around 68%, the lowest since 2005.",
    "src": "The Straits Times",
@@ -1544,7 +1558,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 111,
+   "n": 112,
    "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
    "desc": "New U.S. rules restrict remote access to advanced Nvidia computing power by Chinese companies.",
    "src": "CNBC",
@@ -1558,7 +1572,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 112,
+   "n": 113,
    "title": "Catherine O'Hara auction highlights fab fashion and quirky props collected during her career | CBC News",
    "desc": "An upcoming auction will dive into Catherine O'Hara's five-decade long career, showcasing a trove of fabulous fashions, original artwork, props, scripts and personal ephemera from the personal collection of the Canadian comedy icon, who died in January .",
    "src": "CBC",
@@ -1572,7 +1586,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 113,
+   "n": 114,
    "title": "STMicro agrees to acquire photonics specialist PICadvanced for an undisclosed sum, as it expands chip production capabilities to meet data c",
    "desc": "Mauro Orru / Wall Street Journal : STMicro agrees to acquire photonics specialist PICadvanced for an undisclosed sum, as it expands chip production capabilities to meet data center demand — The deal is for an undisclosed sum and is expected to close by the end of the year — STMicroelectronics said i",
    "src": "Techmeme",
@@ -1586,7 +1600,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 114,
+   "n": 115,
    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
    "desc": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
    "src": "CNBC",
@@ -1600,7 +1614,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 115,
+   "n": 116,
    "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
    "desc": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
    "src": "CNBC",
@@ -1614,7 +1628,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 116,
+   "n": 117,
    "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
    "desc": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about…",
    "src": "The Record",
@@ -1628,7 +1642,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 117,
+   "n": 118,
    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
    "desc": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
    "src": "Ars Technica",
@@ -1642,7 +1656,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "‘All Hands On Deck’: How to Understand the NSA’s and Big Tech’s Encryption Warnings",
    "desc": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
    "src": "WIRED",
@@ -1656,7 +1670,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
    "desc": "'This is a strategic call to arms. It is not a tactical emergency'",
    "src": "The Register",
@@ -1670,7 +1684,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize post-quantum security, saying it has been \"preparing for years\" and upgr",
    "desc": "",
    "src": "Techmeme",
@@ -1684,7 +1698,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
    "desc": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
    "src": "CNBC",
@@ -1698,7 +1712,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development",
    "desc": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure…",
    "src": "The Quantum Insider",
@@ -1712,7 +1726,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 123,
+   "n": 124,
    "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
    "desc": "Insider Brief PRESS RELEASE — SEALSQ Corp (Nasdaq: LAES, Euronext Growth Paris: LAES), (“SEALSQ” or “Company”), a developer of secure semiconductors, PKI, and Post-Quantum technology hardware and software products, today provided…",
    "src": "The Quantum Insider",
@@ -1726,7 +1740,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
    "desc": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
    "src": "CNBC",
@@ -1740,7 +1754,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
    "desc": "Insider Brief PRESS RELEASE — The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a growing market. At the VTT Kvanttinova Hub cleanroom, companies will be able to ",
    "src": "Thequantuminsider",
