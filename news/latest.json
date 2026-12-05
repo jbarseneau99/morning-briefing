@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated_at": "2026-12-04T21:23:50-0500",
+ "updated_at": "2026-12-04T22:18:03-0500",
  "built_at": "2026-12-04T05:45:00-0500",
  "stories": [
   {
@@ -740,7 +740,7 @@
    "sub": ""
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Ethiopia backs plans for Prime Minister Abiy Ahmed to become president",
    "desc": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
    "src": "BBC",
@@ -756,7 +756,7 @@
    "sub": ""
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "The Gambia’s Barrow seeks re-election on a broken promise",
    "desc": "The president is seeking a third term under the constitution he repeatedly pledged to replace.",
    "src": "Al Jazeera",
@@ -772,7 +772,7 @@
    "sub": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
    "desc": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
    "src": "BBC",
@@ -788,7 +788,7 @@
    "sub": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "China-Africa: Beijing increasingly attractive to young African migrants, study shows",
    "desc": "Economic and educational opportunities remain key drivers of migration in several African countries.",
    "src": "BBC",
@@ -804,7 +804,7 @@
    "sub": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "Zellige mosaic row puts Unesco in the middle of Morocco-Algeria rivalry",
    "desc": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
    "src": "BBC",
@@ -900,7 +900,7 @@
    "sub": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Gambian President Adama Barrow seeks controversial third term",
    "desc": "In tonight's edition: As The Gambia prepares for elections, President Adama Barrow says he would pursue a new constitution and presidential term limits if re-elected for a third term. Also, Somali women drive business, but outdated criteria and bias still shut them out of institutional finance. Plus",
    "src": "France 24",
@@ -916,7 +916,7 @@
    "sub": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "Gambian presidential election: Country divided over ban on FGM",
    "desc": "On Saturday December 5, Gambians head to the polls for a presidential election. Among the candidates challenging incumbent President Adama Barrow is Almameh Gibba, who openly supports the practice of female genital mutilation (FGM), as a fierce debate over the issue continues to grip the country. Ac",
    "src": "France 24",
@@ -980,7 +980,7 @@
    "sub": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
    "desc": "First, Ethiopian lawmakers change the country's 1995 constitution - moving from a parliamentary system to presidential one - permitting PM Abiy Ahmed to remain in power as the country's first president. Then, Ugandan human rights activist Praise Aloikin Opoloje remains missing. 10 days since she was",
    "src": "France 24",
@@ -993,6 +993,22 @@
    "region": "Africa",
    "topic": "Politics & elections",
    "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 55,
+   "title": "Australia's southeast faces high bushfire risk in heatwave",
+   "desc": "SYDNEY, Dec 5 - Australian authorities warned of high fire danger on Saturday as the country's southeast endured the second day of a heatwave in what is expected to be a challenging summer for bushfires.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/asia/australias-southeast-faces-high-bushfire-risk-in-heatwave",
+   "dt": "Dec 4",
+   "img": "b33cac0b6f.jpg",
+   "id": "ub33cac0b6f",
+   "added_at": "2026-12-04T22:18:03-0500",
+   "new": true,
+   "region": "Asia-Pacific",
+   "topic": "Climate & disasters",
+   "cat": "Asia-Pacific",
    "sub": ""
   }
  ]
