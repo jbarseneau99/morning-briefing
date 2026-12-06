@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated_at": "2026-12-06T09:17:38-0500",
+ "updated_at": "2026-12-06T10:21:44-0500",
  "built_at": "2026-12-06T05:45:00-0500",
  "stories": [
   {
@@ -1069,6 +1069,20 @@
   },
   {
    "n": 77,
+   "title": "Steam game lets you build your own GPU from scratch — title turns engineering problems into a factory simulation while teaching you about lo",
+   "desc": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
+   "dt": "Dec 6",
+   "img": "734b88411a.jpg",
+   "id": "u734b88411a",
+   "added_at": "2026-12-06T10:21:44-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 78,
    "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
    "desc": "Insider Brief PRESS RELEASE — Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc.",
    "src": "The Quantum Insider",
@@ -1082,7 +1096,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 78,
+   "n": 79,
    "title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
    "desc": "Insider Brief PRESS RELEASE — Quantum computing company Diraq today announced its expansion into the United Kingdom.",
    "src": "The Quantum Insider",
@@ -1096,7 +1110,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 79,
+   "n": 80,
    "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
    "desc": "Insider Brief PRESS RELEASE — IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing.",
    "src": "The Quantum Insider",
@@ -1110,7 +1124,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 80,
+   "n": 81,
    "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
    "desc": "Insider Brief PRESS RELEASE — OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK’s future fault-tolerant quantum computing infrastructure, strengthening the country’s…",
    "src": "The Quantum Insider",
@@ -1124,7 +1138,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 81,
+   "n": 82,
    "title": "Guest Post -- Six Layers, Six Gaps: Where Quantum Computing Stands Today",
    "desc": "Guest Post by Komala S Madineedi What’s working, what’s missing, and the signals that could mark the quantum industry’s next stage of development. In an earlier article for The Quantum Insider, I explored what quantum computing might learn from the evolution of the modern data center: how technology",
    "src": "Thequantuminsider",
