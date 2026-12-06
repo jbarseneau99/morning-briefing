@@ -1,0 +1,737 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Global News · Morning Briefing · Dec 5, 2026</title>
+<link rel="manifest" href="/morning-briefing/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/morning-briefing/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1b19" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pin-h:96px;
+  --bg:#f4f1eb;--paper:#fffcf7;--ink:#141311;--mut:#5c5a55;--line:#ddd8ce;--rule:#141311;
+  --acc:#9b2c1a;--wash:#eeeae2;--up:#1f6b3a;--dn:#9b2c1a;--ne:#6a6862;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:light;overscroll-behavior-y:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;padding-top:var(--pin-h);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--acc)}
+.frame{display:block}
+.stick{position:fixed;top:0;left:0;right:0;width:100%;z-index:80;background:var(--bg);border-top:2px solid var(--rule);border-bottom:1px solid var(--line);box-shadow:0 8px 18px -12px rgba(20,19,17,.2);padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+.pin{display:flex;align-items:center;min-height:48px;box-sizing:border-box;position:relative}
+header{max-width:none;margin:0;padding:0 12px;display:flex;align-items:center;min-height:48px;box-sizing:border-box}
+.mast{display:flex;align-items:center;gap:8px;min-width:0;flex:1;border-top:0;padding:0;min-height:48px;box-sizing:border-box}
+.nav-util{max-width:none;margin:0 0 0 auto;padding:0 8px 0 0;display:flex;align-items:center;gap:0;border-bottom:0;min-width:0;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-height:48px;box-sizing:border-box}
+.side{max-width:900px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1fr auto;grid-template-areas:"crumb crumb" "secs cut";align-items:end;column-gap:12px}
+.side:not(:has(.nav-cut:not([hidden]))){grid-template-areas:"crumb crumb" "secs secs"}
+.nav-util::-webkit-scrollbar{display:none}
+.nav-util a{font:600 11.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:0;margin-right:16px;color:var(--mut);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;display:inline-flex;align-items:center;min-height:44px;min-width:44px;flex:0 0 auto;white-space:nowrap;box-sizing:border-box}
+.nav-util a:hover{color:var(--ink)}
+.nav-util a.on,.nav-util a[aria-current=page]{color:var(--ink);border-bottom-color:var(--ink)}
+.nav-crumb{grid-area:crumb;font-size:12.5px;color:var(--mut);padding:7px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.nav-crumb a{color:var(--mut);text-decoration:none}
+.nav-crumb a:hover{color:var(--acc)}
+.nav-crumb .here{color:var(--ink)}
+.nav-crumb .sep{margin:0 .15em;color:var(--mut)}
+.nav-secs{grid-area:secs;display:flex;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;flex-wrap:nowrap;scrollbar-width:none;gap:0;-webkit-overflow-scrolling:touch;border-bottom:1px solid var(--line)}
+.nav-secs::-webkit-scrollbar{display:none}
+.nav-secs button{flex:0 0 auto;font:600 15px/1 var(--sans);padding:0 8px;margin-right:8px;border:0;background:none;cursor:pointer;color:var(--mut);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;border-radius:0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;box-sizing:border-box}
+.nav-secs button:hover{color:var(--ink)}
+.nav-secs button.on{color:var(--ink);border-bottom-color:var(--acc)}
+.nav-secs button.spy{color:var(--ink)}
+.nav-cut{grid-area:cut;display:flex;align-items:center;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.nav-crumb[hidden],.nav-cut[hidden]{display:none!important}
+.nav-cut button{font:600 11px/1 var(--sans);letter-spacing:.03em;padding:0 10px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;margin:0 0 0 -1px;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.nav-cut button:first-child{margin-left:0;border-radius:3px 0 0 3px}
+.nav-cut button:last-child{border-radius:0 3px 3px 0}
+.nav-cut button.on{background:var(--ink);color:var(--paper);border-color:var(--ink);position:relative;z-index:1}
+.nav-cut[hidden]{display:none}
+section,.row,.sub,.ch{scroll-margin-top:calc(var(--pin-h) + 12px)}
+.kicker{display:none}
+.logo-link{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;min-width:44px;min-height:44px;color:var(--ink);text-decoration:none}
+.logo-mark{width:24px;height:24px;display:block;flex:0 0 auto;color:var(--ink)}
+.logo-word{height:22px;width:auto;aspect-ratio:1000/258.41;display:block;flex:0 0 auto}
+.logo-dark{display:none}
+.byline{margin:0;color:var(--mut);font:500 10px/1.2 var(--sans);letter-spacing:.08em;font-variant-caps:all-small-caps;text-transform:lowercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.byline .sep{font-variant-caps:normal;letter-spacing:0;margin:0 .35em}
+.byline .ed{font-variant-caps:normal;letter-spacing:.01em;font-weight:400;text-transform:none;color:var(--mut)}
+header h1{margin:0;font:650 15px/1.1 var(--serif);letter-spacing:-.02em;white-space:nowrap;min-width:0}
+header h1 a{color:inherit;text-decoration:none}
+.ed{margin:0;color:var(--mut);font-size:10px;letter-spacing:.01em}
+#send{display:none;flex:0 0 auto;margin-left:auto;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;padding:0 8px;cursor:pointer;font:600 10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;min-height:32px;align-items:center;justify-content:center}
+#send:hover{background:var(--ink);color:var(--paper)}
+main{max-width:900px;margin:0 auto;padding:16px 20px max(72px,calc(72px + env(safe-area-inset-bottom,0px)))}
+section{background:transparent;border:0;border-radius:0;margin:1.8rem 0 0;overflow:visible}
+.view>section:first-child{margin-top:.4rem}
+.ch{display:flex;align-items:baseline;gap:10px;padding:0 0 10px;cursor:pointer;user-select:none;border-bottom:2px solid var(--rule)}
+.ch h2{margin:0;font:650 1.45rem/1.15 var(--serif);flex:1;letter-spacing:-.015em}
+.car{transition:transform .2s;color:var(--mut);font-size:13px;line-height:1}
+section.closed .car{transform:rotate(-90deg)}
+section.closed .body{display:none}
+section.closed .ch{border-bottom-width:1px;border-bottom-color:var(--line)}
+.top{padding:14px 0 4px}
+.top h4{margin:0 0 8px;font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.top ol{margin:0;padding-left:1.15rem;font-size:15px}
+.top li{min-height:44px;padding:8px 0;box-sizing:border-box}
+.top a{color:var(--ink);text-decoration:none;font-family:var(--serif);font-weight:550}
+.top a:hover{color:var(--acc)}
+.sh{display:flex;align-items:center;gap:8px;padding:18px 0 2px}
+.sh span.t{flex:1;font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.row{display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.sh+.row{border-top:0;padding-top:10px}
+.th,.ph{flex:0 0 120px;flex-shrink:0;align-self:flex-start;width:120px;aspect-ratio:3/2;height:auto;border-radius:2px;object-fit:cover;background:var(--wash)}
+.ph{display:flex;align-items:center;justify-content:center;color:#9a968e;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.tx{flex:1;min-width:0}
+.tx b{display:block;font:600 1.12rem/1.28 var(--serif);letter-spacing:-.01em}
+.tx .n{color:var(--mut);font-weight:500;margin-right:.4em;font-variant-numeric:tabular-nums;font-family:var(--sans);font-size:.86em}
+.tx p{margin:4px 0 0;color:#3a3834;font-size:15px;line-height:1.45}
+.tx a{color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.02em;text-decoration:none}
+.tx a:hover{text-decoration:underline}
+.dt{color:var(--mut);font-size:13px}
+.more{display:none}
+.sub.open .more{display:flex}
+.mt{margin:2px 0 8px;border:0;background:none;color:var(--mut);cursor:pointer;font:600 13px/1.4 var(--sans);padding:0;letter-spacing:.02em;min-height:44px;display:inline-flex;align-items:center}
+.mt:hover{color:var(--acc)}
+.v{display:flex;flex-direction:column;gap:0;align-items:center;flex:0 0 auto;margin-left:4px}
+.v button{border:0;background:transparent;border-radius:3px;cursor:pointer;font-size:14px;padding:0;opacity:.4;line-height:1;color:var(--ink);min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.v button:hover{opacity:1;background:var(--wash)}
+.v button.on{opacity:1}
+.v button.on.up{background:#e7f1ea;color:var(--up)}
+.v button.on.dn{background:#f6e8e4;color:var(--dn)}
+.v button.on.ne{background:var(--wash);color:var(--ne)}
+.ch .v,.sh .v{flex-direction:row;align-items:center}
+.ch .v button{font-size:14px}
+@media(max-width:599px){
+  .pin,.side{display:contents}
+  .stick{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"header util" "feeds feeds" "crumb crumb" "secs cut";column-gap:4px;align-items:center}
+  .stick:not(:has(.nav-cut:not([hidden]))){grid-template-areas:"header util" "feeds feeds" "crumb crumb" "secs secs"}
+  header{grid-area:header;max-width:none;padding:0 0 0 12px;min-height:48px}
+  .nav-util{grid-area:util;max-width:none;padding:0 12px 0 4px;min-height:48px}
+  .nav-cut{grid-area:cut;justify-content:flex-end;padding:0 12px 0 0;border-bottom:0}
+  .nav-crumb{padding-left:12px;padding-right:12px}
+  .nav-secs{padding:0 12px}
+  main{padding-left:14px;padding-right:14px}
+  header h1{font-size:14px}
+  .logo-word,.byline,#send{display:none!important}
+  .nav-util a{margin-right:8px}
+  .nav-secs button{margin-right:12px;font-size:14px}
+  .pin.scrolled .nav-crumb{padding-top:2px;font-size:12px}
+  .th,.ph{flex:0 0 76px;flex-shrink:0;align-self:flex-start;width:76px;aspect-ratio:3/2;height:auto;object-fit:cover}
+  .tx b{font-size:1.02rem}
+  .tx p{font-size:14px}
+  .row{gap:10px;padding:10px 0}
+}
+@media(max-width:430px){
+  header{padding-left:10px}
+  .nav-util{padding-right:10px}
+  .nav-cut{padding-right:10px}
+  .nav-crumb,.nav-secs,main{padding-left:12px;padding-right:12px}
+  header h1{font-size:13.5px}
+  .tx b{font-size:1rem}
+  .tx p{font-size:13.5px;line-height:1.4}
+  .row{gap:8px;padding:8px 0}
+  .th,.ph{flex:0 0 72px;width:72px}
+}
+@media(max-height:420px) and (min-aspect-ratio:5/4){
+  .byline,.logo-word,#send{display:none!important}
+  header h1{font-size:13.5px}
+}
+@media(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4){
+  body{padding-top:0}.frame{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);grid-template-rows:var(--pin-h) 1fr;grid-template-areas:"pin pin" "side main";align-items:start;width:100%;max-width:1400px;margin:0 auto}
+  .stick{display:contents;position:static;padding:0;border:0;box-shadow:none;background:transparent}
+  .pin{grid-area:pin;position:fixed;top:0;left:0;right:0;width:auto;z-index:80;min-height:0;background:var(--bg);border-top:2px solid var(--rule);border-bottom:1px solid var(--line);box-shadow:0 8px 18px -12px rgba(20,19,17,.2);padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+  .pin{display:flex;align-items:center;min-height:0;box-sizing:border-box}
+  header,.nav-util{max-width:none;margin:0}
+  header{flex:1;min-width:0;padding:0 12px 0 16px;min-height:52px}
+  .mast{min-height:52px}
+  .nav-util{flex:0 0 auto;padding:0 16px 0 8px;min-height:52px;border-bottom:0}
+  #send{display:inline-flex}
+  .side{grid-area:side;display:block;position:-webkit-sticky;position:sticky;top:var(--pin-h);z-index:40;align-self:start;box-sizing:border-box;width:100%;max-width:none;margin:0;height:calc(100dvh - var(--pin-h) - env(safe-area-inset-bottom,0px));overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:var(--bg);border-right:1px solid var(--line);padding:16px 16px max(24px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+  .nav-crumb{display:block;white-space:normal;overflow:visible;text-overflow:unset;padding:0 0 12px;line-height:1.4}
+  .nav-cut{display:flex;justify-content:flex-start;border-bottom:0;padding:0 0 14px;margin:0}
+  .nav-secs{display:flex;flex-direction:column;align-items:stretch;overflow:visible;flex-wrap:nowrap;border-bottom:0;margin:0;padding:0;gap:0}
+  .nav-secs button{width:100%;margin:0;padding:0 12px;justify-content:flex-start;text-align:left;white-space:normal;border-bottom:0;border-left:2px solid transparent;border-radius:0;min-height:44px;min-width:44px}
+  .nav-secs button.on,.nav-secs button.spy{border-left-color:var(--acc);background:var(--wash);color:var(--ink)}
+  main{grid-area:main;max-width:none;margin:0;padding:16px 20px max(72px,calc(32px + env(safe-area-inset-bottom,0px))) 24px;container-type:inline-size;container-name:stories}
+  .row{padding:12px 0}
+  .th,.ph{flex:0 0 100px;width:100px}
+}
+@container stories (min-width:520px){
+  .sub{display:grid;grid-template-columns:1fr 1fr;column-gap:20px;align-items:start}
+  .sub>.sh,.sub>.mt{grid-column:1/-1}
+  .th,.ph{flex:0 0 72px;width:72px}
+  .tx b{font-size:1.05rem}
+  .tx p{font-size:14px}
+}
+@media(horizontal-viewport-segments:2){
+  .frame{grid-template-columns:env(viewport-segment-width 0 0,1fr) env(viewport-segment-width 1 0,3fr)}
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#1c1b19;--paper:#24221f;--ink:#f3efe6;--mut:#a8a49a;--line:#3a3732;--rule:#f3efe6;--acc:#e06a4f;--wash:#2c2a26;--up:#7dcea0;--dn:#e06a4f;--ne:#b0aca3}
+  html{color-scheme:dark}
+  body{background:var(--bg);color:var(--ink)}
+  .stick,.pin,.side{box-shadow:none}
+  .stick,.pin{box-shadow:0 8px 18px -12px rgba(0,0,0,.55)}
+  .tx p{color:#d7d2c8}
+  .ph{color:#7a756c}
+  #send:hover{background:var(--ink);color:var(--bg)}
+  .nav-cut button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .v button.on.up{background:#1d3a2a;color:var(--up)}
+  .v button.on.dn{background:#3a221e;color:var(--dn)}
+  .v button.on.ne{background:var(--wash);color:var(--ne)}
+  .logo-word.logo-light{display:none}
+  .logo-word.logo-dark{display:block}
+  .logo-mark{color:var(--ink)}
+}
+@media (display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui){
+  .stick,.pin{padding-top:env(safe-area-inset-top,0px)}
+}
+
+#refresh{flex:0 0 auto;width:44px;height:44px;margin:0;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;border-radius:0}
+#refresh:hover{color:var(--acc)}
+#refresh svg{width:20px;height:20px;display:block}
+#refresh.busy svg{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.updated{flex:0 0 auto;color:var(--mut);font:500 10px/1 var(--sans);letter-spacing:.04em;white-space:nowrap;margin:0 4px 0 0}
+#refresh-bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--acc);transform-origin:left;transform:scaleX(0);pointer-events:none;z-index:90}
+#refresh-bar.on{display:block;animation:loadbar 1s ease-in-out infinite}
+@keyframes loadbar{0%{transform:scaleX(0);opacity:.3}50%{transform:scaleX(1);opacity:1}100%{transform:scaleX(0);opacity:.3}}
+.tag-new{display:inline-block;margin:0 6px 0 0;padding:1px 5px;border:1px solid var(--acc);color:var(--acc);font:650 9px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;vertical-align:middle}
+.row.fresh{animation:freshfade 2.8s ease}
+@keyframes freshfade{0%{background:color-mix(in srgb,var(--acc) 16%,transparent)}100%{background:transparent}}
+#toast{position:fixed;left:50%;bottom:max(24px,calc(16px + env(safe-area-inset-bottom,0px)));transform:translateX(-50%);background:var(--ink);color:var(--paper);font:600 13px/1.3 var(--sans);letter-spacing:.02em;padding:10px 16px;border-radius:2px;z-index:200;box-shadow:0 8px 24px rgba(20,19,17,.25);opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
+
+/* in-app reader */
+.row .th,.row .ph,.row .tx b,.row .rlink{cursor:pointer}
+a.rlink{display:flex;gap:inherit;align-items:flex-start;flex:1;min-width:0;color:inherit;text-decoration:none;-webkit-tap-highlight-color:rgba(155,44,26,.12)}
+a.rlink:hover b{color:var(--acc)}
+.row .rs{color:var(--acc);font:600 13px/1.4 var(--sans)}
+.buildstamp{margin:24px 0 8px;padding:0 4px;color:var(--mut);font:500 10px/1.2 var(--sans);letter-spacing:.06em;opacity:.7}
+#reader{display:none;background:var(--bg);min-width:0;box-sizing:border-box}
+body.reading{overflow:hidden;overscroll-behavior:none;height:100vh;height:-webkit-fill-available;height:100dvh}
+body.reading .buildstamp{display:none!important}
+body.reading #m{display:none!important}
+body.reading #reader{
+  display:flex;flex-direction:column;
+  position:fixed;z-index:50;
+  top:var(--pin-h);left:0;right:0;bottom:0;
+  width:auto;
+  height:calc(100vh - var(--pin-h));
+  height:calc(100dvh - var(--pin-h));
+  min-height:calc(100vh - var(--pin-h));
+  min-height:calc(100dvh - var(--pin-h));
+  padding:0 16px env(safe-area-inset-bottom,0px);
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  overflow:hidden;
+  background:var(--bg);
+}
+.rbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;position:relative;top:auto;z-index:5;flex:0 0 auto;background:var(--bg);border-bottom:1px solid var(--line);padding:4px 0 8px;margin:0 0 12px}
+#rback{flex:0 0 auto;width:44px;height:44px;margin:0;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+#rback:hover{color:var(--acc)}
+#rback svg{display:block}
+.rsrc{font:650 11.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);min-width:0}
+.rorig{margin-left:auto;font:600 12px/1 var(--sans);letter-spacing:.04em;color:var(--acc);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 4px;white-space:nowrap}
+.rorig:hover{text-decoration:underline}
+#rvotes{flex:0 0 auto}
+#rbody{max-width:720px;flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#rbody.loading{display:flex;align-items:center;justify-content:center;min-height:0;flex:1 1 auto;color:var(--mut)}
+#rbody .rspinner{width:28px;height:28px;border:2px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:spin .8s linear infinite}
+#rbody h1{font:600 1.7rem/1.25 var(--serif);margin:0 0 8px;color:var(--ink)}
+#rbody .rby{margin:0 0 16px;color:var(--mut);font:500 14px/1.4 var(--sans)}
+#rbody .rby .rdate{font-weight:400}
+#rbody .rhero{display:block;width:100%;max-height:360px;object-fit:cover;border-radius:2px;margin:0 0 20px;background:var(--wash)}
+#rbody .rhtml{font:400 1.05rem/1.65 var(--serif);color:var(--ink)}
+#rbody .rhtml p,#rbody .rhtml li{margin:0 0 1em}
+#rbody .rhtml h2,#rbody .rhtml h3,#rbody .rhtml h4{font-family:var(--serif);font-weight:600;line-height:1.3;margin:1.4em 0 .5em}
+#rbody .rhtml img{max-width:100%;height:auto;border-radius:2px;margin:.4em 0}
+#rbody .rhtml a{color:var(--acc)}
+#rbody .rhtml blockquote{margin:0 0 1em;padding:0 0 0 14px;border-left:2px solid var(--line);color:var(--mut)}
+#rbody .rhtml .trimmed{color:var(--mut);letter-spacing:.2em}
+#rbody .rnote{background:var(--wash);border:1px solid var(--line);padding:14px 16px;margin:0 0 16px;font:400 15px/1.5 var(--sans);color:var(--ink)}
+#rbody .rnote a{color:var(--acc)}
+#rbody .rsum{font:400 1.05rem/1.6 var(--serif);margin:0 0 1em}
+@media(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4){
+  body.reading .frame{height:100vh;height:100dvh;overflow:hidden;align-items:stretch}
+  #reader{grid-area:main;max-width:none;margin:0;display:none;flex-direction:column}
+  body.reading #reader{
+    display:flex;flex-direction:column;
+    position:relative;z-index:auto;
+    top:auto;left:auto;right:auto;bottom:auto;
+    width:auto;max-width:none;margin:0;
+    height:calc(100vh - var(--pin-h));
+    height:calc(100dvh - var(--pin-h));
+    min-height:calc(100vh - var(--pin-h));
+    min-height:calc(100dvh - var(--pin-h));
+    padding:0 20px env(safe-area-inset-bottom,0px) 24px;
+    overflow:hidden;
+    background:var(--bg);
+  }
+  .rbar{top:auto;flex:0 0 auto}
+  #rbody{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+}
+@media(max-width:599px){.updated,#send{display:none!important}}
+
+.nav-feeds{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch;gap:0}
+.nav-feeds::-webkit-scrollbar{display:none}
+.nav-feeds a{flex:0 0 auto;font:600 13.5px/1 var(--sans);padding:0 8px;margin-right:8px;color:var(--mut);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}
+.nav-feeds a:hover{color:var(--ink)}
+.nav-feeds a.on,.nav-feeds a[aria-current=page]{color:var(--ink);border-bottom-color:var(--ink)}
+@media(max-width:599px){
+  .nav-feeds{grid-area:feeds;padding:0 12px}
+}
+@media(max-height:420px) and (min-aspect-ratio:5/4){
+  .nav-feeds{display:none}
+}
+@media(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4){
+  .nav-feeds{display:flex;flex-direction:column;align-items:stretch;overflow:visible;flex-wrap:nowrap;border-bottom:1px solid var(--line);margin:0 0 12px;padding:0 0 8px}
+  .nav-feeds a{width:100%;margin:0;padding:0 12px;justify-content:flex-start;text-align:left;white-space:normal;border-bottom:0;border-left:2px solid transparent;min-height:40px}
+  .nav-feeds a.on,.nav-feeds a[aria-current=page]{border-bottom:0;border-left-color:var(--ink);background:var(--wash);color:var(--ink)}
+  .nav-feeds a:hover,.nav-feeds a:focus{color:var(--ink);background:var(--wash)}
+}
+</style></head><body>
+<div class="frame">
+<div class="stick" id="stick">
+<div class="pin" id="pin">
+<header><div class="mast"><a class="logo-link" href="https://www.33fg.com/" target="_blank" rel="noopener" aria-label="Mach33"><svg class="logo-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M500,68.71C261.8,68.71,68.71,261.81,68.71,500c0,238.2,193.09,431.29,431.29,431.29c238.19,0,431.29-193.09,431.29-431.29
+	C931.29,261.81,738.19,68.71,500,68.71z M246.22,740.08l-8.24-19.42c81.2-14.71,181.82-62.96,181.82-145.34
+	c0-69.43-73.55-90.03-113.56-90.03l-5.3-15.89c68.26-49.42,95.33-79.43,95.33-122.39c0-39.42-22.95-44.72-37.66-44.72
+	c-24.72,0-54.14,14.13-81.21,32.37l-11.76-17.07l81.79-57.66c38.83,0,135.92,13.53,135.92,90.03c0,62.96-60.61,97.67-89.44,104.15
+	c27.07,0,117.1,13.53,117.1,100.03C511.01,669.47,325.66,728.9,246.22,740.08z M487.47,740.08l-8.24-19.42
+	c81.21-14.71,181.82-62.96,181.82-145.34c0-69.43-73.55-90.03-113.56-90.03l-5.3-15.89c68.26-49.42,95.33-79.43,95.33-122.39
+	c0-39.42-22.95-44.72-37.66-44.72c-24.71,0-54.14,14.13-81.2,32.37l-11.77-17.07l81.79-57.66c38.83,0,135.92,13.53,135.92,90.03
+	c0,62.96-60.6,97.67-89.44,104.15c27.07,0,117.1,13.53,117.1,100.03C752.26,669.47,566.91,728.9,487.47,740.08z"/></svg><img class="logo-word logo-light" src="/morning-briefing/img/mach33-wordmark-black.svg?v=3" alt="" width="85" height="22"><img class="logo-word logo-dark" src="/morning-briefing/img/mach33-wordmark-white.svg?v=3" alt="" width="85" height="22"></a><h1><a href="../">Morning Briefing</a></h1><p class="byline">for J. Brant Arseneau<span class="sep"> · </span><span class="ed">Saturday, December 5, 2026</span></p><button type="button" id="refresh" aria-label="Refresh news" title="Refresh news"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg></button><span id="updated" class="updated" hidden></span><div id="refresh-bar" hidden></div><button id="send">Feedback</button></div></header>
+<nav class="nav-util" aria-label="Edition"><a href="../#today" class="on" aria-current="page">Today</a><a href="../#history">History</a><a href="../#likes">Likes</a></nav>
+</div>
+<aside class="side" id="side">
+  <nav class="nav-feeds" aria-label="Feeds"><a href="../news/" data-feed="news">Global News</a><a href="../scitech/" data-feed="scitech">Science &amp; Technology</a><a href="../papers/" data-feed="papers">Research Papers</a></nav>
+  <nav class="nav-crumb" id="crumb" aria-label="Breadcrumb" hidden></nav>
+  <div class="nav-cut" id="cutslot" hidden></div>
+  <nav class="nav-secs" id="secs" aria-label="Sections"></nav>
+</aside>
+</div>
+<main id="m"></main>
+<article id="reader" hidden>
+  <div class="rbar">
+    <button type="button" id="rback" aria-label="Back to stories" title="Back">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <span id="rsrc" class="rsrc"></span>
+    <a id="rorig" class="rorig" target="_blank" rel="noopener">Open original</a>
+    <span id="rvotes"></span>
+  </div>
+  <div id="rbody"></div>
+</article>
+</div>
+<p class="buildstamp">v20261205-2314</p>
+<script>
+const DATA={"views": [["region", "By region", [{"cat": "North America", "subs": [{"sub": "", "items": [[1, "China-linked hackers may have used AI to attack FBI and CIA, NYT reports.", "US officials tell The New York Times that they’re “more confident” that individuals with ties to China carried out the recent cyberattacks on federal agencies, citing the use of an open-source AI platform called Artex,…", "The Verge", "https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports", "Dec 4", "f38df49333.jpg", "uf38df49333", "2026-12-05T05:36:18-0500", true], [2, "Trump’s PAC spent $471 million on midterms as Republicans suffered historic losses", "President Donald Trump’s main political group spent $471 million as it nearly emptied its coffers trying — and failing — to prevent steep losses for the Republican Party in the midterms.", "CNN", "https://www.cnn.com/2026/12/04/politics/trump-pac-midterms-campaign-spending", "Dec 4", "6c8b52b217.jpg", "u6c8b52b217", "2026-12-05T05:36:18-0500", true], [3, "What’s behind Bank of Canada’s hawkish turn? A new economic model and playbook", "The central bank is expected to raise its key rate again on Wednesday as it rethinks its approach to monetary policy", "The Globe and Mail", "https://www.theglobeandmail.com/business/article-bank-of-canada-interest-rates-forecasting-model-economy-energy-prices/", "Dec 4", "8cb576881b.jpg", "u8cb576881b", "2026-12-05T05:36:18-0500", true], [4, "US Ambassador to UN Mike Waltz named as new White House press secretary", "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.", "BBC", "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss", "Dec 5", "ffd2289f66.jpg", "uffd2289f66", "2026-12-05T05:36:18-0500", true], [5, "The $14-billion Capital Power deal shows how much global investors covet infrastructure", "Major investors are easing back on private equity in favour of more predictable cash flows and steadier returns", "The Globe and Mail", "https://www.theglobeandmail.com/business/article-14-billion-capital-power-deal-shows-global-investors-covet/", "Dec 5", "800addedaa.jpg", "u800addedaa", "2026-12-05T05:36:18-0500", true], [6, "US Supreme Court will not stop Fort Hood attacker's execution", "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.", "BBC", "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss", "Dec 4", "65b4340dd3.jpg", "u65b4340dd3", "2026-12-05T05:36:18-0500", true], [7, "Man shot in San Antonio after pursuit by ICE officers", "The man was shot in the torso and taken to the hospital in critical condition for surgery, the city’s police chief said.", "The Texas Tribune", "https://www.texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting/", "Dec 4", "55161b34e9.jpg", "u55161b34e9", "2026-12-05T05:36:18-0500", true], [8, "Junk bond yields top 18% as CCC stress grows. What it means for fund investors", "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.", "CNBC", "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html", "Dec 4", "f29af8c7d3.jpg", "uf29af8c7d3", "2026-12-05T05:36:18-0500", true], [9, "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says", "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.", "The New York Times", "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html", "Dec 5", "", "ue03db0d410", "2026-12-05T07:18:00-0500", true], [10, "Annual Review", "It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?", "The New York Times", "https://www.nytimes.com/2026/12/05/briefing/annual-review.html", "Dec 5", "", "uffaa4ffd99", "2026-12-05T07:18:00-0500", true], [11, "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs", "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.", "The New York Times", "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html", "Dec 5", "", "u783cd38543", "2026-12-05T07:18:00-0500", true], [12, "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future", "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.", "The New York Times", "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html", "Dec 5", "", "u5c23c2cf8c", "2026-12-05T07:18:00-0500", true], [13, "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say", "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.", "The New York Times", "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html", "Dec 5", "", "u84bf75d4cb", "2026-12-05T07:18:00-0500", true], [14, "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites", "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.", "CNBC", "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html", "Dec 5", "68b8fac1a2.jpg", "u68b8fac1a2", "2026-12-05T07:18:00-0500", true]]}]}, {"cat": "Latin America", "subs": [{"sub": "", "items": [[15, "ExxonMobil inspects Petrosinovensa as Venezuela talks widen", "Executives from ExxonMobil inspected Venezuela’s 200,000-barrel-per-day Petrosinovensa oil project this week, four people close to the matter said…", "World Energy News", "https://www.worldenergynews.com/news/exxonmobil-inspects-petrosinovensa-venezuela-talks-widen-780278", "Dec 4", "", "u48c548de2f", "2026-12-05T05:36:18-0500", true], [16, "Cuba condemns plane dropping leaflets for 'violation' of airspace", "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".", "BBC", "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss", "Dec 4", "68b8037d46.jpg", "u68b8037d46", "2026-12-05T05:36:18-0500", true], [17, "Brazil police launch investigation into fires on Indigenous territory", "BRASILIA, Dec 4 - Brazil's Federal Police launched an operation on Friday to investigate suspects allegedly responsible for wildfires that devastated an Indigenous reserve in the state of Minas Gerais in October.", "The Straits Times", "https://www.straitstimes.com/world/brazil-police-launch-investigation-into-fires-on-indigenous-territory", "Dec 4", "dbc6a0c3a7.jpg", "udbc6a0c3a7", "2026-12-05T05:36:18-0500", true], [18, "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence", "The legislation could cut prison terms for those convicted in the January 2023 attacks on the government.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss", "Dec 5", "fb335fe123.jpg", "ufb335fe123", "2026-12-05T10:24:09-0500", true]]}]}, {"cat": "Europe", "subs": [{"sub": "", "items": [[19, "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'", "DOHA, Dec 5 - The head of Britain's MI6 spy agency warned on Saturday of \\\"some difficult times ahead\\\", saying Russia was escalating operations in Europe and artificial intelligence was accelerating conflicts.", "The Straits Times", "https://www.straitstimes.com/world/europe/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable", "Dec 5", "138a715beb.jpg", "u138a715beb", "2026-12-05T05:36:18-0500", true], [20, "Russia's claims of Burnham-Macron call 'a new low', say UK and France", "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.", "BBC", "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss", "Dec 4", "27c5d4d59e.jpg", "u27c5d4d59e", "2026-12-05T05:36:18-0500", true], [21, "EU and UK double down their efforts to curb Russia's 'shadow fleet', used to dodge oil sanctions", "France and the UK co-hosted a meeting of top European diplomats Friday aimed at reigning in Russia's so-called \"shadow fleet\".", "France 24", "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions", "Dec 5", "", "uff679e94ed", "2026-12-05T05:36:18-0500", true], [22, "France and Baltic states seal accord to combat Russia’s hybrid ‘hostilities’", "French Foreign Minister Jean-Noel Barrot is on a three-day tour of the Baltic states.", "The Straits Times", "https://www.straitstimes.com/world/europe/france-and-baltic-states-seal-accord-to-combat-russias-hybrid-hostilities", "Dec 4", "4ee84dadae.jpg", "u4ee84dadae", "2026-12-05T05:36:18-0500", true], [23, "Four killed by Russian attacks on Ukraine, Zelenskiy says", "KYIV, Dec 5 - Four people were killed by Russian attacks on Ukraine overnight and on Saturday morning, Ukrainian President Volodymyr Zelenskiy said, after missiles hit Kyiv and the town of Kaniv where a critical dam across the…", "The Straits Times", "https://www.straitstimes.com/world/europe/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says", "Dec 5", "b744f0b6fe.jpg", "ub744f0b6fe", "2026-12-05T05:36:18-0500", true], [24, "Russia rapidly expands military sites near Finland amid mounting tensions with Europe", "Construction work includes storage facilities and training ground, satellite imagery shows", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-russia-expands-military-sites-near-finland-tensions-with-europe/", "Dec 4", "e9512268ce.jpg", "ue9512268ce", "2026-12-05T05:36:18-0500", true], [25, "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt", "BERLIN, Dec 5 - Three months after victory in elections in the eastern state of Saxony-Anhalt, the far-right Alternative for Germany (AfD) will seek to install its candidate Ulrich Siegmund as the party's first-ever state premier.", "The Straits Times", "https://www.straitstimes.com/world/europe/germanys-afd-in-push-to-appoint-first-ever-state-premier-in-saxony-anhalt", "Dec 5", "d161a14984.jpg", "ud161a14984", "2026-12-05T05:36:18-0500", true], [26, "Outgoing ECB head Christine Lagarde named World Economic Forum chief", "The WEF is best known for its annual summit of political and business elites in Davos, Switzerland.", "The Straits Times", "https://www.straitstimes.com/world/europe/outgoing-ecb-head-christine-lagarde-named-world-economic-forum-chief", "Dec 4", "8def6a0dde.jpg", "u8def6a0dde", "2026-12-05T05:36:18-0500", true], [27, "'There's no way to prepare': The Americans who have witnessed firing squad executions", "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.", "BBC", "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss", "Dec 5", "3b5e799770.jpg", "u3b5e799770", "2026-12-05T07:18:00-0500", true], [28, "Thousands of toys on offer from £1 at Beverley charity sale", "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.", "BBC", "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss", "Dec 5", "a7a6138474.jpg", "ua7a6138474", "2026-12-05T07:18:00-0500", true], [29, "Ethiopia's PM Abiy Ahmed set to become president after major constitutional change", "Ethiopian lawmakers approved major constitutional changes this week that could see Prime Minister Abiy Ahmed stay in power until 2039 as president. Abiy Ahmed has defended the changes, but they've drawn fierce criticism from Ethiopian opposition members, who say the leader is tightening his grip on ", "France 24", "https://www.france24.com/en/ethiopia-s-pm-abiy-ahmed-set-to-become-president-after-major-constitutional-change", "Dec 5", "", "ue5b938948e", "2026-12-05T07:18:00-0500", true], [30, "Gambian presidential election: Voters weigh economic hardship and migration", "Voters are headed to the polls Saturday in the small West African country of Gambia. The incumbent president is running for another five years in office. The high cost of living, unemployment and mass emigration will be at the forefront of voters' concerns. Report by Ophelie Jacobson.", "France 24", "https://www.france24.com/en/gambian-presidential-election-voters-weigh-economic-hardship-and-migration", "Dec 5", "", "u16a98cb06c", "2026-12-05T07:18:00-0500", true]]}]}, {"cat": "Middle East", "subs": [{"sub": "", "items": [[31, "Pilot rescued after US fighter jet downed in Strait of Hormuz", "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".", "BBC", "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss", "Dec 4", "00d160a730.jpg", "u00d160a730", "2026-12-05T05:36:18-0500", true], [32, "Trump calls Iran war’s political toll a ‘small price to pay’ and hints at full-scale war", "Many Republicans have blamed the conflict for the dramatic defeat at the midterm elections.", "The Straits Times", "https://www.straitstimes.com/world/united-states/trump-calls-iran-wars-political-toll-a-small-price-to-pay-and-hints-at-full-scale-war", "Dec 5", "ebe627cee5.jpg", "uebe627cee5", "2026-12-05T05:36:18-0500", true], [33, "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region", "CAIRO, Dec 5 - The Saudi-led coalition fighting Yemen's Houthis said early Saturday it intercepted and destroyed a ballistic missile launched by the Iran-aligned group towards the Riyadh region.", "The Straits Times", "https://www.straitstimes.com/world/middle-east/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-towards-riyadh-region", "Dec 4", "0503496006.jpg", "u0503496006", "2026-12-05T05:36:18-0500", true], [34, "Israel Says It Killed 6 Armed Militants in Southern Syria", "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.", "The New York Times", "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html", "Dec 5", "", "uc4202e6707", "2026-12-05T05:36:18-0500", true], [35, "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests", "Senior Hezbollah official Wafiq Safa vowed on Friday to \"cut off the hand\" of anyone targeting the group's members or weapons, as supporters clashed with security forces near the prime minister's office in Beirut on a fourth day…", "France 24", "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests", "Dec 4", "", "u0b0781a564", "2026-12-05T05:36:18-0500", true], [36, "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease", "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss", "Dec 5", "75bb07c205.jpg", "u75bb07c205", "2026-12-05T05:36:18-0500", true], [37, "Rights group urges probe into suspected Israeli looting of property in Gaza", "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss", "Dec 4", "071bd5633a.jpg", "u071bd5633a", "2026-12-05T05:36:18-0500", true], [38, "In Yemen’s besieged Taiz, war forces children to learn from home", "More than half a million students face disruption to their education as war forces schools in Taiz to close.", "Al Jazeera", "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss", "Dec 5", "6957d78e91.jpg", "u6957d78e91", "2026-12-05T05:36:18-0500", true], [39, "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC", "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.", "CNBC", "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html", "Dec 5", "50b731346d.jpg", "u50b731346d", "2026-12-05T07:18:00-0500", true], [40, "What’s next for Lebanon; could Hezbollah clash with the government?", "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss", "Dec 5", "9c862e6354.jpg", "u9c862e6354", "2026-12-05T07:18:00-0500", true], [41, "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond", "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss", "Dec 5", "5adf9ac4d0.jpg", "u5adf9ac4d0", "2026-12-05T07:18:00-0500", true]]}]}, {"cat": "Asia-Pacific", "subs": [{"sub": "", "items": [[42, "Pakistan mine attack: Five killed as militants seize hostages", "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.", "BBC", "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss", "Dec 5", "2e85b3299b.jpg", "u2e85b3299b", "2026-12-05T05:36:18-0500", true], [43, "Highway tunnel fire in China kills 26, state media reports", "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.", "BBC", "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss", "Dec 5", "7849b54dd8.jpg", "u7849b54dd8", "2026-12-05T05:36:18-0500", true], [44, "Australia’s south-east faces high bushfire risk in heatwave", "Hotter and drier conditions across southern Australia are being driven by a powerful El Nino pattern.", "The Straits Times", "https://www.straitstimes.com/asia/australianz/australias-southeast-faces-high-bushfire-risk-in-heatwave", "Dec 4", "01f3b68acc.jpg", "u01f3b68acc", "2026-12-05T05:36:18-0500", true], [45, "ICC hears testimony linking ex-Philippines president to death squads", "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.", "Al Jazeera", "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss", "Dec 4", "f1731e98b2.jpg", "uf1731e98b2", "2026-12-05T05:36:18-0500", true], [46, "Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs", "Indonesia’s Financial Services Authority imposed record fines in October on several companies for market rule violations.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/indonesian-regulator-coordinating-with-police-on-probe-into-barito-renewables-petrindo-ipos", "Dec 5", "50835adc61.jpg", "u50835adc61", "2026-12-05T05:36:18-0500", true], [47, "Honda set to name Mahito Shikama, 49, as president, Nikkei reports", "The move will mark the first change in Honda’s top leadership in six years.", "The Straits Times", "https://www.straitstimes.com/business/companies-markets/honda-set-to-name-mahito-shikama-49-as-president-nikkei-reports", "Dec 4", "e365d81d15.jpg", "ue365d81d15", "2026-12-05T05:36:18-0500", true], [48, "Bland times for India's SpiceJet: Airline halts flights over cash woes", "India's SpiceJet airline is experiencing financial turbulence. Parliament will begin its winter session December 21. Political heat is likely to soar following the approval of a bill to expand the legislature. Follow DW.", "DW", "https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575?maca=en-rss-en-all-1573-rdf", "Dec 5", "", "u04d4e8db52", "2026-12-05T05:36:18-0500", true], [49, "MH370 families hope resumed search will finally bring answers after 12 years", "Previous operations had failed to locate the aircraft that went missing en route from KL to Beijing.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/mh370-families-hope-resumed-search-will-finally-bring-answers-after-12-years", "Dec 5", "8784136cb5.jpg", "u8784136cb5", "2026-12-05T07:18:00-0500", true], [50, "At least 30 killed in attacks in Nigeria's Plateau state, youth group says", "ABUJA, Dec 5 - At least 30 people were killed and dozens of houses burned when armed men attacked several villages in Nigeria's central Plateau State, a youth group and the state government said on Saturday.", "The Straits Times", "https://www.straitstimes.com/world/at-least-30-killed-in-attacks-in-nigerias-plateau-state-youth-group-says", "Dec 5", "a70d0775b9.jpg", "ua70d0775b9", "2026-12-05T07:18:00-0500", true], [51, "Reko Diq attack: Can Pakistan protect its biggest mining bet?", "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.", "Al Jazeera", "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss", "Dec 5", "42d4d4dbc6.jpg", "u42d4d4dbc6", "2026-12-05T07:18:00-0500", true], [52, "Belgium's PM calls coalition budget talks for Monday", "BRUSSELS, Dec 5 - Belgian Prime Minister Bart De Wever has called coalition partners back to the negotiating table on Monday in a bid to avert a government collapse, his spokesperson said on Saturday.", "The Straits Times", "https://www.straitstimes.com/world/europe/belgiums-pm-calls-coalition-budget-talks-for-monday", "Dec 5", "cfd0c042e9.jpg", "ucfd0c042e9", "2026-12-05T07:18:00-0500", true], [53, "Explainer-How does the vote for Saxony-Anhalt state premier work?", "BERLIN, Dec 5 - The far-right Alternative for Germany (AfD) aims to elect 36-year-old Ulrich Siegmund as premier of Saxony-Anhalt on Tuesday, three months after its record victory in the eastern state put it on course to form a government for the first time.", "The Straits Times", "https://www.straitstimes.com/world/europe/explainer-how-does-the-vote-for-saxony-anhalt-state-premier-work", "Dec 5", "83bcb1a68b.jpg", "u83bcb1a68b", "2026-12-05T07:18:00-0500", true]]}]}, {"cat": "Africa", "subs": [{"sub": "", "items": [[54, "Tunisia: At least 23 people dead after migrant boat capsizes", "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.", "DW", "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf", "Dec 4", "7cab503122.jpg", "u7cab503122", "2026-12-05T05:36:18-0500", true], [55, "Sudan’s War Looms Over the Race to Lead the United Nations", "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.", "The New York Times", "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html", "Dec 5", "", "ub1700f04c6", "2026-12-05T05:36:18-0500", true], [56, "Incumbent Barrow seeks third term as Gambia votes for president", "BANJUL, Dec 5 - Gambians were voting in a presidential election on Saturday that incumbent Adama Barrow was favoured to win despite voter concerns about rising prices and a lack of jobs fuelling persistent irregular migration to…", "The Straits Times", "https://www.straitstimes.com/world/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president", "Dec 5", "a2404c5ef5.jpg", "ua2404c5ef5", "2026-12-05T05:36:18-0500", true], [57, "South Africans voted for change in local elections - some are not happy the ANC is back", "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.", "BBC", "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss", "Dec 4", "a7c2a7ad7a.jpg", "ua7c2a7ad7a", "2026-12-05T05:36:18-0500", true], [58, "UN migration agency to extend support for US deportees in Cameroon", "IOM extends aid for US deportees in Cameroon Read more at straitstimes.com.", "The Straits Times", "https://www.straitstimes.com/world/un-migration-agency-to-extend-support-for-us-deportees-in-cameroon", "Dec 4", "8de392dd37.jpg", "u8de392dd37", "2026-12-05T05:36:18-0500", true], [59, "Botswana Star diamond set for world tour before it is cut up and auctioned", "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.", "BBC", "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss", "Dec 4", "c16f3b7bef.jpg", "uc16f3b7bef", "2026-12-05T05:36:18-0500", true], [60, "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many", "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles.", "Al Jazeera", "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss", "Dec 5", "9f077e38a1.jpg", "u9f077e38a1", "2026-12-05T07:18:00-0500", true], [61, "‘Special talent’: Pretorius becomes youngest to hit tons in all formats", "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.", "Al Jazeera", "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats?traffic_source=rss", "Dec 5", "2fec208c69.jpg", "u2fec208c69", "2026-12-05T07:18:00-0500", true], [62, "Iran’s Araghchi says US war goals have failed, urges negotiated solution", "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss", "Dec 5", "b6f1dab68a.jpg", "ub6f1dab68a", "2026-12-05T10:24:09-0500", true], [63, "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds", "Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds' Bradley Barcola sent off.", "Al Jazeera", "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss", "Dec 5", "52aa656ac7.jpg", "u52aa656ac7", "2026-12-05T10:24:09-0500", true]]}]}]], ["topic", "By topic", [{"cat": "Geopolitics & conflict", "subs": [{"sub": "", "items": [[31, "Pilot rescued after US fighter jet downed in Strait of Hormuz", "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".", "BBC", "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss", "Dec 4", "00d160a730.jpg", "u00d160a730", "2026-12-05T05:36:18-0500", true], [32, "Trump calls Iran war’s political toll a ‘small price to pay’ and hints at full-scale war", "Many Republicans have blamed the conflict for the dramatic defeat at the midterm elections.", "The Straits Times", "https://www.straitstimes.com/world/united-states/trump-calls-iran-wars-political-toll-a-small-price-to-pay-and-hints-at-full-scale-war", "Dec 5", "ebe627cee5.jpg", "uebe627cee5", "2026-12-05T05:36:18-0500", true], [33, "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region", "CAIRO, Dec 5 - The Saudi-led coalition fighting Yemen's Houthis said early Saturday it intercepted and destroyed a ballistic missile launched by the Iran-aligned group towards the Riyadh region.", "The Straits Times", "https://www.straitstimes.com/world/middle-east/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-towards-riyadh-region", "Dec 4", "0503496006.jpg", "u0503496006", "2026-12-05T05:36:18-0500", true], [34, "Israel Says It Killed 6 Armed Militants in Southern Syria", "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.", "The New York Times", "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html", "Dec 5", "", "uc4202e6707", "2026-12-05T05:36:18-0500", true], [35, "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests", "Senior Hezbollah official Wafiq Safa vowed on Friday to \"cut off the hand\" of anyone targeting the group's members or weapons, as supporters clashed with security forces near the prime minister's office in Beirut on a fourth day…", "France 24", "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests", "Dec 4", "", "u0b0781a564", "2026-12-05T05:36:18-0500", true], [19, "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'", "DOHA, Dec 5 - The head of Britain's MI6 spy agency warned on Saturday of \\\"some difficult times ahead\\\", saying Russia was escalating operations in Europe and artificial intelligence was accelerating conflicts.", "The Straits Times", "https://www.straitstimes.com/world/europe/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable", "Dec 5", "138a715beb.jpg", "u138a715beb", "2026-12-05T05:36:18-0500", true], [20, "Russia's claims of Burnham-Macron call 'a new low', say UK and France", "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.", "BBC", "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss", "Dec 4", "27c5d4d59e.jpg", "u27c5d4d59e", "2026-12-05T05:36:18-0500", true], [21, "EU and UK double down their efforts to curb Russia's 'shadow fleet', used to dodge oil sanctions", "France and the UK co-hosted a meeting of top European diplomats Friday aimed at reigning in Russia's so-called \"shadow fleet\".", "France 24", "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions", "Dec 5", "", "uff679e94ed", "2026-12-05T05:36:18-0500", true], [22, "France and Baltic states seal accord to combat Russia’s hybrid ‘hostilities’", "French Foreign Minister Jean-Noel Barrot is on a three-day tour of the Baltic states.", "The Straits Times", "https://www.straitstimes.com/world/europe/france-and-baltic-states-seal-accord-to-combat-russias-hybrid-hostilities", "Dec 4", "4ee84dadae.jpg", "u4ee84dadae", "2026-12-05T05:36:18-0500", true], [23, "Four killed by Russian attacks on Ukraine, Zelenskiy says", "KYIV, Dec 5 - Four people were killed by Russian attacks on Ukraine overnight and on Saturday morning, Ukrainian President Volodymyr Zelenskiy said, after missiles hit Kyiv and the town of Kaniv where a critical dam across the…", "The Straits Times", "https://www.straitstimes.com/world/europe/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says", "Dec 5", "b744f0b6fe.jpg", "ub744f0b6fe", "2026-12-05T05:36:18-0500", true], [24, "Russia rapidly expands military sites near Finland amid mounting tensions with Europe", "Construction work includes storage facilities and training ground, satellite imagery shows", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-russia-expands-military-sites-near-finland-tensions-with-europe/", "Dec 4", "e9512268ce.jpg", "ue9512268ce", "2026-12-05T05:36:18-0500", true], [1, "China-linked hackers may have used AI to attack FBI and CIA, NYT reports.", "US officials tell The New York Times that they’re “more confident” that individuals with ties to China carried out the recent cyberattacks on federal agencies, citing the use of an open-source AI platform called Artex,…", "The Verge", "https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports", "Dec 4", "f38df49333.jpg", "uf38df49333", "2026-12-05T05:36:18-0500", true], [16, "Cuba condemns plane dropping leaflets for 'violation' of airspace", "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".", "BBC", "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss", "Dec 4", "68b8037d46.jpg", "u68b8037d46", "2026-12-05T05:36:18-0500", true], [42, "Pakistan mine attack: Five killed as militants seize hostages", "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.", "BBC", "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss", "Dec 5", "2e85b3299b.jpg", "u2e85b3299b", "2026-12-05T05:36:18-0500", true], [55, "Sudan’s War Looms Over the Race to Lead the United Nations", "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.", "The New York Times", "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html", "Dec 5", "", "ub1700f04c6", "2026-12-05T05:36:18-0500", true], [27, "'There's no way to prepare': The Americans who have witnessed firing squad executions", "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.", "BBC", "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss", "Dec 5", "3b5e799770.jpg", "u3b5e799770", "2026-12-05T07:18:00-0500", true], [40, "What’s next for Lebanon; could Hezbollah clash with the government?", "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss", "Dec 5", "9c862e6354.jpg", "u9c862e6354", "2026-12-05T07:18:00-0500", true], [62, "Iran’s Araghchi says US war goals have failed, urges negotiated solution", "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss", "Dec 5", "b6f1dab68a.jpg", "ub6f1dab68a", "2026-12-05T10:24:09-0500", true]]}]}, {"cat": "Politics & elections", "subs": [{"sub": "", "items": [[25, "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt", "BERLIN, Dec 5 - Three months after victory in elections in the eastern state of Saxony-Anhalt, the far-right Alternative for Germany (AfD) will seek to install its candidate Ulrich Siegmund as the party's first-ever state premier.", "The Straits Times", "https://www.straitstimes.com/world/europe/germanys-afd-in-push-to-appoint-first-ever-state-premier-in-saxony-anhalt", "Dec 5", "d161a14984.jpg", "ud161a14984", "2026-12-05T05:36:18-0500", true], [2, "Trump’s PAC spent $471 million on midterms as Republicans suffered historic losses", "President Donald Trump’s main political group spent $471 million as it nearly emptied its coffers trying — and failing — to prevent steep losses for the Republican Party in the midterms.", "CNN", "https://www.cnn.com/2026/12/04/politics/trump-pac-midterms-campaign-spending", "Dec 4", "6c8b52b217.jpg", "u6c8b52b217", "2026-12-05T05:36:18-0500", true], [4, "US Ambassador to UN Mike Waltz named as new White House press secretary", "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.", "BBC", "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss", "Dec 5", "ffd2289f66.jpg", "uffd2289f66", "2026-12-05T05:36:18-0500", true], [56, "Incumbent Barrow seeks third term as Gambia votes for president", "BANJUL, Dec 5 - Gambians were voting in a presidential election on Saturday that incumbent Adama Barrow was favoured to win despite voter concerns about rising prices and a lack of jobs fuelling persistent irregular migration to…", "The Straits Times", "https://www.straitstimes.com/world/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president", "Dec 5", "a2404c5ef5.jpg", "ua2404c5ef5", "2026-12-05T05:36:18-0500", true], [57, "South Africans voted for change in local elections - some are not happy the ANC is back", "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.", "BBC", "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss", "Dec 4", "a7c2a7ad7a.jpg", "ua7c2a7ad7a", "2026-12-05T05:36:18-0500", true], [12, "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future", "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.", "The New York Times", "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html", "Dec 5", "", "u5c23c2cf8c", "2026-12-05T07:18:00-0500", true], [39, "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC", "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.", "CNBC", "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html", "Dec 5", "50b731346d.jpg", "u50b731346d", "2026-12-05T07:18:00-0500", true], [52, "Belgium's PM calls coalition budget talks for Monday", "BRUSSELS, Dec 5 - Belgian Prime Minister Bart De Wever has called coalition partners back to the negotiating table on Monday in a bid to avert a government collapse, his spokesperson said on Saturday.", "The Straits Times", "https://www.straitstimes.com/world/europe/belgiums-pm-calls-coalition-budget-talks-for-monday", "Dec 5", "cfd0c042e9.jpg", "ucfd0c042e9", "2026-12-05T07:18:00-0500", true], [29, "Ethiopia's PM Abiy Ahmed set to become president after major constitutional change", "Ethiopian lawmakers approved major constitutional changes this week that could see Prime Minister Abiy Ahmed stay in power until 2039 as president. Abiy Ahmed has defended the changes, but they've drawn fierce criticism from Ethiopian opposition members, who say the leader is tightening his grip on ", "France 24", "https://www.france24.com/en/ethiopia-s-pm-abiy-ahmed-set-to-become-president-after-major-constitutional-change", "Dec 5", "", "ue5b938948e", "2026-12-05T07:18:00-0500", true], [30, "Gambian presidential election: Voters weigh economic hardship and migration", "Voters are headed to the polls Saturday in the small West African country of Gambia. The incumbent president is running for another five years in office. The high cost of living, unemployment and mass emigration will be at the forefront of voters' concerns. Report by Ophelie Jacobson.", "France 24", "https://www.france24.com/en/gambian-presidential-election-voters-weigh-economic-hardship-and-migration", "Dec 5", "", "u16a98cb06c", "2026-12-05T07:18:00-0500", true], [53, "Explainer-How does the vote for Saxony-Anhalt state premier work?", "BERLIN, Dec 5 - The far-right Alternative for Germany (AfD) aims to elect 36-year-old Ulrich Siegmund as premier of Saxony-Anhalt on Tuesday, three months after its record victory in the eastern state put it on course to form a government for the first time.", "The Straits Times", "https://www.straitstimes.com/world/europe/explainer-how-does-the-vote-for-saxony-anhalt-state-premier-work", "Dec 5", "83bcb1a68b.jpg", "u83bcb1a68b", "2026-12-05T07:18:00-0500", true]]}]}, {"cat": "Economy & markets", "subs": [{"sub": "", "items": [[26, "Outgoing ECB head Christine Lagarde named World Economic Forum chief", "The WEF is best known for its annual summit of political and business elites in Davos, Switzerland.", "The Straits Times", "https://www.straitstimes.com/world/europe/outgoing-ecb-head-christine-lagarde-named-world-economic-forum-chief", "Dec 4", "8def6a0dde.jpg", "u8def6a0dde", "2026-12-05T05:36:18-0500", true], [3, "What’s behind Bank of Canada’s hawkish turn? A new economic model and playbook", "The central bank is expected to raise its key rate again on Wednesday as it rethinks its approach to monetary policy", "The Globe and Mail", "https://www.theglobeandmail.com/business/article-bank-of-canada-interest-rates-forecasting-model-economy-energy-prices/", "Dec 4", "8cb576881b.jpg", "u8cb576881b", "2026-12-05T05:36:18-0500", true], [5, "The $14-billion Capital Power deal shows how much global investors covet infrastructure", "Major investors are easing back on private equity in favour of more predictable cash flows and steadier returns", "The Globe and Mail", "https://www.theglobeandmail.com/business/article-14-billion-capital-power-deal-shows-global-investors-covet/", "Dec 5", "800addedaa.jpg", "u800addedaa", "2026-12-05T05:36:18-0500", true], [8, "Junk bond yields top 18% as CCC stress grows. What it means for fund investors", "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.", "CNBC", "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html", "Dec 4", "f29af8c7d3.jpg", "uf29af8c7d3", "2026-12-05T05:36:18-0500", true], [15, "ExxonMobil inspects Petrosinovensa as Venezuela talks widen", "Executives from ExxonMobil inspected Venezuela’s 200,000-barrel-per-day Petrosinovensa oil project this week, four people close to the matter said…", "World Energy News", "https://www.worldenergynews.com/news/exxonmobil-inspects-petrosinovensa-venezuela-talks-widen-780278", "Dec 4", "", "u48c548de2f", "2026-12-05T05:36:18-0500", true], [46, "Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs", "Indonesia’s Financial Services Authority imposed record fines in October on several companies for market rule violations.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/indonesian-regulator-coordinating-with-police-on-probe-into-barito-renewables-petrindo-ipos", "Dec 5", "50835adc61.jpg", "u50835adc61", "2026-12-05T05:36:18-0500", true], [47, "Honda set to name Mahito Shikama, 49, as president, Nikkei reports", "The move will mark the first change in Honda’s top leadership in six years.", "The Straits Times", "https://www.straitstimes.com/business/companies-markets/honda-set-to-name-mahito-shikama-49-as-president-nikkei-reports", "Dec 4", "e365d81d15.jpg", "ue365d81d15", "2026-12-05T05:36:18-0500", true], [48, "Bland times for India's SpiceJet: Airline halts flights over cash woes", "India's SpiceJet airline is experiencing financial turbulence. Parliament will begin its winter session December 21. Political heat is likely to soar following the approval of a bill to expand the legislature. Follow DW.", "DW", "https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575?maca=en-rss-en-all-1573-rdf", "Dec 5", "", "u04d4e8db52", "2026-12-05T05:36:18-0500", true], [59, "Botswana Star diamond set for world tour before it is cut up and auctioned", "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.", "BBC", "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss", "Dec 4", "c16f3b7bef.jpg", "uc16f3b7bef", "2026-12-05T05:36:18-0500", true], [60, "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many", "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles.", "Al Jazeera", "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss", "Dec 5", "9f077e38a1.jpg", "u9f077e38a1", "2026-12-05T07:18:00-0500", true], [14, "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites", "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.", "CNBC", "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html", "Dec 5", "68b8fac1a2.jpg", "u68b8fac1a2", "2026-12-05T07:18:00-0500", true]]}]}, {"cat": "Climate & disasters", "subs": [{"sub": "", "items": [[36, "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease", "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss", "Dec 5", "75bb07c205.jpg", "u75bb07c205", "2026-12-05T05:36:18-0500", true], [17, "Brazil police launch investigation into fires on Indigenous territory", "BRASILIA, Dec 4 - Brazil's Federal Police launched an operation on Friday to investigate suspects allegedly responsible for wildfires that devastated an Indigenous reserve in the state of Minas Gerais in October.", "The Straits Times", "https://www.straitstimes.com/world/brazil-police-launch-investigation-into-fires-on-indigenous-territory", "Dec 4", "dbc6a0c3a7.jpg", "udbc6a0c3a7", "2026-12-05T05:36:18-0500", true], [43, "Highway tunnel fire in China kills 26, state media reports", "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.", "BBC", "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss", "Dec 5", "7849b54dd8.jpg", "u7849b54dd8", "2026-12-05T05:36:18-0500", true], [44, "Australia’s south-east faces high bushfire risk in heatwave", "Hotter and drier conditions across southern Australia are being driven by a powerful El Nino pattern.", "The Straits Times", "https://www.straitstimes.com/asia/australianz/australias-southeast-faces-high-bushfire-risk-in-heatwave", "Dec 4", "01f3b68acc.jpg", "u01f3b68acc", "2026-12-05T05:36:18-0500", true]]}]}, {"cat": "Society & justice", "subs": [{"sub": "", "items": [[37, "Rights group urges probe into suspected Israeli looting of property in Gaza", "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss", "Dec 4", "071bd5633a.jpg", "u071bd5633a", "2026-12-05T05:36:18-0500", true], [38, "In Yemen’s besieged Taiz, war forces children to learn from home", "More than half a million students face disruption to their education as war forces schools in Taiz to close.", "Al Jazeera", "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss", "Dec 5", "6957d78e91.jpg", "u6957d78e91", "2026-12-05T05:36:18-0500", true], [54, "Tunisia: At least 23 people dead after migrant boat capsizes", "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.", "DW", "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf", "Dec 4", "7cab503122.jpg", "u7cab503122", "2026-12-05T05:36:18-0500", true], [6, "US Supreme Court will not stop Fort Hood attacker's execution", "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.", "BBC", "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss", "Dec 4", "65b4340dd3.jpg", "u65b4340dd3", "2026-12-05T05:36:18-0500", true], [7, "Man shot in San Antonio after pursuit by ICE officers", "The man was shot in the torso and taken to the hospital in critical condition for surgery, the city’s police chief said.", "The Texas Tribune", "https://www.texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting/", "Dec 4", "55161b34e9.jpg", "u55161b34e9", "2026-12-05T05:36:18-0500", true], [45, "ICC hears testimony linking ex-Philippines president to death squads", "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.", "Al Jazeera", "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss", "Dec 4", "f1731e98b2.jpg", "uf1731e98b2", "2026-12-05T05:36:18-0500", true], [58, "UN migration agency to extend support for US deportees in Cameroon", "IOM extends aid for US deportees in Cameroon Read more at straitstimes.com.", "The Straits Times", "https://www.straitstimes.com/world/un-migration-agency-to-extend-support-for-us-deportees-in-cameroon", "Dec 4", "8de392dd37.jpg", "u8de392dd37", "2026-12-05T05:36:18-0500", true], [28, "Thousands of toys on offer from £1 at Beverley charity sale", "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.", "BBC", "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss", "Dec 5", "a7a6138474.jpg", "ua7a6138474", "2026-12-05T07:18:00-0500", true], [9, "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says", "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.", "The New York Times", "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html", "Dec 5", "", "ue03db0d410", "2026-12-05T07:18:00-0500", true], [10, "Annual Review", "It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?", "The New York Times", "https://www.nytimes.com/2026/12/05/briefing/annual-review.html", "Dec 5", "", "uffaa4ffd99", "2026-12-05T07:18:00-0500", true], [11, "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs", "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.", "The New York Times", "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html", "Dec 5", "", "u783cd38543", "2026-12-05T07:18:00-0500", true], [13, "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say", "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.", "The New York Times", "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html", "Dec 5", "", "u84bf75d4cb", "2026-12-05T07:18:00-0500", true], [61, "‘Special talent’: Pretorius becomes youngest to hit tons in all formats", "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.", "Al Jazeera", "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats?traffic_source=rss", "Dec 5", "2fec208c69.jpg", "u2fec208c69", "2026-12-05T07:18:00-0500", true], [49, "MH370 families hope resumed search will finally bring answers after 12 years", "Previous operations had failed to locate the aircraft that went missing en route from KL to Beijing.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/mh370-families-hope-resumed-search-will-finally-bring-answers-after-12-years", "Dec 5", "8784136cb5.jpg", "u8784136cb5", "2026-12-05T07:18:00-0500", true], [50, "At least 30 killed in attacks in Nigeria's Plateau state, youth group says", "ABUJA, Dec 5 - At least 30 people were killed and dozens of houses burned when armed men attacked several villages in Nigeria's central Plateau State, a youth group and the state government said on Saturday.", "The Straits Times", "https://www.straitstimes.com/world/at-least-30-killed-in-attacks-in-nigerias-plateau-state-youth-group-says", "Dec 5", "a70d0775b9.jpg", "ua70d0775b9", "2026-12-05T07:18:00-0500", true], [51, "Reko Diq attack: Can Pakistan protect its biggest mining bet?", "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.", "Al Jazeera", "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss", "Dec 5", "42d4d4dbc6.jpg", "u42d4d4dbc6", "2026-12-05T07:18:00-0500", true], [41, "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond", "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss", "Dec 5", "5adf9ac4d0.jpg", "u5adf9ac4d0", "2026-12-05T07:18:00-0500", true], [18, "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence", "The legislation could cut prison terms for those convicted in the January 2023 attacks on the government.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss", "Dec 5", "fb335fe123.jpg", "ufb335fe123", "2026-12-05T10:24:09-0500", true], [63, "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds", "Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds' Bradley Barcola sent off.", "Al Jazeera", "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss", "Dec 5", "52aa656ac7.jpg", "u52aa656ac7", "2026-12-05T10:24:09-0500", true]]}]}]]]}, DATE='2026-12-05', REPO='jbarseneau99/morning-briefing', FEED='news', FEEDNAME='Global News', BUILD='20261205-2314';
+document.querySelectorAll('.nav-feeds a').forEach(a=>{if(a.getAttribute('data-feed')===FEED){a.setAttribute('aria-current','page');a.classList.add('on')}});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const SHORT={'Technology business news':'Tech business','Investments and deals':'Investments & deals'};
+const label=s=>SHORT[s]||s;
+const votes=(level,id,title,x='')=>`<span class="v" data-level="${level}" data-id="${id}" data-title="${esc(title)}"${x}><button class="up" data-d="up" title="More like this">👍</button><button class="ne" data-d="neutral" title="Neutral">●</button><button class="dn" data-d="down" title="Less like this">👎</button></span>`;
+const row=(it,cls='',V='all',cat='')=>{const [n,t,s,src,url,dt,img,id]=it;const isNew=!!it[9];
+ const x=` data-url="${esc(url)}" data-img="${esc(img?'../img/'+img:'')}" data-desc="${esc(s)}" data-src="${esc(src)}" data-dt="${esc(dt)}" data-cat="${esc(cat)}"`;
+ return `<div class="row ${cls}${isNew?' fresh':''}" id="${V}-s${id}" data-id="${id}"><a class="rlink" href="#read=${id}">${img?`<img class="th" src="../img/${img}" alt="" loading="lazy">`:`<div class="ph">no image</div>`}<div class="tx"><b>${isNew?'<span class="tag-new">New</span>':''}<span class="n">${n}.</span>${esc(t)}</b><p>${esc(s)}</p><span class="rs">${esc(src)}</span> <span class="dt">· ${dt}</span></div></a>${votes('story',id,t,x)}</div>`};
+function renderCats(DATA,V){let h='';
+for(const c of DATA){const cid=slug(c.cat);
+ const top=[];for(let r=0;top.length<5&&r<10;r++)for(const s of c.subs){if(s.items[r]&&top.length<5)top.push(s.items[r])}
+ h+=`<section id="${V}-${cid}"><div class="ch"><span class="car">▾</span><h2>${esc(c.cat)}</h2>${votes('category',cid,c.cat)}</div><div class="body">`;
+ if(!(c.subs.length===1&&!c.subs[0].sub))h+=`<div class="top"><h4>Top 5</h4><ol>${top.map(it=>`<li><a class="rlink" href="#read=${it[7]}">${esc(it[1])}</a></li>`).join('')}</ol></div>`;
+ for(const s of c.subs){if(!s.items.length)continue;const sid=cid+'/'+slug(s.sub);
+  h+=`<div class="sub"${s.sub?` id="${V}-${cid}-${slug(s.sub)}"`:''}>`+(s.sub?`<div class="sh"><span class="t">${esc(s.sub)}</span>${votes('subcategory',sid,c.cat+' › '+s.sub)}</div>`:'');
+  s.items.forEach((it,i)=>h+=row(it,i>=5?'more':'',V,c.cat+(s.sub?' › '+s.sub:'')));
+  if(s.items.length>5)h+=`<button class="mt">…more (${s.items.length-5})</button>`;
+  h+=`</div>`;}
+ h+=`</div></section>`;}
+return h}
+let VIEWS=Array.isArray(DATA)?[['all','',DATA]]:DATA.views;
+let html='';
+VIEWS.forEach((v,i)=>html+=`<div class="view" data-v="${v[0]}" ${i?'hidden':''}>${renderCats(v[2],v[0])}</div>`);
+document.getElementById('m').innerHTML=html;
+
+document.querySelectorAll('.ch').forEach(e=>{e.dataset.bound='1';e.addEventListener('click',ev=>{if(ev.target.closest('.v'))return;e.parentElement.classList.toggle('closed')})});
+document.querySelectorAll('.mt').forEach(b=>{b.dataset.bound='1';b.addEventListener('click',()=>{const s=b.parentElement;s.classList.toggle('open');b.textContent=s.classList.contains('open')?'less':`…more (${s.querySelectorAll('.more').length})`})});
+const key=(l,i)=>`fb:${FEED}:${DATE}:${l}:${i}`;
+const LK='likes:v1',UK='likes:unliked',lget=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return {}}},lset=(k,o)=>localStorage.setItem(k,JSON.stringify(o));
+function likeSync(v,on){if(v.dataset.level!=='story')return;const L=lget(LK),U=lget(UK),d=v.dataset,id=d.id;
+ if(on){if(!L[id])L[id]={id,title:d.title,url:d.url,img:d.img,desc:d.desc,source:d.src,date:DATE,dt:d.dt,feed:FEED,feedname:FEEDNAME,cat:d.cat,ts:Date.now()};delete U[id]}
+ else{delete L[id];U[id]=Date.now()}
+ lset(LK,L);lset(UK,U)}
+document.querySelectorAll('.v').forEach(v=>{if(v.dataset.bound)return;v.dataset.bound='1';const {level,id,title}=v.dataset;const st=localStorage.getItem(key(level,id));
+ if(st)v.querySelectorAll(`[data-d="${st}"]`).forEach(b=>b.classList.add('on'));
+ if(st==='up'&&level==='story'&&!lget(LK)[id])likeSync(v,true);
+ v.querySelectorAll('button').forEach(b=>b.addEventListener('click',async ev=>{ev.stopPropagation();
+  const was=b.classList.contains('on');const vote=was?'clear':b.dataset.d;
+  document.querySelectorAll(`.v[data-level="${level}"][data-id="${id}"]`).forEach(w=>w.querySelectorAll('button').forEach(x=>x.classList.toggle('on',!was&&x.dataset.d===vote)));
+  was?localStorage.removeItem(key(level,id)):localStorage.setItem(key(level,id),vote);
+  if(level==='story')likeSync(v,vote==='up');
+  try{await fetch('feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({feed:FEED,date:DATE,level,id,title,vote})})}catch(e){}
+ }))});
+const icon={up:'👍',neutral:'●',down:'👎'};
+document.getElementById('send').addEventListener('click',()=>{const lines=[],seen=new Set();
+ document.querySelectorAll('.v').forEach(v=>{const k=key(v.dataset.level,v.dataset.id);if(seen.has(k))return;seen.add(k);const s=localStorage.getItem(k);if(s)lines.push(`${icon[s]} ${s} | ${v.dataset.level} ${v.dataset.id}: ${v.dataset.title}`)});
+ if(!lines.length){alert('No votes yet.');return}
+ const body=`feed: ${FEEDNAME}\ndate: ${DATE}\n\n`+lines.join('\n');
+ if(!REPO||REPO.startsWith('__')){navigator.clipboard&&navigator.clipboard.writeText(body);alert('Feedback copied to clipboard:\n\n'+body);return}
+ window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent((FEED==='news'?'Global News':FEED==='papers'?'Research Papers':'SciTech')+' feedback '+DATE)}&body=${encodeURIComponent(body)}`,'_blank');});
+
+/* ---- two-level pinned nav ---- */
+const defaultCut=VIEWS[0][0];
+let cut=defaultCut,sec='',sub='';
+let lastSpy='';
+const cats=()=>(VIEWS.find(v=>v[0]===cut)||VIEWS[0])[2];
+const catBySlug=s=>cats().find(c=>slug(c.cat)===s);
+const namedSubs=c=>(c?c.subs:[]).filter(s=>s.sub&&s.items.length);
+const UNFOLD='(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4)';
+function setPinH(){const unfolded=window.matchMedia(UNFOLD).matches;const el=document.getElementById(unfolded?'pin':'stick')||document.getElementById('pin');if(!el)return;const h=Math.round((el.getBoundingClientRect().height||el.offsetHeight||0));document.documentElement.style.setProperty('--pin-h',h+'px')}
+if(window.ResizeObserver){const _pinRO=new ResizeObserver(()=>setPinH());const _p=document.getElementById('pin'),_s=document.getElementById('stick');if(_p)_pinRO.observe(_p);if(_s)_pinRO.observe(_s)}
+function parseHash(){
+  const h=location.hash.slice(1);
+  if(!h)return {cut:null,sec:'',sub:'',el:'',read:''};
+  if(/^(cut|sec|sub|view|read)=/.test(h)){const p=new URLSearchParams(h);return {cut:p.get('cut')||p.get('view')||null,sec:p.get('sec')||'',sub:p.get('sub')||'',el:'',read:p.get('read')||''}}
+  return {cut:null,sec:'',sub:'',el:h,read:''};
+}
+function writeHash(push){
+  const p=new URLSearchParams();
+  if(cut!==defaultCut)p.set('cut',cut);
+  if(sec)p.set('sec',sec);
+  if(sub)p.set('sub',sub);
+  const next=p.toString()?('#'+p.toString()):(location.pathname+location.search);
+  const cur=location.hash|| (location.pathname+location.search);
+  if(cur===next)return;
+  (push?history.pushState:history.replaceState).call(history,null,'',next);
+}
+function revealRow(el){if(!el)return;if(el.classList.contains('more')){const s=el.closest('.sub');if(s){s.classList.add('open');const b=s.querySelector('.mt');if(b)b.textContent='less'}}}
+function scrollToId(id,smooth){const el=document.getElementById(id);if(!el)return false;revealRow(el);el.scrollIntoView({block:'start',behavior:smooth?'smooth':'auto'});return true}
+function inSubMode(){return !!(sec&&namedSubs(catBySlug(sec)).length)}
+function renderNav(){
+  const cutslot=document.getElementById('cutslot');
+  if(VIEWS.length>1){
+    cutslot.hidden=false;
+    cutslot.innerHTML=VIEWS.map(v=>`<button type="button" data-cut="${esc(v[0])}" class="${v[0]===cut?'on':''}">${esc(v[1])}</button>`).join('');
+    cutslot.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.cut===cut)return;cut=b.dataset.cut;sec='';sub='';apply(true,true);scrollTo(0,0)});
+  }else cutslot.hidden=true;
+  const crumb=document.getElementById('crumb');
+  const parts=[`<a href="../">Morning Briefing</a>`];
+  parts.push(sec?`<a href="#" data-back="feed">${esc(FEEDNAME)}</a>`:`<span class="here">${esc(FEEDNAME)}</span>`);
+  if(sec){const c=catBySlug(sec);parts.push(`<span class="here">${esc(c?c.cat:sec)}</span>`)}
+  crumb.innerHTML=parts.join('<span class="sep"> › </span>');
+  crumb.hidden=!sec;
+  const back=crumb.querySelector('[data-back=feed]');
+  if(back)back.onclick=e=>{e.preventDefault();sec='';sub='';apply(true,true);scrollTo(0,0)};
+  const secs=document.getElementById('secs');
+  const mode=inSubMode()?'sub':'sec';
+  const tabs=mode==='sub'
+    ?[{id:'',name:'All'},...namedSubs(catBySlug(sec)).map(s=>({id:slug(s.sub),name:s.sub}))]
+    :[{id:'',name:'All'},...cats().map(x=>({id:slug(x.cat),name:label(x.cat)}))];
+  const cur=mode==='sub'?sub:sec;
+  secs.innerHTML=tabs.map(t=>`<button type="button" data-mode="${mode}" data-id="${esc(t.id)}" class="${t.id===cur?'on':''}">${esc(t.name)}</button>`).join('');
+  secs.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    const id=b.dataset.id;
+    if(mode==='sub'){
+      sub=id;writeHash(true);renderNav();
+      id?scrollToId(cut+'-'+sec+'-'+id,true):document.querySelector(`.view[data-v="${cut}"] section:not([hidden])`)?.scrollIntoView({block:'start',behavior:'smooth'});
+    }else{
+      sec=id;sub='';apply(true,true);scrollTo(0,0);
+    }
+  });
+  lastSpy=cur;
+  setPinH();
+  requestAnimationFrame(scrollActiveTab);
+}
+function scrollActiveTab(){
+  const el=document.querySelector('#secs .on')||document.querySelector('#secs .spy');
+  if(el)el.scrollIntoView({inline:'center',block:'nearest'});
+}
+function apply(doHash,push){
+  document.querySelectorAll('.view').forEach(v=>v.hidden=v.dataset.v!==cut);
+  const root=document.querySelector(`.view[data-v="${cut}"]`);
+  if(root)root.querySelectorAll(':scope > section').forEach(s=>{
+    const cid=s.id.slice(cut.length+1);
+    const on=!sec||cid===sec;
+    s.hidden=!on;
+    if(on)s.classList.remove('closed');
+  });
+  try{localStorage.setItem('view:'+FEED,cut)}catch(e){}
+  renderNav();
+  if(doHash!==false)writeHash(!!push);
+  setPinH();
+}
+function applyFromHash(){
+  const st=parseHash();
+  if(st.cut&&VIEWS.some(v=>v[0]===st.cut))cut=st.cut;
+  else{try{const pv=localStorage.getItem('view:'+FEED);if(pv&&VIEWS.some(v=>v[0]===pv))cut=pv}catch(e){}}
+  sec=st.sec&&catBySlug(st.sec)?st.sec:'';
+  sub=sec&&st.sub&&namedSubs(catBySlug(sec)).some(s=>slug(s.sub)===st.sub)?st.sub:'';
+  apply(false);
+  if(st.read){openReader(st.read,false);return}
+  if(document.body.classList.contains('reading'))closeReader(true);
+  if(st.el)requestAnimationFrame(()=>scrollToId(st.el,false));
+  else if(sub)requestAnimationFrame(()=>scrollToId(cut+'-'+sec+'-'+sub,false));
+}
+document.querySelectorAll('.top a').forEach(a=>a.addEventListener('click',e=>{
+  const href=a.getAttribute('href')||'';
+  if(/read=/.test(href))return;
+  const id=href.slice(1);const el=document.getElementById(id);if(!el)return;
+  e.preventDefault();
+  const section=el.closest('section');
+  if(sec&&section&&section.hidden){sec='';sub='';apply(true,true)}
+  scrollToId(id,true);
+}));
+function spy(){
+  if(sec&&!inSubMode())return;
+  const mode=inSubMode()?'sub':'sec';
+  const pinH=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pin-h'))||0;
+  const y=pinH+20;
+  let nodes;
+  if(mode==='sec'){
+    const root=document.querySelector(`.view[data-v="${cut}"]`);if(!root)return;
+    nodes=[...root.querySelectorAll(':scope > section')].filter(s=>!s.hidden).map(s=>({id:s.id.slice(cut.length+1),el:s}));
+  }else{
+    nodes=namedSubs(catBySlug(sec)).map(s=>({id:slug(s.sub),el:document.getElementById(cut+'-'+sec+'-'+slug(s.sub))}));
+  }
+  let active='';
+  for(const n of nodes){if(!n.el)continue;if(n.el.getBoundingClientRect().top<=y)active=n.id}
+  document.querySelectorAll('#secs button').forEach(b=>{
+    if(b.dataset.mode!==mode)return;
+    b.classList.toggle('on',b.dataset.id===active);
+  });
+  if(active!==lastSpy){lastSpy=active;scrollActiveTab()}
+}
+const pin=document.getElementById('pin');
+const onScroll=()=>{if(pin)pin.classList.toggle('scrolled',scrollY>16);setPinH();spy()};
+addEventListener('scroll',onScroll,{passive:true});
+addEventListener('resize',()=>{setPinH();scrollActiveTab()});
+addEventListener('hashchange',applyFromHash);
+addEventListener('popstate',applyFromHash);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{setPinH();spy()});
+
+/* ---- intraday refresh ---- */
+function fmtHM(iso){if(!iso)return '';try{const d=new Date(iso);return d.toLocaleTimeString('en-CA',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'America/Toronto'})}catch(e){return ''}}
+function setUpdated(iso){const el=document.getElementById('updated');if(!el||!iso)return;el.textContent='Updated '+fmtHM(iso);el.hidden=false;el.dateTime=iso}
+function toast(msg){let el=document.getElementById('toast');if(!el){el=document.createElement('div');el.id='toast';document.body.appendChild(el)}el.textContent=msg;el.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.remove('show'),2800)}
+function allStoryIds(){const s=new Set();(function walk(x){if(Array.isArray(x)&&typeof x[4]==='string'&&x[4].startsWith('http')&&x[7])s.add(x[7]);else if(Array.isArray(x))x.forEach(walk);else if(x&&typeof x==='object')Object.values(x).forEach(walk)})(typeof DATA!=='undefined'?DATA:[]);return s}
+function bindVotes(root){(root||document).querySelectorAll('.v').forEach(v=>{if(v.dataset.bound)return;v.dataset.bound='1';
+  const {level,id,title}=v.dataset;const st=localStorage.getItem(key(level,id));
+  if(st)v.querySelectorAll(`[data-d="${st}"]`).forEach(b=>b.classList.add('on'));
+  if(st==='up'&&level==='story'&&!lget(LK)[id])likeSync(v,true);
+  v.querySelectorAll('button').forEach(b=>b.addEventListener('click',async ev=>{ev.stopPropagation();
+    const was=b.classList.contains('on');const vote=was?'clear':b.dataset.d;
+    document.querySelectorAll(`.v[data-level="${level}"][data-id="${id}"]`).forEach(w=>w.querySelectorAll('button').forEach(x=>x.classList.toggle('on',!was&&x.dataset.d===vote)));
+    was?localStorage.removeItem(key(level,id)):localStorage.setItem(key(level,id),vote);
+    if(level==='story')likeSync(v,vote==='up');
+    try{await fetch('feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({feed:FEED,date:DATE,level,id,title,vote})})}catch(e){}
+  }));
+});}
+function appendItem(story){
+  const item=[story.n||0,story.title,story.desc||'',story.src||'',story.url,story.dt||'',story.img||'',story.id,story.added_at||'',true];
+  if(item[7])STORY[item[7]]=item;
+  const catName=story.cat||story.region||'';
+  const subName=story.sub||'';
+  const topicName=story.topic||'';
+  function into(list,cName,sName){
+    if(!Array.isArray(list))return false;
+    let c=list.find(x=>x.cat===cName);
+    if(!c){c={cat:cName,subs:[]};list.push(c)}
+    let s=c.subs.find(z=> (z.sub||'')===(sName||''));
+    if(!s){s={sub:sName||'',items:[]};c.subs.push(s)}
+    if(s.items.some(it=>it[7]===item[7]))return false;
+    // next display number
+    const maxN=Math.max(0,...(function collect(o,a){if(Array.isArray(o)&&typeof o[7]==='string')a.push(+o[0]||0);else if(Array.isArray(o))o.forEach(x=>collect(x,a));else if(o&&typeof o==='object')Object.values(o).forEach(x=>collect(x,a));return a})(DATA,[]));
+    item[0]=maxN+1;
+    s.items.push(item);
+    return {c,s,item};
+  }
+  const views=Array.isArray(DATA)?[['all','',DATA]]:DATA.views;
+  const placed=[];
+  if(!Array.isArray(DATA)){
+    const rv=views.find(v=>v[0]==='region'); if(rv) placed.push(['region',into(rv[2],story.region||catName,'')]);
+    const tv=views.find(v=>v[0]==='topic'); if(tv) placed.push(['topic',into(tv[2],topicName||catName,'')]);
+  }else{
+    placed.push(['all',into(DATA,catName,subName)]);
+  }
+  // paint into any already-rendered matching sub
+  placed.forEach(([V,info])=>{
+    if(!info)return;
+    const {c,s,item}=info;
+    const root=document.querySelector(`.view[data-v="${V}"]`)||document.querySelector('.view');
+    if(!root)return;
+    const sec=root.querySelector(`:scope > section[id="${CSS.escape(V+'-'+slug(c.cat))}"]`);
+    if(!sec){ // new section — rebuild this view
+      const view=VIEWS.find(v=>v[0]===V); if(!view)return;
+      const wrap=document.querySelector(`.view[data-v="${V}"]`);
+      if(wrap){wrap.innerHTML=renderCats(view[2],V);bindCh(wrap);bindVotes(wrap)}
+      return;
+    }
+    const body=sec.querySelector('.body');
+    let subEl=[...sec.querySelectorAll('.sub')].find(el=>{
+      if(!s.sub)return !el.querySelector('.sh');
+      return el.id===`${V}-${slug(c.cat)}-${slug(s.sub)}`;
+    });
+    if(!subEl){
+      subEl=document.createElement('div'); subEl.className='sub';
+      if(s.sub)subEl.id=`${V}-${slug(c.cat)}-${slug(s.sub)}`;
+      subEl.innerHTML=(s.sub?`<div class="sh"><span class="t">${esc(s.sub)}</span>${votes('subcategory',slug(c.cat)+'/'+slug(s.sub),c.cat+' › '+s.sub)}</div>`:'');
+      body.appendChild(subEl);
+    }
+    const html=row(item,s.items.length>5?'more fresh':'fresh',V,c.cat+(s.sub?' › '+s.sub:''));
+    const mt=subEl.querySelector('.mt');
+    if(mt){mt.insertAdjacentHTML('beforebegin',html);const extra=subEl.querySelectorAll('.more').length;mt.textContent=subEl.classList.contains('open')?'less':`…more (${extra})`}
+    else{
+      subEl.insertAdjacentHTML('beforeend',html);
+      if(s.items.length>5){const b=document.createElement('button');b.className='mt';b.textContent=`…more (${s.items.length-5})`;b.addEventListener('click',()=>{subEl.classList.toggle('open');b.textContent=subEl.classList.contains('open')?'less':`…more (${subEl.querySelectorAll('.more').length})`});subEl.appendChild(b)}
+    }
+    bindVotes(subEl);
+  });
+}
+function bindCh(root){(root||document).querySelectorAll('.ch').forEach(e=>{if(e.dataset.bound)return;e.dataset.bound='1';e.addEventListener('click',ev=>{if(ev.target.closest('.v'))return;e.parentElement.classList.toggle('closed')})});
+ (root||document).querySelectorAll('.mt').forEach(b=>{if(b.dataset.bound)return;b.dataset.bound='1';b.addEventListener('click',()=>{const s=b.parentElement;s.classList.toggle('open');b.textContent=s.classList.contains('open')?'less':`…more (${s.querySelectorAll('.more').length})`})})}
+let refreshing=false;
+async function refreshNews(opts){const quiet=opts&&opts.quiet;if(refreshing)return;refreshing=true;
+  const btn=document.getElementById('refresh'), bar=document.getElementById('refresh-bar');
+  if(btn)btn.classList.add('busy'); if(bar){bar.hidden=false;bar.classList.add('on')}
+  try{
+    const j=await fetch('latest.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
+    if(j.date&&j.date>DATE){toast('New edition available');location.reload();return}
+    const have=allStoryIds();
+    const fresh=(j.stories||[]).filter(s=>s&&s.id&&!have.has(s.id));
+    fresh.forEach(appendItem);
+    if(fresh.length){renderNav();setPinH()}
+    setUpdated(j.updated_at);
+    if(!quiet||fresh.length)toast(fresh.length?(fresh.length+' new '+(fresh.length===1?'story':'stories')):('Up to date · updated '+fmtHM(j.updated_at)));
+  }catch(e){if(!quiet)toast('Could not refresh')}
+  finally{refreshing=false;if(btn)btn.classList.remove('busy');if(bar){bar.classList.remove('on');bar.hidden=true}}
+}
+const _rb=document.getElementById('refresh'); if(_rb)_rb.addEventListener('click',()=>refreshNews());
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refreshNews({quiet:true})});
+// pull-to-refresh (standalone PWA has no Safari reload)
+let ptrY=0, ptring=false;
+addEventListener('touchstart',e=>{if(scrollY>2||refreshing)return;const t=e.target;if(t&&t.closest&&t.closest('#pin,#stick,#refresh'))return;ptrY=e.touches[0].clientY;ptring=true},{passive:true});
+addEventListener('touchmove',e=>{if(!ptring)return;const dy=e.touches[0].clientY-ptrY;if(dy>72&&scrollY<2){ptring=false;refreshNews()}},{passive:true});
+addEventListener('touchend',()=>{ptring=false},{passive:true});
+bindCh();
+bindVotes(document);
+// ----- in-app reader -----
+const STORY={};
+(function indexStories(){
+  const views=Array.isArray(DATA)?[['all','',DATA]]:DATA.views;
+  for(const v of views)for(const c of (v[2]||[]))for(const s of (c.subs||[]))for(const it of (s.items||[]))if(it&&it[7])STORY[it[7]]=it;
+})();
+let readerPushed=false, listScroll=0, readerId='';
+function readerHash(id){
+  const h=location.hash.slice(1);
+  if(h&&/^(cut|sec|sub|view|read)=/.test(h)){const p=new URLSearchParams(h);p.set('read',id);return '#'+p.toString()}
+  return '#read='+encodeURIComponent(id);
+}
+function stripReadHash(){
+  const st=parseHash();
+  if(!st.read)return location.pathname+location.search+(location.hash||'');
+  const h=location.hash.slice(1);
+  if(/^(cut|sec|sub|view|read)=/.test(h)){const p=new URLSearchParams(h);p.delete('read');const q=p.toString();return q?('#'+q):(location.pathname+location.search)}
+  return location.pathname+location.search;
+}
+function closeReader(fromPop){
+  if(!document.body.classList.contains('reading')&&!readerId)return;
+  if(!fromPop && readerPushed){history.back();return}
+  document.body.classList.remove('reading');
+  const panel=document.getElementById('reader'); if(panel)panel.hidden=true;
+  readerId=''; readerPushed=false;
+  requestAnimationFrame(()=>{scrollTo(0,listScroll||0)});
+}
+function renderReader(rec, item){
+  const title=rec.title||(item&&item[1])||'';
+  const src=rec.source||(item&&item[3])||'';
+  const url=rec.url||(item&&item[4])||'#';
+  const by=rec.byline||'';
+  const date=rec.date||(item&&item[5])||'';
+  const sum=rec.summary||(item&&item[2])||'';
+  const img=rec.image||(rec.thumb?('../img/'+rec.thumb):'')||(item&&item[6]?('../img/'+item[6]):'');
+  const id=rec.id||(item&&item[7])||'';
+  document.getElementById('rsrc').textContent=src;
+  const orig=document.getElementById('rorig'); orig.href=url; orig.hidden=!url||url==='#';
+  document.getElementById('rvotes').innerHTML=votes('story',id,title,` data-url="${esc(url)}"`);
+  bindVotes(document.getElementById('rvotes'));
+  let body='';
+  if(title)body+=`<h1>${esc(title)}</h1>`;
+  if(by||date)body+=`<p class="rby">${by?esc(by):''}${by&&date?' · ':''}${date?`<span class="rdate">${esc(date)}</span>`:''}</p>`;
+  if(img)body+=`<img class="rhero" src="${esc(img)}" alt="">`;
+  if(rec.status==='full'&&rec.html){
+    body+=`<div class="rhtml">${rec.html}</div>`;
+  }else{
+    const why=rec.reason==='paywall'?'This article looks paywalled or limited at the source.':
+              rec.reason==='blocked'?'The publisher blocked a full-text copy.':
+              'A full-text version was not available.';
+    body+=`<div class="rnote">${why} <a href="${esc(url)}" target="_blank" rel="noopener">Open the original at ${esc(src||'the source')}</a>.</div>`;
+    if(sum)body+=`<p class="rsum">${esc(sum)}</p>`;
+  }
+  const box=document.getElementById('rbody');
+  box.classList.remove('loading');
+  box.innerHTML=body;
+}
+async function openReader(id,push){
+  if(!id)return;
+  if(document.body.classList.contains('reading')&&readerId===id&&!push)return;
+  if(!document.body.classList.contains('reading'))listScroll=scrollY;
+  readerId=id;
+  document.body.classList.add('reading');
+  const panel=document.getElementById('reader'); if(panel)panel.hidden=false;
+  const box=document.getElementById('rbody');
+  box.classList.add('loading'); box.innerHTML='<div class="rspinner" role="status" aria-label="Loading article"></div>';
+  document.getElementById('rsrc').textContent='';
+  document.getElementById('rvotes').innerHTML='';
+  const item=STORY[id];
+  if(item){
+    document.getElementById('rsrc').textContent=item[3]||'';
+    const orig=document.getElementById('rorig'); orig.href=item[4]||'#'; orig.hidden=!item[4];
+    document.getElementById('rvotes').innerHTML=votes('story',id,item[1]||'',` data-url="${esc(item[4]||'')}"`);
+    bindVotes(document.getElementById('rvotes'));
+  }
+  if(push){readerPushed=true;history.pushState({read:id},'',readerHash(id))}
+  else readerPushed=false;
+  try{
+    const rec=await fetch('../articles/'+DATE+'/'+id+'.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
+    if(readerId!==id)return;
+    renderReader(rec,item);
+  }catch(e){
+    if(readerId!==id)return;
+    renderReader({id,status:'fallback',reason:'blocked',title:item?item[1]:'',source:item?item[3]:'',url:item?item[4]:'',summary:item?item[2]:'',date:item?item[5]:'',html:'',thumb:item?item[6]:''},item);
+  }
+  const scrollBox=document.getElementById('rbody');
+  if(scrollBox)scrollBox.scrollTop=0;
+  if(!window.matchMedia('(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4)').matches)scrollTo(0,0);
+}
+document.getElementById('rback').addEventListener('click',()=>closeReader(false));
+function storyIdFromEvent(e){
+  if(e.target.closest('.v,.mt,.ch,.unl,#rback,#rorig,.rorig'))return '';
+  const a=e.target.closest('a.rlink');
+  const row=e.target.closest('.row');
+  if(a){
+    const href=a.getAttribute('href')||'';
+    const m=/read=([^&]+)/.exec(href);
+    if(m)return decodeURIComponent(m[1]);
+  }
+  if(row)return row.getAttribute('data-id')||((row.id||'').split('-s')[1]||'');
+  return '';
+}
+function onStoryActivate(e){
+  const id=storyIdFromEvent(e); if(!id)return;
+  e.preventDefault();
+  if(e.stopPropagation)e.stopPropagation();
+  openReader(id,true);
+}
+const _main=document.getElementById('m');
+_main.addEventListener('click',onStoryActivate);
+
+applyFromHash();
+onScroll();
+</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/morning-briefing/sw.js?v=20261205-2314',{scope:'/morning-briefing/'}).then(function(r){r.update();if(r.waiting)r.waiting.postMessage('skipWaiting')}).catch(function(){});navigator.serviceWorker.addEventListener('controllerchange',function(){if(sessionStorage.getItem('sw-rel')===BUILD)return;sessionStorage.setItem('sw-rel',BUILD);location.reload()});}</script></body></html>
