@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated_at": "2026-12-06T05:30:43-0500",
+ "updated_at": "2026-12-06T07:17:16-0500",
  "built_at": "2026-12-06T05:45:00-0500",
  "stories": [
   {
@@ -75,6 +75,76 @@
   },
   {
    "n": 6,
+   "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+   "desc": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+   "src": "WIRED",
+   "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+   "dt": "Dec 6",
+   "img": "dcf1e03616.jpg",
+   "id": "udcf1e03616",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Big Tech"
+  },
+  {
+   "n": 7,
+   "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+   "desc": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
+   "src": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+   "dt": "Dec 6",
+   "img": "",
+   "id": "uac7d73a6ff",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Big Tech"
+  },
+  {
+   "n": 8,
+   "title": "I Made a Beat in 5 Minutes With Akai’s MPC Sample",
+   "desc": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+   "src": "WIRED",
+   "url": "https://www.wired.com/review/akai-mpc-sample/",
+   "dt": "Dec 6",
+   "img": "80e486bdc8.jpg",
+   "id": "u80e486bdc8",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Big Tech"
+  },
+  {
+   "n": 9,
+   "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+   "desc": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+   "src": "WIRED",
+   "url": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+   "dt": "Dec 6",
+   "img": "6829d88d55.jpg",
+   "id": "u6829d88d55",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Big Tech"
+  },
+  {
+   "n": 10,
+   "title": "Gaming in 2026: GTA 6, Pokémon Pokopia and the biggest games of the year",
+   "desc": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 5",
+   "img": "4c9b07c936.jpg",
+   "id": "u4c9b07c936",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Big Tech"
+  },
+  {
+   "n": 11,
    "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
    "desc": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
    "src": "CNBC",
@@ -88,7 +158,7 @@
    "sub": "Enterprise & software"
   },
   {
-   "n": 7,
+   "n": 12,
    "title": "Chinese companies spend billions to access top AI chips in U.S. data centers, experts say",
    "desc": "Chinese AI companies like Alibaba, ByteDance and Tencent can access advanced AI chips from Nvidia and AMD through a loophole in current regulation, experts say.",
    "src": "NBC News",
@@ -102,7 +172,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 8,
+   "n": 13,
    "title": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them",
    "desc": "China's AI labs have shown that Huawei's Ascend chips can run frontier models in production. What they have not settled is whether the domestic supply chain can build enough of them and make money doing it.",
    "src": "DigiTimes",
@@ -116,7 +186,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 9,
+   "n": 14,
    "title": "Nvidia's H200 China bids named two 'fake' OEMs",
    "desc": "Nvidia's applications to sell H200 chips to Alibaba, Tencent, Baidu and BYD listed two little-known Chinese firms as the server makers that would handle the chips, firms a senior US lawmaker described as \"effectively fake…",
    "src": "DigiTimes",
@@ -130,7 +200,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 10,
+   "n": 15,
    "title": "South Korea's record chip exports mask growing risks in China",
    "desc": "South Korea's semiconductor exports and shipments to China both hit record highs in November, but growing competition from Chinese memory chipmakers and signs of weakening commodity memory prices could slow growth at Samsung…",
    "src": "DigiTimes",
@@ -144,7 +214,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 11,
+   "n": 16,
    "title": "DIGITIMES Insight: OCP's new AI data center spec opens an 800VDC and liquid-cooling window for Taiwan",
    "desc": "AI computing is driving up power per rack, and existing data centre buildings are hard to retrofit.",
    "src": "DigiTimes",
@@ -158,7 +228,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 12,
+   "n": 17,
    "title": "Tech Forum 2027: Laser shortages for AI optics could last until 2029",
    "desc": "Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key components for AI data centers.",
    "src": "DigiTimes",
@@ -172,7 +242,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 13,
+   "n": 18,
    "title": "Tech Forum 2027: AI server CPU volumes set to double",
    "desc": "The number of CPUs built into high-end AI servers is expected to more than double in 2027, outpacing growth in GPUs and custom AI accelerators as server shipments surge and system designs change.",
    "src": "DigiTimes",
@@ -186,7 +256,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 14,
+   "n": 19,
    "title": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
    "desc": "The notebook industry may need five years to recover from the impact of soaring memory prices, according to DIGITIMES analyst Henry Chang.",
    "src": "DigiTimes",
@@ -200,7 +270,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 15,
+   "n": 20,
    "title": "Quantum computers could break RSA by 2035; the bigger threat is a",
    "desc": "Quantum computing will drive constructive innovation in four areas: manufacturing, materials, quantum finance, and big data.",
    "src": "DigiTimes",
@@ -214,7 +284,21 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 16,
+   "n": 21,
+   "title": "Tech Forum 2027: AI industry's inconvenient truth — one company's revenue is another's cost",
+   "desc": "For much of 2026, an unusual measure of employee productivity took hold across the technology industry: how many AI tokens an employee could consume.",
+   "src": "DigiTimes",
+   "url": "https://www.digitimes.com/news/a20261203VL219/2026-cost-revenue-2027-demand.html",
+   "dt": "Dec 5",
+   "img": "f9c1140d37.jpg",
+   "id": "uf9c1140d37",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Semis & hardware business"
+  },
+  {
+   "n": 22,
    "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "desc": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "src": "CNBC",
@@ -228,7 +312,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 17,
+   "n": 23,
    "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
    "desc": "The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
    "src": "The New York Times",
@@ -242,7 +326,21 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 18,
+   "n": 24,
+   "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+   "desc": "Earnings are due from Adobe and Broadcom this week.",
+   "src": "Marketwatch",
+   "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+   "dt": "Dec 6",
+   "img": "",
+   "id": "u0726f17e1b",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Investments and deals",
+   "sub": "Public markets & IPOs"
+  },
+  {
+   "n": 25,
    "title": "US defence chief presses for massive Pentagon spending boost",
    "desc": "Hegseth said “a bare minimum” of US$1.5 trillion is needed to boost stockpiles of key munitions.",
    "src": "The Straits Times",
@@ -256,7 +354,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 19,
+   "n": 26,
    "title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
    "desc": "Insider Brief PRESS RELEASE — Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities.",
    "src": "The Quantum Insider",
@@ -270,7 +368,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 20,
+   "n": 27,
    "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
    "desc": "Insider Brief PRESS RELEASE — Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the…",
    "src": "The Quantum Insider",
@@ -284,7 +382,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 21,
+   "n": 28,
    "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
    "desc": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before.",
    "src": "Universetoday",
@@ -298,7 +396,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 22,
+   "n": 29,
    "title": "How many black holes are in the Milky Way?",
    "desc": "Scientists have observed only a tiny fraction of the black holes predicted to exist. How many are there in our galaxy?",
    "src": "Live Science",
@@ -312,7 +410,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 23,
+   "n": 30,
    "title": "Where do fast radio bursts come from?",
    "desc": "Fast radio bursts are rapid blasts of radio waves that come from somewhere deep in the universe and are so powerful that they almost defy belief – and explanation.",
    "src": "Space.com",
@@ -326,7 +424,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 24,
+   "n": 31,
    "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
    "desc": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars.",
    "src": "Universetoday",
@@ -340,7 +438,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 25,
+   "n": 32,
    "title": "Five night sky events to look out for this winter",
    "desc": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
    "src": "BBC",
@@ -354,7 +452,63 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 26,
+   "n": 33,
+   "title": "Swallowtail butterfly can't be taken for granted, says expert",
+   "desc": "Experts warn the survival of Britain's swallowtail butterfly is under threat.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 6",
+   "img": "0dcd66bbdb.jpg",
+   "id": "u0dcd66bbdb",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 34,
+   "title": "Hamerton Zoo Park welcomes two new cheetah cubs",
+   "desc": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 6",
+   "img": "c985a9e8e1.jpg",
+   "id": "uc985a9e8e1",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 35,
+   "title": "A single seal is so chaotic that Australia has a 27-page contingency plan",
+   "desc": "An elephant seal the size of a Volkswagen Beetle loves to destroy traffic bollards and fences—charming the public with his mayhem",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/neil-the-seal-is-so-chaotic-that-australia-has-a-27-page-contingency-plan/",
+   "dt": "Dec 6",
+   "img": "3416b40be8.jpg",
+   "id": "u3416b40be8",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 36,
+   "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+   "desc": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+   "src": "Spaceflightnow",
+   "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+   "dt": "Dec 5",
+   "img": "b762fe7376.jpg",
+   "id": "ub762fe7376",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Biology & Medicine"
+  },
+  {
+   "n": 37,
    "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
    "desc": "The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
    "src": "Nature",
@@ -368,7 +522,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 27,
+   "n": 38,
    "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
    "desc": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
    "src": "The New York Times",
@@ -382,7 +536,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 28,
+   "n": 39,
    "title": "China's Tianwen-2 collects samples on asteroid 1 billion km away, CCTV reports",
    "desc": "China's asteroid probe Tianwen-2 has collected samples of asteroid ​2016 HO3 in its first sampling operation, state-run CCTV reported on Saturday.",
    "src": "The Standard",
@@ -396,7 +550,7 @@
    "sub": "Space"
   },
   {
-   "n": 29,
+   "n": 40,
    "title": "US official: China tested a new kind of space weapon nobody else has",
    "desc": "\"China appears to have done something the United States has not done.\"",
    "src": "Ars Technica",
@@ -410,7 +564,7 @@
    "sub": "Space"
   },
   {
-   "n": 30,
+   "n": 41,
    "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office",
    "desc": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
    "src": "Space.com",
@@ -424,7 +578,91 @@
    "sub": "Space"
   },
   {
-   "n": 31,
+   "n": 42,
+   "title": "Do black holes destroy information?",
+   "desc": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
+   "src": "Space.com",
+   "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+   "dt": "Dec 6",
+   "img": "6ae8799979.jpg",
+   "id": "u6ae8799979",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 43,
+   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind - NASA Science",
+   "desc": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
+   "src": "NASA",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "dt": "Dec 6",
+   "img": "3308a36f55.jpg",
+   "id": "u3308a36f55",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 44,
+   "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+   "desc": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
+   "src": "Space.com",
+   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+   "dt": "Dec 5",
+   "img": "5fe1456652.jpg",
+   "id": "u5fe1456652",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 45,
+   "title": "Why the Raspberry Pi 5 now costs three times its launch price - Engadget",
+   "desc": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+   "dt": "Dec 5",
+   "img": "00ee7a2a61.jpg",
+   "id": "u00ee7a2a61",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 46,
+   "title": "Amazon’s new ‘customer’ isn’t human, a $2B satellite bet on Seattle, and Maveron’s last fund",
+   "desc": "On the GeekWire Podcast: Amazon tells AWS re:Invent attendees that AI agents are now its customers, an idea that runs through its moves in chips, models and productivity apps. Plus, Amazon Leo's $2 billion Seattle-area expansion. And Maveron, an early backer of eBay and Zulily, is done raising money",
+   "src": "GeekWire",
+   "url": "https://www.geekwire.com/2026/amazons-new-customer-isnt-human-a-2b-satellite-bet-on-seattle-and-maverons-last-fund/",
+   "dt": "Dec 5",
+   "img": "8e9f18636d.jpg",
+   "id": "u8e9f18636d",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 47,
+   "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space — attempted a ‘bul",
+   "desc": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+   "dt": "Dec 5",
+   "img": "477547e615.jpg",
+   "id": "u477547e615",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 48,
    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
    "desc": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
    "src": "BBC",
@@ -438,7 +676,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 32,
+   "n": 49,
    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
    "desc": "OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
    "src": "Nature",
@@ -452,7 +690,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 33,
+   "n": 50,
    "title": "Canada’s cybersecurity agency presses for stronger encryption as AI capabilities advance",
    "desc": "New guidance follows a similar warning from U.S. authorities",
    "src": "The Globe and Mail",
@@ -466,7 +704,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 34,
+   "n": 51,
    "title": "CIA chief broadly confirms Alice Huang’s ties to Chinese intelligence",
    "desc": "He said it was helpful that the issue came to light while the US had a lead in the race for ever-better AI models.",
    "src": "The Straits Times",
@@ -480,7 +718,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 35,
+   "n": 52,
    "title": "Xpeng puts a bullish price on its consumer humanoid robots",
    "desc": "XPeng chairman and CEO He Xiaopeng is bullish about the prospects of his new humanoid robots, predicting the company’s profits from robot sales would surpaass those of its automotive business in the next 5 years. more…",
    "src": "Electrek",
@@ -494,7 +732,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 36,
+   "n": 53,
    "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
    "desc": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
    "src": "CNBC",
@@ -508,7 +746,35 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 37,
+   "n": 54,
+   "title": "Business secretary warns against laws to slow AI development",
+   "desc": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 6",
+   "img": "816a20d7a8.jpg",
+   "id": "u816a20d7a8",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 55,
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "desc": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+   "src": "WIRED",
+   "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "dt": "Dec 6",
+   "img": "339b219491.jpg",
+   "id": "u339b219491",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 56,
    "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
    "desc": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew.",
    "src": "Electrek",
@@ -522,7 +788,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 38,
+   "n": 57,
    "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
    "desc": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland.",
    "src": "Electrek",
@@ -536,7 +802,105 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 39,
+   "n": 58,
+   "title": "UN conference urges nuclear nations to ensure human control of all weapons, warning of AI use",
+   "desc": "However, the 9 nuclear powers did not attend the conference.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/un-conference-urges-nuclear-nations-to-ensure-human-control-of-all-weapons-warning-of-ai-use",
+   "dt": "Dec 5",
+   "img": "d094f07109.jpg",
+   "id": "ud094f07109",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 59,
+   "title": "How long do solar batteries usually last? - Engadget",
+   "desc": "How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement.",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+   "dt": "Dec 5",
+   "img": "de86529788.jpg",
+   "id": "ude86529788",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 60,
+   "title": "5 Android phones that outlast the iPhone 18 Pro on battery life - Engadget",
+   "desc": "Apple's latest Pro iPhone is no slouch when it comes to battery life, but it's still no match for some Chinese flagships and one budget Motorola.",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
+   "dt": "Dec 5",
+   "img": "a0684213aa.jpg",
+   "id": "ua0684213aa",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 61,
+   "title": "What is a solar inverter and how does it work? - Engadget",
+   "desc": "Your solar panels can't power your home on their own. Learn what a solar inverter does and why it matters for your system's output and safety.",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2332825/what-is-solar-inverter-how-works/",
+   "dt": "Dec 5",
+   "img": "96faca386b.jpg",
+   "id": "u96faca386b",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 62,
+   "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
+   "desc": "Buick opened the order books for the all-new GL8 ENCASA plug-in hybrid minivan at China’s Auto Guangzhou this week, and its 738 hp, long-range PHEV powertrain is a painful reminder of all the nice things we can’t have. more…",
+   "src": "Electrek",
+   "url": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
+   "dt": "Dec 5",
+   "img": "93aca2832d.jpg",
+   "id": "u93aca2832d",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 63,
+   "title": "5 iPhone 18 Pro Max features that can come in handy while traveling - Engadget",
+   "desc": "There's more here than just a bigger battery.",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max/",
+   "dt": "Dec 5",
+   "img": "2a19445ab2.jpg",
+   "id": "u2a19445ab2",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 64,
+   "title": "Why NYC is trying to ban street-legal e-bikes",
+   "desc": "New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street legal. more…",
+   "src": "Electrek",
+   "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
+   "dt": "Dec 5",
+   "img": "9ec67fe310.jpg",
+   "id": "u9ec67fe310",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 65,
    "title": "Trump touts TSMC investment in US chip plant to support AI boom",
    "desc": "Trump touts TSMC Arizona chip plant investment as he backs US AI and semiconductor dominance Read more at straitstimes.com.",
    "src": "The Straits Times",
@@ -550,7 +914,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 40,
+   "n": 66,
    "title": "Malaysian PM Anwar wants ministers to assess impact of US chip restrictions",
    "desc": "The semiconductor and chip industries have become increasingly important to Malaysia’s economy, he says.",
    "src": "The Straits Times",
@@ -564,7 +928,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 41,
+   "n": 67,
    "title": "Tech sell-off an overreaction as AI boom ‘far from over’, Taiwan’s KGI says",
    "desc": "The global artificial-intelligence boom is “far from over”, and recent sell-offs across technology and semiconductor stocks represent a sharp overreaction to near-term headwinds, according to Taiwan-headquartered brokerage KGI.",
    "src": "South China Morning Post",
@@ -578,7 +942,63 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 42,
+   "n": 68,
+   "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux — targets 'desktop and",
+   "desc": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+   "dt": "Dec 6",
+   "img": "16591b0e3c.jpg",
+   "id": "u16591b0e3c",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 69,
+   "title": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their res",
+   "desc": "Financial Times : Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues — SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues — The Nvidia scandal's fallout …",
+   "src": "Techmeme",
+   "url": "https://www.techmeme.com/261206/p2#a261206p2",
+   "dt": "Dec 6",
+   "img": "bf162617c0.jpg",
+   "id": "ubf162617c0",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 70,
+   "title": "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia off",
+   "desc": "Bloomberg : Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors — As Jensen Huang was grilled by senators on Thursday over whether Nvidia Corp. misled the public about chip smuggling to China ",
+   "src": "Techmeme",
+   "url": "https://www.techmeme.com/261205/p13#a261205p13",
+   "dt": "Dec 5",
+   "img": "7b9e8a17ab.jpg",
+   "id": "u7b9e8a17ab",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 71,
+   "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+   "desc": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+   "src": "Marketwatch",
+   "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+   "dt": "Dec 5",
+   "img": "",
+   "id": "u26d1f1b1ce",
+   "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 72,
    "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
    "desc": "Insider Brief PRESS RELEASE — Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc.",
    "src": "The Quantum Insider",
@@ -592,7 +1012,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 43,
+   "n": 73,
    "title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
    "desc": "Insider Brief PRESS RELEASE — Quantum computing company Diraq today announced its expansion into the United Kingdom.",
    "src": "The Quantum Insider",
@@ -606,7 +1026,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 44,
+   "n": 74,
    "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
    "desc": "Insider Brief PRESS RELEASE — IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing.",
    "src": "The Quantum Insider",
@@ -620,7 +1040,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 45,
+   "n": 75,
    "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
    "desc": "Insider Brief PRESS RELEASE — OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK’s future fault-tolerant quantum computing infrastructure, strengthening the country’s…",
    "src": "The Quantum Insider",
@@ -629,6 +1049,20 @@
    "img": "c84099acbf.jpg",
    "id": "uc84099acbf",
    "added_at": "2026-12-06T05:33:01-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 76,
+   "title": "Guest Post -- Six Layers, Six Gaps: Where Quantum Computing Stands Today",
+   "desc": "Guest Post by Komala S Madineedi What’s working, what’s missing, and the signals that could mark the quantum industry’s next stage of development. In an earlier article for The Quantum Insider, I explored what quantum computing might learn from the evolution of the modern data center: how technology",
+   "src": "Thequantuminsider",
+   "url": "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
+   "dt": "Dec 5",
+   "img": "16ff8a9543.jpg",
+   "id": "u16ff8a9543",
+   "added_at": "2026-12-06T07:17:16-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Quantum"
