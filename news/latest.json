@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated_at": "2026-12-06T22:22:12-0500",
+ "updated_at": "2026-12-06T23:16:50-0500",
  "built_at": "2026-12-06T05:45:00-0500",
  "stories": [
   {
@@ -944,6 +944,22 @@
    "new": true,
    "region": "Africa",
    "topic": "Geopolitics & conflict",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 60,
+   "title": "Death toll in central Nigeria village attacks rises to 98",
+   "desc": "Community leader says more bodies have been discovered in different locations following the attacks.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+   "dt": "Dec 6",
+   "img": "c37cf770d2.jpg",
+   "id": "uc37cf770d2",
+   "added_at": "2026-12-06T23:16:50-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Society & justice",
    "cat": "Africa",
    "sub": ""
   }
