@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated_at": "2026-12-06T20:16:25-0500",
+ "updated_at": "2026-12-06T21:18:22-0500",
  "built_at": "2026-12-06T05:45:00-0500",
  "stories": [
   {
@@ -829,6 +829,38 @@
    "img": "",
    "id": "u976a4239ee",
    "added_at": "2026-12-06T07:17:16-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 53,
+   "title": "Meditation Induced Modulation of Functional Connectivity",
+   "desc": "Focused attention meditation (FAM) is both a sustained cognitive task and a therapeutic tool, yet how training changes large-scale brain coordination is not well understood. We study how six weeks of Japa meditation training with two different mantras, the Har",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06460",
+   "dt": "Dec 3",
+   "img": "",
+   "id": "ufaa4efbbfc",
+   "added_at": "2026-12-06T21:18:22-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
+   "title": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces",
+   "desc": "Intracortical brain-computer interfaces (iBCIs) require informative neural features to decode motions or intentions. Traditional threshold-crossing rates (TCRs) discard spikes below the threshold. Features built from filtering, rectification and integration av",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06449",
+   "dt": "Dec 3",
+   "img": "",
+   "id": "u279d3bd5e1",
+   "added_at": "2026-12-06T21:18:22-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",
