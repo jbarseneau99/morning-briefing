@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated_at": "2026-12-07T05:24:48-0500",
+ "updated_at": "2026-12-07T07:23:20-0500",
  "built_at": "2026-12-07T05:45:00-0500",
  "stories": [
   {
@@ -149,6 +149,22 @@
   },
   {
    "n": 10,
+   "title": "Solivagant Planets with Moons as Interstellar Vessels of Life",
+   "desc": "Theory and observations suggest that a large number of solivagant (free-floating) planets roam the Galaxy without being gravitationally attached to any host star. Planets detached through stellar mass loss or ejected by more massive peers can retain gravitatio",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07878",
+   "dt": "Dec 4",
+   "img": "",
+   "id": "ud544a10367",
+   "added_at": "2026-12-07T07:23:20-0500",
+   "new": true,
+   "cat": "Space & Astronomy",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 11,
    "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
    "desc": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how ",
    "src": "arXiv",
@@ -164,7 +180,7 @@
    "topic": ""
   },
   {
-   "n": 11,
+   "n": 12,
    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
    "desc": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviati",
    "src": "arXiv",
@@ -180,7 +196,7 @@
    "topic": ""
   },
   {
-   "n": 12,
+   "n": 13,
    "title": "A Simple World Action Model",
    "desc": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, ",
    "src": "arXiv",
@@ -196,7 +212,7 @@
    "topic": ""
   },
   {
-   "n": 13,
+   "n": 14,
    "title": "Manifold-Weighted Neural Networks",
    "desc": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We p",
    "src": "arXiv",
@@ -212,7 +228,7 @@
    "topic": ""
   },
   {
-   "n": 14,
+   "n": 15,
    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
    "desc": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, acros",
    "src": "arXiv",
@@ -228,7 +244,7 @@
    "topic": ""
   },
   {
-   "n": 15,
+   "n": 16,
    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
    "desc": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose rep",
    "src": "arXiv",
@@ -244,7 +260,7 @@
    "topic": ""
   },
   {
-   "n": 16,
+   "n": 17,
    "title": "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids",
    "desc": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represented as obstacle-rich 2D Cartesian occupancy grids, addressing the reliance of current methods on discr",
    "src": "arXiv",
@@ -260,7 +276,7 @@
    "topic": ""
   },
   {
-   "n": 17,
+   "n": 18,
    "title": "Cléo: From Robot-Use To Robot-Dev Agents",
    "desc": "Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness. We introduce robot-d",
    "src": "arXiv",
@@ -276,7 +292,7 @@
    "topic": ""
   },
   {
-   "n": 18,
+   "n": 19,
    "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
    "desc": "Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking stage. We argue this is a missed opportunity: material-depende",
    "src": "arXiv",
@@ -292,7 +308,7 @@
    "topic": ""
   },
   {
-   "n": 19,
+   "n": 20,
    "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
    "desc": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly",
    "src": "arXiv",
@@ -308,7 +324,7 @@
    "topic": ""
   },
   {
-   "n": 20,
+   "n": 21,
    "title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes",
    "desc": "Layered cathodes offer high energy but contain expensive Ni and Co. Here Cu-ion implantation activates reversible anionic redox in Li2CO3 and Li2SO4, enabling inexpensive lithium salts as high-energy cathodes with…",
    "src": "Nature Materials",
@@ -324,7 +340,7 @@
    "topic": ""
   },
   {
-   "n": 21,
+   "n": 22,
    "title": "Addressing Radiation Protection in the Commercial Space Era",
    "desc": "Protection of astronaut crew members from the effects of space radiation is not a novel issue; however, the changing landscape of commercial space regulation presents an increased need for commercial space providers to prepare a robust approach for radiation e",
    "src": "arXiv",
@@ -340,7 +356,7 @@
    "topic": ""
   },
   {
-   "n": 22,
+   "n": 23,
    "title": "Photonic-chip-enabled computational aberration correction for high-performance electron spectroscopy",
    "desc": "Computational methods are reshaping microscopy by extracting information beyond conventional imaging and correcting instrumental imperfections after acquisition. In electron microscopy, four-dimensional scanning transmission electron microscopy and computation",
    "src": "arXiv",
@@ -356,7 +372,7 @@
    "topic": ""
   },
   {
-   "n": 23,
+   "n": 24,
    "title": "Magnetic-octupole hyperfine structure along isoelectronic sequences: prospects for quantum logic spectroscopy",
    "desc": "Nuclear magnetic-octupole moments have been measured for relatively few nuclei, in part because their extraction requires precision spectroscopy of suitable electronic states and control of higher-order hyperfine mixing. We propose extending these measurements",
    "src": "arXiv",
@@ -372,7 +388,7 @@
    "topic": ""
   },
   {
-   "n": 24,
+   "n": 25,
    "title": "Search for Invisible Decay Modes of Nuclear Excited States with BeEST",
    "desc": "We present a search for neutral, massive particles that may be emitted in a small fraction of nuclear de-excitations through an analysis of the nuclear recoil spectrum in data taken during Phase-III of the BeEST experiment. Such massive particles would impart ",
    "src": "arXiv",
@@ -388,7 +404,7 @@
    "topic": ""
   },
   {
-   "n": 25,
+   "n": 26,
    "title": "Three-Wave-Mixing Kinetic-Inductance Traveling-Wave Parametric Amplifier with Integrated Diplexers and Bias Tees",
    "desc": "Kinetic-inductance traveling-wave parametric amplifiers (KI-TWPAs) enable broadband, near-quantum-limited amplification of microwave signals. However, three-wave-mixing operation requires a strong pump tone and an additional dc bias, typically combined with th",
    "src": "arXiv",
@@ -404,7 +420,7 @@
    "topic": ""
   },
   {
-   "n": 26,
+   "n": 27,
    "title": "Effect of Eu(III) complex incorporation on the terahertz dielectric response of PMMA films",
    "desc": "Poly(methyl methacrylate) (PMMA) doped with luminescent lanthanide complexes combines visible transparency and red emission with the low terahertz (THz) losses of the polymer host matrix, but the effect of the dopant on the THz response has received little att",
    "src": "arXiv",
@@ -420,7 +436,7 @@
    "topic": ""
   },
   {
-   "n": 27,
+   "n": 28,
    "title": "First-principles analysis of field-emission wavepackets from graphene nanoribbon edges",
    "desc": "We investigate the electronic states and field-emission wavepacket properties of bare zigzag and armchair graphene nanoribbons (GNRs) using density-functional theory. By matching the calculated Kohn--Sham wavefunctions to outgoing Airy-wave solutions, we exami",
    "src": "arXiv",
@@ -436,7 +452,7 @@
    "topic": ""
   },
   {
-   "n": 28,
+   "n": 29,
    "title": "Energy-energy correlators in Z boson tagged PbPb and pp collisions at 5.02 TeV",
    "desc": "The first measurement of an energy-energy correlator (EEC) in lead-lead (PbPb) collision events containing an identified Z boson is presented. The data were collected by the CMS detector in 2018 at a nucleon-nucleon center-of-mass energy of 5.02 TeV and corres",
    "src": "arXiv",
@@ -452,7 +468,7 @@
    "topic": ""
   },
   {
-   "n": 29,
+   "n": 30,
    "title": "Digital confocal imaging of in vivo human retina using oblique illumination",
    "desc": "High-resolution 3D retinal imaging is typically achieved with confocal optical coherence tomography (OCT) using hardware adaptive optics (AO) to correct ocular aberrations. However, due to a physical confocal pinhole, limited depth of field and anisoplanatism,",
    "src": "arXiv",
@@ -468,7 +484,7 @@
    "topic": ""
   },
   {
-   "n": 30,
+   "n": 31,
    "title": "Spontaneous quantum vacuum forces: Homogeneous objects in third order",
    "desc": "This paper reports progress on understanding nonequilibrium quantum electrodynamic forces and torques on bodies in vacuum. By nonequilibrium, we mean that the temperature of the body is dfferent from that of the blackbody vacuum background. In previous papers ",
    "src": "arXiv",
@@ -484,7 +500,7 @@
    "topic": ""
   },
   {
-   "n": 31,
+   "n": 32,
    "title": "Integrable Landau--Zener Hamiltonians of Majorana fermions",
    "desc": "We introduce a family of $N$ explicitly time-dependent integrable multistate Landau--Zener (MLZ) Hamiltonians, $H_1,\\ldots,H_N$. Physically, they describe a Majorana fermion interacting with $N$ charged fermions, with linearly time-dependent energy levels and ",
    "src": "arXiv",
@@ -500,7 +516,7 @@
    "topic": ""
   },
   {
-   "n": 32,
+   "n": 33,
    "title": "Efficient pretty good measurements",
    "desc": "Optimally discriminating elements of a known set of states is a central problem in quantum information theory. When the target set of states is uniformly distributed over the orbit of a compact group acting on a reference state, the so-called pretty good measu",
    "src": "arXiv",
@@ -516,7 +532,7 @@
    "topic": ""
   },
   {
-   "n": 33,
+   "n": 34,
    "title": "Quantum probabilities as a race of burning fuses",
    "desc": "In quantum mechanics, the outcome of a measurement can in general only be predicted in probability, by means of the Born rule. We present a simple model of how such probabilities can arise. A measurement with N possible outcomes is pictured as a race between N",
    "src": "arXiv",
@@ -532,7 +548,7 @@
    "topic": ""
   },
   {
-   "n": 34,
+   "n": 35,
    "title": "Neural Quantum States for Scalar Lattice Field Theories",
    "desc": "Lattice field theory allows for systematically improvable nonperturbative calculations in quantum field theories. However, its standard formulation as a Euclidean path integral suffers from a sign problem for real-time evolution and at nonzero baryon density. ",
    "src": "arXiv",
@@ -548,7 +564,7 @@
    "topic": ""
   },
   {
-   "n": 35,
+   "n": 36,
    "title": "Sub-nanosecond reset time and timing jitter in superconducting Fe(Te,Se) microbridge photodetectors above 10 K",
    "desc": "Superconducting nanowire single-photon detectors (SNSPDs) offer near-unity system detection efficiency, nanosecond reset times, picosecond timing jitter, and ultralow dark-count rates, but their few-kelvin operation demands cryogenics that dominate system size",
    "src": "arXiv",
@@ -564,7 +580,7 @@
    "topic": ""
   },
   {
-   "n": 36,
+   "n": 37,
    "title": "Strong converse for visible ensemble-source quantum state redistribution",
    "desc": "Strong converse is a remarkable phenomenon in information theory: the accuracy of an information-processing task drops abruptly to zero once one attempts to operate beyond the threshold at which faithful execution is possible. In this work, we investigate the ",
    "src": "arXiv",
@@ -580,7 +596,7 @@
    "topic": ""
   },
   {
-   "n": 37,
+   "n": 38,
    "title": "How to take the continuum limit of a gravity algebra",
    "desc": "Many finite-dimensional models of holography describe a subregion by an algebra with a non-trivial center. Far from being incidental, this center contains an area operator that plays a crucial physical role, for example in the connection between quantum error ",
    "src": "arXiv",
@@ -596,7 +612,7 @@
    "topic": ""
   },
   {
-   "n": 38,
+   "n": 39,
    "title": "Photon measurement-basis controlled spin-squeezing in superradiant decay",
    "desc": "We introduce a protocol to conditionally control entanglement and spin-squeezing in a set of N inverted two-level emitters, decaying via a single photon mode. This is achieved by solely controlling the measurement basis of the emitted photon field, assisted by",
    "src": "arXiv",
@@ -612,7 +628,7 @@
    "topic": ""
   },
   {
-   "n": 39,
+   "n": 40,
    "title": "Nonlocal Sampling Games and Classical Verification of Quantum Sampling",
    "desc": "We introduce and study nonlocal sampling games, a variant of nonlocal games in which a classical verifier extracts a sample from a target distribution, rather than only an accept/reject bit. We define sampling self-tests, which certify that every sufficiently ",
    "src": "arXiv",
@@ -628,7 +644,7 @@
    "topic": ""
   },
   {
-   "n": 40,
+   "n": 41,
    "title": "A sliding ferroelectric resonant tunnel junction",
    "desc": "Tunnelling currents through a ferroelectric barrier are promising for non-volatile memory and computing architectures.",
    "src": "Nature Materials",
@@ -644,7 +660,7 @@
    "topic": ""
   },
   {
-   "n": 41,
+   "n": 42,
    "title": "Polymorphic topological retrocycloaddition enables controllable solid-state self-healing",
    "desc": "Controllable reversible and irreversible self-healing in a single crystalline system remains a major challenge.",
    "src": "Nature Communications",
@@ -660,7 +676,7 @@
    "topic": ""
   },
   {
-   "n": 42,
+   "n": 43,
    "title": "From Quantum Spin Chains to Classical Helimagnets in Natural Magnetic Minerals",
    "desc": "Low-dimensional and frustrated spin systems, especially large single crystals that are difficult to prepare synthetically, are often found in nature. This review compares three mineral families: green and black dioptase, Cu$_6$[Si$_6$O$_{18}$]$\\cdot$6H$_2$O an",
    "src": "arXiv",
@@ -676,7 +692,7 @@
    "topic": ""
   },
   {
-   "n": 43,
+   "n": 44,
    "title": "Yu-Shiba-Rusinov states in flat-band superconductors with tunable quantum geometry",
    "desc": "We investigate how flat-band Bloch wave functions enter the many-body Yu-Shiba-Rusinov (YSR) spectrum and its spatially resolved tunneling weights for a quantum spin-$1/2$ Anderson impurity in a superconductor. A superconducting Schrieffer-Wolff transformation",
    "src": "arXiv",
@@ -692,7 +708,7 @@
    "topic": ""
   },
   {
-   "n": 44,
+   "n": 45,
    "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
    "desc": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable s",
    "src": "arXiv",
@@ -708,7 +724,7 @@
    "topic": ""
   },
   {
-   "n": 45,
+   "n": 46,
    "title": "Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites",
    "desc": "Altermagnetism combines compensated magnetization with momentum-dependent spin splitting. We here establish a symmetry rule for monolayer perovskites - octahedral rotation supports g-wave altermagnetism, while coupling rotation to a tilt can produce d-wave ord",
    "src": "arXiv",
@@ -724,7 +740,7 @@
    "topic": ""
   },
   {
-   "n": 46,
+   "n": 47,
    "title": "Composition-pressure topological phase diagram of TlBi(S$_{1-x}$Se$_x$)$_2$ calibrated against photoemission: Band inversions at $Γ$ and $F$ and the origin of the Raman anomalies",
    "desc": "We determine the bulk topological phase diagram of rhombohedral TlBi(S$_{1-x}$Se$_x$)$_2$ as a function of Se content $x$ and hydrostatic pressure from relativistic density-functional theory with all lattice degrees of freedom relaxed, and we place it on the e",
    "src": "arXiv",
@@ -740,7 +756,7 @@
    "topic": ""
   },
   {
-   "n": 47,
+   "n": 48,
    "title": "From Multi-Domain to Canted Single-Domain States for Efficient GHz Operation: Exchange Bias in Magnetoelectric Antennas",
    "desc": "Magnetoelectric (ME) antennas radiate at acoustic rather than electromagnetic resonance, which shrinks them by up to five orders of magnitude, yet their coupling, quality factor and gain have improved only incrementally. Stress after device release drives the ",
    "src": "arXiv",
@@ -756,7 +772,7 @@
    "topic": ""
   },
   {
-   "n": 48,
+   "n": 49,
    "title": "Orbital Rashba-Edelstein effect in helical chains: Geometry and orbital hybridization",
    "desc": "Chiral geometry can produce a current-induced orbital polarization even in the absence of spin-orbit coupling. We investigate how geometry and orbital hybridization control this response through the orbital Rashba-Edelstein effect in helical chains. Using an $",
    "src": "arXiv",
@@ -772,7 +788,23 @@
    "topic": ""
   },
   {
-   "n": 49,
+   "n": 50,
+   "title": "Blended and Bilayer NMC622/LFP Cathodes for Increasing Fast-Charge Capacity and Improving the Lithium-Plating Margin in Li-ion Full Cells",
+   "desc": "Cathode structuring can increase delivered areal capacity during fast charging. Here, we assess how cathode architecture also affects the thermodynamic tendency for lithium plating at the graphite negative electrode. Full-cell simulations compared single-mater",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07898",
+   "dt": "Dec 4",
+   "img": "",
+   "id": "u56c8f9fd86",
+   "added_at": "2026-12-07T07:23:20-0500",
+   "new": true,
+   "cat": "Semiconductors & Materials",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 51,
    "title": "AI-enabled reasoning bridges the realization gap for computationally designed electrocatalysts",
    "desc": "Computer screening can suggest promising catalysts, but making them in the laboratory remains difficult.",
    "src": "Nature Communications",
@@ -788,7 +820,7 @@
    "topic": ""
   },
   {
-   "n": 50,
+   "n": 52,
    "title": "In situ optical monitoring reveals non-self-limiting growth of polyamide films governing nanofiltration performance",
    "desc": "Designing polyamide nanofiltration membranes is vital for water purification, though it is challenging to achieve in situ monitoring of polymer formation.",
    "src": "Nature Communications",
@@ -804,7 +836,7 @@
    "topic": ""
   },
   {
-   "n": 51,
+   "n": 53,
    "title": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy",
    "desc": "mRNA drugs hold great promise, but controlling where they are active in the body remains a major safety challenge.",
    "src": "Nature Communications",
@@ -820,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 54,
    "title": "Assembly and conformational dynamics of insect odorant receptors",
    "desc": "Insect odorant receptors were thought to form rigid, tetrameric channels. Here, authors use high-speed atomic force microscopy to reveal they are dynamic, exchanging subunits between oligomers and switching between…",
    "src": "Nature Communications",
@@ -836,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 55,
    "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
    "desc": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constr",
    "src": "arXiv",
@@ -852,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 56,
    "title": "Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
    "desc": "A leaky integrate-and-fire neuron with spike-timing-dependent plasticity (STDP) learns to detect a spike pattern hidden in Poisson activity. A population of such neurons could divide a longer pattern among its members, but neurons that read the same afferents ",
    "src": "arXiv",
@@ -868,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 57,
    "title": "BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
    "desc": "Information about Bangladeshi medicinal plants is distributed across regional plant catalogues, natural-product occurrence resources, and biomedical databases. These sources describe different kinds of evidence and cannot be interpreted as interchangeable trea",
    "src": "arXiv",
@@ -884,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 58,
    "title": "RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders",
    "desc": "Tokenizing protein structures, by reconciling atomic resolution and the efficiency of coarse-grained modeling, has led to notable successes in homology search, protein design and property prediction. Extending tokenization to RNA holds great potential to captu",
    "src": "arXiv",
@@ -900,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 59,
    "title": "EasyNanoDuo: gradient consensus for dual-objective protein design",
    "desc": "Multi-objective optimization is central to protein design. A binder may need to spare the wild-type form of a mutated target, recognize both the human and the mouse form of its target, distinguish a phosphorylated peptide from its unmodified form, bind one rec",
    "src": "arXiv",
