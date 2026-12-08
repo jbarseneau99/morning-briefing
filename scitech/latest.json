@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_at": "2026-12-08T10:25:33-0500",
+ "updated_at": "2026-12-08T11:24:04-0500",
  "built_at": "2026-12-08T05:25:00-0500",
  "stories": [
   {
@@ -229,6 +229,20 @@
   },
   {
    "n": 17,
+   "title": "Why your liquid cooling investment needs dedicated power protection",
+   "desc": "Most enterprise operators don't ask about CDU backup power until it's too late. Discover why enterprise data centers need dedicated UPS protection for liquid cooling CDUs",
+   "src": "Data Center Dynamics",
+   "url": "https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection/",
+   "dt": "Dec 8",
+   "img": "ed9f3d4fad.jpg",
+   "id": "ued9f3d4fad",
+   "added_at": "2026-12-08T11:24:04-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Enterprise & software"
+  },
+  {
+   "n": 18,
    "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
    "desc": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
    "src": "CNBC",
@@ -242,7 +256,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 18,
+   "n": 19,
    "title": "Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in vetting Nvidia's Asia-based customers for potential chip",
    "desc": "Financial Times : Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in vetting Nvidia's Asia-based customers for potential chip smuggling links — Tim Teter rejects idea he had ‘ultimate…",
    "src": "Techmeme",
@@ -256,7 +270,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 19,
+   "n": 20,
    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
    "desc": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
    "src": "CNBC",
@@ -270,7 +284,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 20,
+   "n": 21,
    "title": "Broadcom-Toppan venture to expand Singapore plant for AI chip substrates",
    "desc": "Toppan Inc. will add a production line at Advanced Substrate Technologies (AST), a Singapore joint venture between its parent, Toppan Holdings, and Broadcom.",
    "src": "DigiTimes",
@@ -284,7 +298,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 21,
+   "n": 22,
    "title": "US$7.5B in US funding said to fuel Southeast Asia data centers serving Chinese AI firms",
    "desc": "US chip export controls meant to slow China's AI development have instead turned parts of Southeast Asia into a vast computing hub for Chinese tech firms, helped along by American investors, according to an investigation.",
    "src": "DigiTimes",
@@ -298,7 +312,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 22,
+   "n": 23,
    "title": "Egis targets custom HBM market with chip design deal",
    "desc": "Taiwan's Egis Technology plans to develop custom base dies for high-bandwidth memory (HBM), as well as memory logic dies, through its acquisition of Astro Circuit Design, adding memory controller and high-speed interface design…",
    "src": "DigiTimes",
@@ -312,7 +326,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 23,
+   "n": 24,
    "title": "Huawei servers and Huawei Cloud expand ASEAN footprint, driving overseas Kunpeng chip server growth",
    "desc": "How is Huawei expanding its cloud infrastructure and server hardware footprint across Southeast Asia amid US export restrictions? This report examines Huawei Cloud's direct connection nodes, local data center partnerships,…",
    "src": "DigiTimes",
@@ -326,7 +340,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 24,
+   "n": 25,
    "title": "Why a Taiwan chip-fab battery recycler is expanding into lithium",
    "desc": "Jin Lian Cheng Resources, a Taiwanese recycled-lead producer that has entered the uninterruptible power supply (UPS) battery recycling supply chain of semiconductor wafer fabs, plans to acquire Ming Ren Resources, Taiwan's…",
    "src": "DigiTimes",
@@ -340,7 +354,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 25,
+   "n": 26,
    "title": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor",
    "desc": "As the global build-out of AI data centers triggers a new warning of automotive semiconductor supply-chain disruptions, TSMC has emerged as an unseen anchor for the industry.",
    "src": "DigiTimes",
@@ -354,7 +368,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 26,
+   "n": 27,
    "title": "Japan targets physical AI leadership as Nvidia, Qualcomm expand robotics push",
    "desc": "Japan has made physical AI one of 17 national growth strategies, targeting the deployment of 10 million AI robots and more than 30% of the global market by 2040. The initiative aims to use Japan's manufacturing base and address labor shortages caused by a shrinking, aging population, while strengthe",
    "src": "DigiTimes",
@@ -368,7 +382,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 27,
+   "n": 28,
    "title": "Blue’s $10B+ Series A—And New Glenn’s Waitlist",
    "desc": "Blue Origin has raised an unprecedented $10B+ Series A, with the goal of upping New Glenn’s flight cadence. The post Blue’s $10B+ Series A—And New Glenn’s Waitlist appeared first on Payload .",
    "src": "Payload",
@@ -382,7 +396,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 28,
+   "n": 29,
    "title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
    "desc": "Insider Brief PRESS RELEASE — Quobly, a French company developing silicon-based quantum computers, today announced a €25 million extension of its Series A, bringing the total round to €140 million (approximately $152 million).",
    "src": "The Quantum Insider",
@@ -396,7 +410,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 29,
+   "n": 30,
    "title": "Clutch raises $115-million in deal backed by Shania Twain, Michael J. Fox, Andre De Grasse",
    "desc": "Canada-focused online car seller doubles valuation to $1.24-billion and plans full re-entry into West",
    "src": "The Globe and Mail",
@@ -410,7 +424,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 30,
+   "n": 31,
    "title": "AMD acquires Robotec.ai to boost physical AI development",
    "desc": "AMD has acquired Polish robotics simulation specialist Robotec.ai, strengthening its position in the emerging physical AI market.",
    "src": "eeNews Europe",
@@ -424,7 +438,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 31,
+   "n": 32,
    "title": "Canadian-led Loombotic nabs $5 million USD to automate wire harness manufacturing",
    "desc": "Backers include Root Ventures, Stripe’s Patrick Collison, YC’s Paul Graham, and the co-founders of Moltbook. The post Canadian-led Loombotic nabs $5 million USD to automate wire harness manufacturing first appeared on BetaKit .",
    "src": "BetaKit",
@@ -438,7 +452,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 32,
+   "n": 33,
    "title": "Clutch becomes a unicorn as it nears $1 billion in annual revenue | BetaKit",
    "desc": "Online used car retailer fuels up for Alberta and BC expansion with $115-million round. The post Clutch becomes a unicorn as it nears $1 billion in annual revenue first appeared on BetaKit .",
    "src": "BetaKit",
@@ -452,7 +466,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 33,
+   "n": 34,
    "title": "Crunchbase Predicts: What Startup Buyers Will Look For In 2027",
    "desc": "Industry sources who spoke with Crunchbase News expect startup acquisitions to pick up in 2027 as more companies opt to buy AI technology, while Crunchbase predictive intelligence points to generative AI and agentic AI startups as the likeliest targets.",
    "src": "News",
@@ -466,7 +480,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 34,
+   "n": 35,
    "title": "OpenText to sell its cybersecurity businesses to Securonix for $800 million | BetaKit",
    "desc": "Proposed sale comes on the heels of several recent divestitures by the Kitchener-Waterloo-based software company. The post OpenText to sell its cybersecurity businesses to Securonix for $800 million first appeared on BetaKit .",
    "src": "BetaKit",
@@ -480,7 +494,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 35,
+   "n": 36,
    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
    "desc": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
    "src": "CNBC",
@@ -494,7 +508,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 36,
+   "n": 37,
    "title": "French presidential hopefuls put US, China tech dominance at centre of 2027 race",
    "desc": "Technology has joined trade as a major front in France’s 2027 presidential race, with candidates across the political spectrum framing China as both an economic rival and a digital threat to European sovereignty. “Our enemy is algorithmic capitalism,” said Raphaël Glucksmann, the candidate backed by",
    "src": "South China Morning Post",
@@ -508,7 +522,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 37,
+   "n": 38,
    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
    "desc": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
    "src": "CNBC",
@@ -522,7 +536,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 38,
+   "n": 39,
    "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
    "desc": "The research service Citrini finds late filers subsequently see their stock struggle",
    "src": "MarketWatch",
@@ -536,7 +550,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 39,
+   "n": 40,
    "title": "IQM Raises EUR 82.5 Million in First Nasdaq Helsinki Share Offering",
    "desc": "Insider Brief PRESS RELEASE — IQM Quantum Computers (Nasdaq: IQMX), a global leader in superconducting quantum computers, announced that it has raised EUR 82.5 million in gross proceeds through a placement of 10.5 million shares,…",
    "src": "The Quantum Insider",
@@ -550,7 +564,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 40,
+   "n": 41,
    "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
    "desc": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
    "src": "CNBC",
@@ -564,7 +578,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 41,
+   "n": 42,
    "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
    "desc": "A rebound for tech stocks lifts sentiment despite government shutdown concerns.",
    "src": "CNBC",
@@ -578,7 +592,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 42,
+   "n": 43,
    "title": "Wall Street extends trading hours in appeal to international investors",
    "desc": "Five US stock exchanges are moving towards 23-hour-a-day trading, five days a week.",
    "src": "Al Jazeera",
@@ -592,7 +606,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 43,
+   "n": 44,
    "title": "First Resources falls 8.2% after Nestle and Bunge halt purchases",
    "desc": "Nestle and Bunge had put the firm on their “no-buy” list after deforestation violation complaints.",
    "src": "The Straits Times",
@@ -606,7 +620,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 44,
+   "n": 45,
    "title": "SGX faces new competition from Nasdaq during local trading hours. How should it respond?",
    "desc": "Nasdaq’s 23-hour trading days could erode interest in some of SGX’s new initiatives.",
    "src": "The Straits Times",
@@ -620,7 +634,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 45,
+   "n": 46,
    "title": "OCBC shares slump about 3% as bank stocks face renewed selling pressure",
    "desc": "DBS and UOB also have a bearish day as analysts expect a squeeze on banks’ margins in the near term.",
    "src": "The Straits Times",
@@ -634,7 +648,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 46,
+   "n": 47,
    "title": "Tories pledge to scrap stamp duty on shares for most companies",
    "desc": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
    "src": "BBC",
@@ -648,7 +662,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 47,
+   "n": 48,
    "title": "Equal1 Selected for EuroHPC Quantum Computing Grand Challenge",
    "desc": "Insider Brief PRESS RELEASE — Equal1 today announced that its BLUE project has been selected by the European High Performance Computing Joint Undertaking (EuroHPC JU) to participate in Phase 1 of the Quantum Computing Grand…",
    "src": "The Quantum Insider",
@@ -662,7 +676,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 48,
+   "n": 49,
    "title": "NSF Selects Seven Teams for Scientific Instrumentation X-Labs Programme",
    "desc": "Insider Brief PRESS RELEASE — The U.S. National Science Foundation announced its intention to select seven teams to receive NSF X-Labs Phase 0 awards in the Scientific Instrumentation for Sensing and Imaging topic, the first of…",
    "src": "The Quantum Insider",
@@ -676,7 +690,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 49,
+   "n": 50,
    "title": "EPB Expands Quantum Computing Fellowship with new $4.2 million NIST grant",
    "desc": "Insider Brief PRESS RELEASE — EPB Quantum℠, the nation’s first commercially available quantum computing and networking hub, is expanding its Quantum Computing Fellowship with a new $4.2 million grant from the National Institute…",
    "src": "The Quantum Insider",
@@ -690,7 +704,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 50,
+   "n": 51,
    "title": "Qualla Labs Selected for NSF Programme to Advance Quantum Biosensing",
    "desc": "Insider Brief PRESS RELEASE — A U.S. National Science Foundation (NSF) intended investment of up to $1.5 million, bolstered by funds and support from the State of Illinois, Illinois Department of Commerce and Economic Opportunity…",
    "src": "The Quantum Insider",
@@ -704,7 +718,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 51,
+   "n": 52,
    "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
    "desc": "The unsigned memo says the moves would be necessary to ensure the US military can meet America’s highest defence priorities.",
    "src": "The Straits Times",
@@ -718,7 +732,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 52,
+   "n": 53,
    "title": "Beacon Photonics emerges from stealth with $20m raise for scalable laser technology",
    "desc": "Virginia-based startup is led by former DARPA leaders",
    "src": "Data Center Dynamics",
@@ -732,7 +746,21 @@
    "sub": "Government contracts"
   },
   {
-   "n": 53,
+   "n": 54,
+   "title": "Canada says US defense ties intact after report that Hegseth wants curbs",
+   "desc": "OTTAWA, Dec 8 - Canada, reacting to a report that the Pentagon could exclude Canadian military from some exercises amid unhappiness with Ottawa, on Tuesday said defense ties with the United States were intact.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/canada-says-us-defense-ties-intact-after-report-that-hegseth-wants-curbs",
+   "dt": "Dec 8",
+   "img": "4149d02d6e.jpg",
+   "id": "u4149d02d6e",
+   "added_at": "2026-12-08T11:24:04-0500",
+   "new": true,
+   "cat": "Investments and deals",
+   "sub": "Government contracts"
+  },
+  {
+   "n": 55,
    "title": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
    "desc": "The Nancy Grace Roman Space Telescope will soon begin hunting for exoplanets and mapping the Universe to better understand dark matter.",
    "src": "Nature",
@@ -746,7 +774,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 54,
+   "n": 56,
    "title": "APOD: 2026 December 8 - Carina Nebula Complex from Roman Space Telescope",
    "desc": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
    "src": "NASA",
@@ -760,7 +788,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 55,
+   "n": 57,
    "title": "'Serious concerns' over military drone factory expansion plans",
    "desc": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
    "src": "BBC",
@@ -774,7 +802,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 56,
+   "n": 58,
    "title": "Gravity could push instead of pull—if it’s quantum",
    "desc": "What goes up must come down. But what if it didn’t?",
    "src": "Scientific American",
@@ -788,7 +816,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 57,
+   "n": 59,
    "title": "How gene-editing tech could make ultrarare diseases treatable",
    "desc": "Once-rare “ N -of-1” trials are saving more lives every year",
    "src": "Scientific American",
@@ -802,7 +830,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 58,
+   "n": 60,
    "title": "What my BRCA2 result reveals about the limits of cancer genetic tests",
    "desc": "DNA panels now check dozens of genes for inherited cancer risk. Many people get results that even experts can’t yet interpret, and what those results mean can change",
    "src": "Scientific American",
@@ -816,7 +844,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 59,
+   "n": 61,
    "title": "Why ovaries could be the key to longevity",
    "desc": "The sex organs have long thought to matter only for reproduction. But new evidence from longevity science suggests otherwise",
    "src": "Scientific American",
@@ -830,7 +858,21 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 60,
+   "n": 62,
+   "title": "Tewkesbury resident says River Avon foam 'worst she has seen'",
+   "desc": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 8",
+   "img": "3fb36c6c82.jpg",
+   "id": "u3fb36c6c82",
+   "added_at": "2026-12-08T11:24:04-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 63,
    "title": "Versatile antibody defangs two types of snake-venom toxins",
    "desc": "Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
    "src": "Nature",
@@ -844,7 +886,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 61,
+   "n": 64,
    "title": "Who gets to say no to genetically modified mosquitoes?",
    "desc": "Some fear new pest control technologies. Others want the protection from mosquito-borne illness. Who gets to decide?",
    "src": "STAT",
@@ -858,7 +900,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 62,
+   "n": 65,
    "title": "Public health leaders approve new definition for measles-associated deaths",
    "desc": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
    "src": "STAT",
@@ -872,7 +914,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 63,
+   "n": 66,
    "title": "Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
    "desc": "“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan.",
    "src": "STAT",
@@ -886,7 +928,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 64,
+   "n": 67,
    "title": "As telehealth takes off on the mainland, doctors in Hawaiʻi heed the call",
    "desc": "With a small but growing population of doctors licensed to practice across multiple U.S. states, Hawaii has become a telehealth hotspot.",
    "src": "STAT",
@@ -900,7 +942,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 65,
+   "n": 68,
    "title": "What is the Nipah virus and how is it treated?",
    "desc": "It was first identified in 1998 during an outbreak of illness among pig farmers in Malaysia and Singapore.",
    "src": "The Straits Times",
@@ -914,7 +956,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 66,
+   "n": 69,
    "title": "MAHA nonprofit gets $1 million from rural health fund — with help from Dr. Oz",
    "desc": "MAHA Center, which has not previously done direct public health work, received federal funds to overhaul hospital food in West Virginia.",
    "src": "STAT",
@@ -928,7 +970,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 67,
+   "n": 70,
    "title": "Drug ring mastermind Devid Udin no longer an Umno member: Party official",
    "desc": "He was identified as the mastermind behind the smuggling of drugs using Malaysia's Air Force assets.",
    "src": "The Straits Times",
@@ -942,7 +984,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 68,
+   "n": 71,
    "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
    "desc": "Lilly CEO David Ricks spoke to CNBC about the company's obesity drug pipeline and new developments beyond the booming space.",
    "src": "CNBC",
@@ -956,7 +998,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 69,
+   "n": 72,
    "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
    "desc": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
    "src": "STAT",
@@ -970,7 +1012,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 70,
+   "n": 73,
    "title": "Apple heir Laurene Powell Jobs to spend billions to fight global warming",
    "desc": "Her foundation, Waverley Street, has emerged as a major force in climate philanthropy.",
    "src": "The Straits Times",
@@ -984,7 +1026,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 71,
+   "n": 74,
    "title": "Near-identical twin spirals spin side by side in Canadian fjord — Earth from space",
    "desc": "A 2022 satellite photo shows a pair of adjacent spirals in Cañon Fiord, on Canada's Ellesmere Island. The whirls are a perfect match in size and shape but contain very different swirling materials.",
    "src": "Live Science",
@@ -998,7 +1040,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 72,
+   "n": 75,
    "title": "44-year-old message in bottle found on Sable Island | CBC News",
    "desc": "An artist walking on Sable Island discovered a message in a bottle released into the ocean by Cole Harbour District High School students in 1982. It's not the first bottle from the school to have drifted across time.",
    "src": "CBC",
@@ -1012,7 +1054,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 73,
+   "n": 76,
    "title": "Serbia: Muted presidential race after a political earthquake",
    "desc": "Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.",
    "src": "DW",
@@ -1026,7 +1068,21 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 74,
+   "n": 77,
+   "title": "Quebec man killed in avalanche on Mount Alberta in Jasper National Park | CBC News",
+   "desc": "A 27-year-old man from Quebec was crossing a snow slope about 77 kilometres southeast of the Jasper townsite, when he triggered an avalanche that carried him over cliffs down to the glacier below.",
+   "src": "CBC",
+   "url": "https://www.cbc.ca/news/canada/edmonton/alberta-avalanche-fatal-9.7452350?cmp=rss",
+   "dt": "Dec 8",
+   "img": "85f2ace3aa.jpg",
+   "id": "u85f2ace3aa",
+   "added_at": "2026-12-08T11:24:04-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Earth & Climate"
+  },
+  {
+   "n": 78,
    "title": "Cracked — researchers solve the paradox of egg shells",
    "desc": "Strong but breakable bird eggs give up their secrets.",
    "src": "Nature",
@@ -1040,7 +1096,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 75,
+   "n": 79,
    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
    "desc": "\"I think you'll just be left in a state of wonder at what is out there.\"",
    "src": "Ars Technica",
@@ -1054,7 +1110,7 @@
    "sub": "Space"
   },
   {
-   "n": 76,
+   "n": 80,
    "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
    "desc": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
    "src": "CNBC",
@@ -1068,7 +1124,7 @@
    "sub": "Space"
   },
   {
-   "n": 77,
+   "n": 81,
    "title": "Iodine Thrusters Take Aim at Space’s Growing Propellant Crunch",
    "desc": "As low-Earth orbit gets more crowded, the space industry is facing a propellant crisis.",
    "src": "IEEE Spectrum",
@@ -1082,7 +1138,7 @@
    "sub": "Space"
   },
   {
-   "n": 78,
+   "n": 82,
    "title": "Ferrari CEO admits wrong colour used for launch of Luce EV model",
    "desc": "The sports carmaker's CEO says he would have chosen \"darker, more elegant shades\".",
    "src": "The Straits Times",
@@ -1096,7 +1152,7 @@
    "sub": "Space"
   },
   {
-   "n": 79,
+   "n": 83,
    "title": "'New era in astronomy': NASA's new Roman telescope opens its eyes, sees the big picture",
    "desc": "NASA threw open an extra-wide window on the cosmos Monday, unveiling the first pictures from its Nancy Grace Roman Space Telescope, which scientists hope will usher in a new era of astronomy. From placing the Carina Nebula's famous cosmic cliffs in their much broader celestial context to offering ex",
    "src": "France 24",
@@ -1110,7 +1166,7 @@
    "sub": "Space"
   },
   {
-   "n": 80,
+   "n": 84,
    "title": "A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years",
    "desc": "New mission concepts are always fun to cover, and today we’re going to look at a new proposal from a team led by Steven Olesen of NASA’s Glenn Research Center called the Saturn Enceladus Return Explorer with Nuclear Electric Propulsion – SERENE. This ambitious project answers the Decadal Survey’s ca",
    "src": "Universetoday",
@@ -1124,7 +1180,7 @@
    "sub": "Space"
   },
   {
-   "n": 81,
+   "n": 85,
    "title": "Asian shares edge higher as AI concerns weigh on investors; oil, Aussie dollar fall",
    "desc": "Tech shares led a selloff on Wall Street overnight following the collapse of Tesla and SpaceX merger talks.",
    "src": "The Straits Times",
@@ -1138,7 +1194,7 @@
    "sub": "Space"
   },
   {
-   "n": 82,
+   "n": 86,
    "title": "First photos of space from Nasa's Nancy Grace Roman telescope",
    "desc": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
    "src": "BBC",
@@ -1152,7 +1208,7 @@
    "sub": "Space"
   },
   {
-   "n": 83,
+   "n": 87,
    "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
    "desc": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
    "src": "Marketwatch",
@@ -1166,7 +1222,7 @@
    "sub": "Space"
   },
   {
-   "n": 84,
+   "n": 88,
    "title": "NASA’s new telescope captures 300 million stars in an image",
    "desc": "NASA has unveiled the first images from its Nancy Grace Roman Space Telescope.",
    "src": "Al Jazeera",
@@ -1180,7 +1236,7 @@
    "sub": "Space"
   },
   {
-   "n": 85,
+   "n": 89,
    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
    "desc": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
    "src": "WIRED",
@@ -1194,7 +1250,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 86,
+   "n": 90,
    "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals",
    "desc": "Alibaba Group Holding has launched what it called the world’s first artificial intelligence (AI) video model capable of generating 45-second clips in one continuous run – a 50 per cent leap over its predecessor – raising the…",
    "src": "South China Morning Post",
@@ -1208,7 +1264,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 87,
+   "n": 91,
    "title": "MiniMax delays release of AI model weights over encryption risks",
    "desc": "Chinese artificial intelligence (AI) developer MiniMax is restricting access to its M4 model's advanced cryptanalysis capabilities and delaying the release of its model weights as governments and technology companies reassess the…",
    "src": "DigiTimes",
@@ -1222,7 +1278,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 88,
+   "n": 92,
    "title": "How A.I. Is Transforming Schools in China",
    "desc": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
    "src": "The New York Times",
@@ -1236,7 +1292,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 89,
+   "n": 93,
    "title": "Why Fields Medal winner Peter Scholze refuses to use AI",
    "desc": "AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.",
    "src": "DW",
@@ -1250,7 +1306,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 90,
+   "n": 94,
    "title": "Could AI unlock your digital secrets? What’s at stake",
    "desc": "Recent AI-assisted discoveries have raised questions about how secure your data could be in the future.",
    "src": "Al Jazeera",
@@ -1264,7 +1320,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 91,
+   "n": 95,
    "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
    "desc": "People are using generative AI to help them write messages, look up answers, and collect data.",
    "src": "IEEE Spectrum",
@@ -1278,7 +1334,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 92,
+   "n": 96,
    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
    "desc": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
    "src": "CNBC",
@@ -1292,7 +1348,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 93,
+   "n": 97,
    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
    "desc": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
    "src": "CNBC",
@@ -1306,7 +1362,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 94,
+   "n": 98,
    "title": "Leading US data center developers are increasingly turning to “behind-the-meter” power supplies, requiring complex negotiations that create ",
    "desc": "Martha Muir / Financial Times : Leading US data center developers are increasingly turning to “behind-the-meter” power supplies, requiring complex negotiations that create lucrative legal work — Bottlenecks in grid supplies…",
    "src": "Techmeme",
@@ -1320,7 +1376,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 95,
+   "n": 99,
    "title": "US solar just hit 300 GW. It could double in five years.",
    "desc": "The US topped 300 gigawatts (GW) of installed solar capacity in Q3 2026, and Texas passed California to become the US’s largest solar state by total capacity. more…",
    "src": "Electrek",
@@ -1334,7 +1390,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 96,
+   "n": 100,
    "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
    "desc": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor.",
    "src": "World Nuclear News",
@@ -1348,7 +1404,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 97,
+   "n": 101,
    "title": "Britain backs 12 big batteries and a pumped hydro comeback",
    "desc": "Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns.",
    "src": "Electrek",
@@ -1362,7 +1418,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 98,
+   "n": 102,
    "title": "LG Energy expects to restart all battery plants by Dec 9",
    "desc": "Thirteen of the plants are already back online.",
    "src": "The Straits Times",
@@ -1376,7 +1432,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 99,
+   "n": 103,
    "title": "Singapore’s DayOne joins Portugal’s data centre boom with $7 billion project",
    "desc": "DayOne said it has secured renewable energy and will use waterless cooling technology.",
    "src": "The Straits Times",
@@ -1390,7 +1446,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 100,
+   "n": 104,
    "title": "Pasqal expands quantum computing access with qBraid integration",
    "desc": "French neutral-atom quantum computing specialist Pasqal has integrated its quantum processing units (QPUs) and emulators into qBraid’s cloud-based quantum software development platform. The move gives more than 35,000 developers across over 100 countries access to Pasqal’s quantum computing technolo",
    "src": "Eenewseurope",
@@ -1404,7 +1460,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 101,
+   "n": 105,
    "title": "Nice: Santa set to deliver gifts in a custom electric semi truck",
    "desc": "Santa is giving his nine flying reindeer a rest this year, swapping the sleigh for the 800-plus peak hp Mercedes-Benz eActros 600 electric semi truck – and he’s taking it on tour, to a European city near you. more…",
    "src": "Electrek",
@@ -1418,7 +1474,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 102,
+   "n": 106,
    "title": "BMW is ditching the iX for something much better",
    "desc": "BMW is pulling the plug on the iX, but its replacement already looks like a pretty big step up. more…",
    "src": "Electrek",
@@ -1432,7 +1488,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 103,
+   "n": 107,
    "title": "IAEA hosts symposium on nuclear energy R&D",
    "desc": "Last week, the International Atomic Energy Agency welcomed attendees to its Vienna headquarters to talk research and development in nuclear energy as part of its International Symposium on Nuclear Energy R&D: Advancements and Trends 2026.",
    "src": "Ans",
@@ -1446,7 +1502,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 104,
+   "n": 108,
    "title": "Solidigm cancels planned $45bn memory chip fab in Marcy, New York",
    "desc": "Decision reportedly results from SK Hynix’s failure to secure equipment export licenses for China",
    "src": "Data Center Dynamics",
@@ -1460,7 +1516,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 105,
+   "n": 109,
    "title": "Samsung, SK Hynix step up chipmaking tool orders",
    "desc": "Samsung Electronics is considering moving up the delivery of key manufacturing equipment to its new Pyeongtaek P5 fab by about two months, while SK Hynix is accelerating equipment orders for its first fab in Yongin as demand for…",
    "src": "DigiTimes",
@@ -1474,7 +1530,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 106,
+   "n": 110,
    "title": "Japan broadens semiconductor revival strategy, rebuilding materials, equipment, power chips, and regional clusters in tandem",
    "desc": "Japan is expanding its semiconductor policy beyond subsidies for major wafer fabs to encompass materials, equipment, power semiconductors, workforce development, regional infrastructure, and environmental management.",
    "src": "DigiTimes",
@@ -1488,7 +1544,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 107,
+   "n": 111,
    "title": "The ‘shared interest’ problem for Europe and China against US chip restrictions",
    "desc": "The Dutch technology industry group FME representing 2,100 members, including chip-equipment giant ASML, is calling for a joint European response – and diplomatic engagement with China where possible – to prevent the US Match Act…",
    "src": "South China Morning Post",
@@ -1502,7 +1558,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 108,
+   "n": 112,
    "title": "Malaysia says US AI chip controls have not slowed foreign investment",
    "desc": "Malaysia's government said US restrictions on advanced computing chips had not significantly affected investment commitments in the country, including Google's US$15 billion project.",
    "src": "DigiTimes",
@@ -1516,7 +1572,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 109,
+   "n": 113,
    "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
    "desc": "The AI infrastructure industry is racing to adjust to new U.S. rules concerning remote access to advanced computing.",
    "src": "CNBC",
@@ -1530,7 +1586,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 110,
+   "n": 114,
    "title": "Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that was dropped and broken before rendering a single frame — donor PC",
    "desc": "A Chinese technician revived a dropped $9,862.74 Asus ROG Astral GeForce RTX 5090 Dhahab OC Edition by transplanting its GPU onto a new board.",
    "src": "Tomshardware",
@@ -1544,7 +1600,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 111,
+   "n": 115,
    "title": "What Did Jensen Huang Know, and When?",
    "desc": "Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.",
    "src": "The New York Times",
@@ -1558,7 +1614,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 112,
+   "n": 116,
    "title": "Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
    "desc": "The chip company’s CEO is slated for a round of questioning on Thursday from the House Intelligence Committee.",
    "src": "Marketwatch",
@@ -1572,7 +1628,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 113,
+   "n": 117,
    "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM — n-gram lookup table all",
    "desc": "Alibaba's Qwen4-35B-A3B carries a 20B-parameter n-gram table that can run from system RAM or an SSD instead of GPU memory.",
    "src": "Tomshardware",
@@ -1586,7 +1642,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 114,
+   "n": 118,
    "title": "Sparrow Quantum and Singapore’s CQT Team Up on Quantum Networks",
    "desc": "Insider Brief PRESS RELEASE — Sparrow Quantum, a quantum computing company building the photonic platform for fault-tolerant processors and connected quantum systems, has kick-started a new collaboration with Singapore’s Centre…",
    "src": "The Quantum Insider",
@@ -1600,7 +1656,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 115,
+   "n": 119,
    "title": "IonQ and Notch Compute Partner to Build Quantum Infrastructure in Utah",
    "desc": "Insider Brief PRESS RELEASE — IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced that Lehi-based Notch Compute has committed to a strategic investment that covers the purchase of IonQ…",
    "src": "The Quantum Insider",
@@ -1614,7 +1670,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 116,
+   "n": 120,
    "title": "DeepCyte and QT Sense Partner to Detect Drug Toxicity Earlier",
    "desc": "Insider Brief PRESS RELEASE — DeepCyte Inc. and QT Sense B.V. today announced a strategic collaboration to explore how live free-radical measurements and single-cell metabolomics, combined with AI, can give drug developers an…",
    "src": "The Quantum Insider",
@@ -1628,7 +1684,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 117,
+   "n": 121,
    "title": "U.S. reportedly in talks with Glencore, First Quantum to build copper smelter",
    "desc": "Project to develop country’s third smelter could get funding from the U.S. Commerce Department, sources told the Financial Times",
    "src": "The Globe and Mail",
@@ -1642,7 +1698,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 118,
+   "n": 122,
    "title": "Bitcoin developers propose a new post-quantum output type utilizing a Merkle tree of Tapscript-like Scripts, as the crypto industry responds",
    "desc": "Timmy Shen / The Block : Bitcoin developers propose a new post-quantum output type utilizing a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to NSA warnings — The design would use a Merkle tree of Tapscript-like Scripts, with the SHRINCS signature scheme as a cornerstone and",
    "src": "Techmeme",
@@ -1656,7 +1712,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 119,
+   "n": 123,
    "title": "Sources: US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography throu",
    "desc": "Bloomberg : Sources: US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography through the US government — From spies to bankers, everyone is rushing to shore up their encryptions as AI models, quantum computing and cybersecurity ev",
    "src": "Techmeme",
@@ -1670,7 +1726,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 120,
+   "n": 124,
    "title": "Inside Texas A&M’s Quantum Revolution",
    "desc": "Insider Brief PRESS RELEASE — A technological race is underway — and Texas A&M University aims to put Texas and the nation at its forefront. Across the globe, scientists and engineers are racing to transform a once-theoretical frontier into technologies that could redefine how we compute, communicat",
    "src": "Thequantuminsider",
@@ -1684,7 +1740,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 121,
+   "n": 125,
    "title": "Atom Computing, which is developing fault-tolerant, neutral-atom quantum systems, raised $355M at a $5.9B post-money valuation, after a $100",
    "desc": "Harshita Mary Varghese / Reuters : Atom Computing, which is developing fault-tolerant, neutral-atom quantum systems, raised $355M at a $5.9B post-money valuation, after a $100M Series C in June — Atom Computing said on Tuesday it has raised $355 million in a funding round at a $5.9 billion post-mone",
    "src": "Techmeme",
@@ -1698,7 +1754,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 122,
+   "n": 126,
    "title": "Guest Post: What Can AI Actually Prove About a Quantum-Resistant Signature?",
    "desc": "Guest Post by Javier Calderon Jr., CIO and Quantum Architect at Global Settlement Network If a bank told me it had used AI to prove the security of its new quantum-resistant signature scheme, I’d ask to see the theorem. Then I’d ask to see a payment. The theorem might give me excellent reasons to be",
    "src": "Thequantuminsider",
@@ -1712,7 +1768,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 123,
+   "n": 127,
    "title": "D-Wave Announces Agreement to Acquire Davidson Technologies, Inc.",
    "desc": "Insider Brief PRESS RELEASE — D-Wave Quantum Inc. (NASDAQ: QBTS) (“D-Wave”), the only dual-platform quantum computing company providing annealing and gate-model systems, software and services, and Davidson Technologies, Inc. (“Davidson”), a mission-driven technology company supporting U.S. Departmen",
    "src": "Thequantuminsider",
