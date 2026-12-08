@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_at": "2026-12-08T09:19:45-0500",
+ "updated_at": "2026-12-08T10:25:33-0500",
  "built_at": "2026-12-08T05:25:00-0500",
  "stories": [
   {
@@ -1053,6 +1053,22 @@
    "img": "6e71b66ce2.jpg",
    "id": "u6e71b66ce2",
    "added_at": "2026-12-08T07:25:06-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Society & justice",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 67,
+   "title": "Gunmen kill dozens in coordinated attacks in Nigeria",
+   "desc": "Gunmen have killed at least 80 people as they swept through villages in Nigeria’s Plateau state.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
+   "dt": "Dec 8",
+   "img": "71126b4725.jpg",
+   "id": "u71126b4725",
+   "added_at": "2026-12-08T10:25:33-0500",
    "new": true,
    "region": "Africa",
    "topic": "Society & justice",
