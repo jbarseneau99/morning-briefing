@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated_at": "2026-12-07T20:24:56-0500",
+ "updated_at": "2026-12-07T21:25:39-0500",
  "built_at": "2026-12-07T05:45:00-0500",
  "stories": [
   {
@@ -837,6 +837,54 @@
   },
   {
    "n": 53,
+   "title": "Experimental Framework for Characterizing Magneto-mechanical Coupling in Magnetorheological Elastomers",
+   "desc": "Many experimental approaches treat magnetorheological elastomers (MREs) as conventional elastomeric materials, overlooking the sensitivity of their response to subtle variations in the external magnetic field. In our proposed method, we demonstrate such variat",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08377",
+   "dt": "Dec 4",
+   "img": "",
+   "id": "u18bc804a6f",
+   "added_at": "2026-12-07T21:25:39-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
+   "title": "Bridging Precision and Scalability in Van der Waals Assembly Engineering via Lens-Enhanced Optical Transfer",
+   "desc": "Two-dimensional (2D) materials hold immense promise for next-generation electronics and quantum technologies. However, their full potential has been hindered by the lack of scalable transfer techniques that can simultaneously enable high-precision, determinist",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08347",
+   "dt": "Dec 4",
+   "img": "",
+   "id": "uf3a7394f50",
+   "added_at": "2026-12-07T21:25:39-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 55,
+   "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+   "desc": "Supervisory controllers of manufacturing systems increasingly run on networked embedded devices, where a memory read exposes the controller state and, with it, how the controller will react to future events. This paper shows that the monolithic supervisor of a",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08262",
+   "dt": "Dec 4",
+   "img": "",
+   "id": "ua213a45df6",
+   "added_at": "2026-12-07T21:25:39-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 56,
    "title": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy",
    "desc": "mRNA drugs hold great promise, but controlling where they are active in the body remains a major safety challenge.",
    "src": "Nature Communications",
@@ -852,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 57,
    "title": "Assembly and conformational dynamics of insect odorant receptors",
    "desc": "Insect odorant receptors were thought to form rigid, tetrameric channels. Here, authors use high-speed atomic force microscopy to reveal they are dynamic, exchanging subunits between oligomers and switching between…",
    "src": "Nature Communications",
@@ -868,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 58,
    "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
    "desc": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constr",
    "src": "arXiv",
@@ -884,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 59,
    "title": "Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
    "desc": "A leaky integrate-and-fire neuron with spike-timing-dependent plasticity (STDP) learns to detect a spike pattern hidden in Poisson activity. A population of such neurons could divide a longer pattern among its members, but neurons that read the same afferents ",
    "src": "arXiv",
@@ -900,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 60,
    "title": "BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
    "desc": "Information about Bangladeshi medicinal plants is distributed across regional plant catalogues, natural-product occurrence resources, and biomedical databases. These sources describe different kinds of evidence and cannot be interpreted as interchangeable trea",
    "src": "arXiv",
@@ -916,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 61,
    "title": "RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders",
    "desc": "Tokenizing protein structures, by reconciling atomic resolution and the efficiency of coarse-grained modeling, has led to notable successes in homology search, protein design and property prediction. Extending tokenization to RNA holds great potential to captu",
    "src": "arXiv",
@@ -932,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 62,
    "title": "EasyNanoDuo: gradient consensus for dual-objective protein design",
    "desc": "Multi-objective optimization is central to protein design. A binder may need to spare the wild-type form of a mutated target, recognize both the human and the mouse form of its target, distinguish a phosphorylated peptide from its unmodified form, bind one rec",
    "src": "arXiv",
@@ -941,6 +989,54 @@
    "img": "",
    "id": "udc397794b3",
    "added_at": "2026-12-07T05:29:28-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 63,
+   "title": "SuspensionNet: Inferring Hidden Concentration and Stress Fields with Physics-Informed Neural Networks",
+   "desc": "SuspensionNet is a physics-informed neural framework for inferring hidden concentration and constitutive stress fields in suspension flows. We adopt a composite architecture with separate velocity and concentration networks jointly constrained by a modified su",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08616",
+   "dt": "Dec 5",
+   "img": "",
+   "id": "u84657c9999",
+   "added_at": "2026-12-07T21:25:39-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 64,
+   "title": "Umzeit I: Evolution toward Temporal Continuity",
+   "desc": "It is postulated that nervous systems evolved not merely to react but to anticipate, compensating for the delays that separate sensing from acting in a world that does not wait. A single computation, the construction of temporal continuity through predictive i",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08435",
+   "dt": "Dec 4",
+   "img": "",
+   "id": "u106310b57d",
+   "added_at": "2026-12-07T21:25:39-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 65,
+   "title": "Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation",
+   "desc": "Computational antibody affinity maturation requires both variant affinity scoring and efficient sampling of multi-mutation variants. However, learning to score variants does not directly specify which mutations to propose or revise. Here we present an antigen-",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08387",
+   "dt": "Dec 4",
+   "img": "",
+   "id": "ub2b795ab7c",
+   "added_at": "2026-12-07T21:25:39-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",
