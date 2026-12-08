@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated_at": "2026-12-07T22:21:08-0500",
+ "updated_at": "2026-12-07T23:19:01-0500",
  "built_at": "2026-12-07T05:45:00-0500",
  "stories": [
   {
@@ -885,6 +885,22 @@
   },
   {
    "n": 56,
+   "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control",
+   "desc": "Generating humanoid loco-manipulation traditionally requires high-dimensional control, demonstrations, video priors, or contact-breaking shortcuts like arm inverse kinematics (IK) and sticky grasps. Yet most tasks depend little on internal joint posture and su",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.09664",
+   "dt": "Dec 6",
+   "img": "",
+   "id": "u618740d4b1",
+   "added_at": "2026-12-07T23:19:01-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 57,
    "title": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy",
    "desc": "mRNA drugs hold great promise, but controlling where they are active in the body remains a major safety challenge.",
    "src": "Nature Communications",
@@ -900,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Assembly and conformational dynamics of insect odorant receptors",
    "desc": "Insect odorant receptors were thought to form rigid, tetrameric channels. Here, authors use high-speed atomic force microscopy to reveal they are dynamic, exchanging subunits between oligomers and switching between…",
    "src": "Nature Communications",
@@ -916,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
    "desc": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constr",
    "src": "arXiv",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "Decorrelated inputs let uncoupled STDP neurons divide a hidden spike pattern",
    "desc": "A leaky integrate-and-fire neuron with spike-timing-dependent plasticity (STDP) learns to detect a spike pattern hidden in Poisson activity. A population of such neurons could divide a longer pattern among its members, but neurons that read the same afferents ",
    "src": "arXiv",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
    "desc": "Information about Bangladeshi medicinal plants is distributed across regional plant catalogues, natural-product occurrence resources, and biomedical databases. These sources describe different kinds of evidence and cannot be interpreted as interchangeable trea",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders",
    "desc": "Tokenizing protein structures, by reconciling atomic resolution and the efficiency of coarse-grained modeling, has led to notable successes in homology search, protein design and property prediction. Extending tokenization to RNA holds great potential to captu",
    "src": "arXiv",
@@ -980,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "EasyNanoDuo: gradient consensus for dual-objective protein design",
    "desc": "Multi-objective optimization is central to protein design. A binder may need to spare the wild-type form of a mutated target, recognize both the human and the mouse form of its target, distinguish a phosphorylated peptide from its unmodified form, bind one rec",
    "src": "arXiv",
@@ -996,7 +1012,7 @@
    "topic": ""
   },
   {
-   "n": 63,
+   "n": 64,
    "title": "SuspensionNet: Inferring Hidden Concentration and Stress Fields with Physics-Informed Neural Networks",
    "desc": "SuspensionNet is a physics-informed neural framework for inferring hidden concentration and constitutive stress fields in suspension flows. We adopt a composite architecture with separate velocity and concentration networks jointly constrained by a modified su",
    "src": "arXiv",
@@ -1012,7 +1028,7 @@
    "topic": ""
   },
   {
-   "n": 64,
+   "n": 65,
    "title": "Umzeit I: Evolution toward Temporal Continuity",
    "desc": "It is postulated that nervous systems evolved not merely to react but to anticipate, compensating for the delays that separate sensing from acting in a world that does not wait. A single computation, the construction of temporal continuity through predictive i",
    "src": "arXiv",
@@ -1028,7 +1044,7 @@
    "topic": ""
   },
   {
-   "n": 65,
+   "n": 66,
    "title": "Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation",
    "desc": "Computational antibody affinity maturation requires both variant affinity scoring and efficient sampling of multi-mutation variants. However, learning to score variants does not directly specify which mutations to propose or revise. Here we present an antigen-",
    "src": "arXiv",
