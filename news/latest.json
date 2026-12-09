@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated_at": "2026-12-09T10:20:36-0500",
+ "updated_at": "2026-12-09T11:25:37-0500",
  "built_at": "2026-12-09T05:30:00-0500",
  "stories": [
   {
@@ -961,6 +961,38 @@
    "region": "Europe",
    "topic": "Climate & disasters",
    "cat": "Europe",
+   "sub": ""
+  },
+  {
+   "n": 61,
+   "title": "South Africa rugby: Springboks assistant coach joins Rassie Erasmus in touchline ban",
+   "desc": "South Africa assistant Mzwandile Stick has joined his head coach Rassie Erasmus in being banned from upcoming Springboks matches.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr4gn48g8qywo?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 9",
+   "img": "3c5874733e.jpg",
+   "id": "u3c5874733e",
+   "added_at": "2026-12-09T11:25:37-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Society & justice",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 62,
+   "title": "What Barrow's third term means for Gambia",
+   "desc": "Ten years since he ousted longtime ruler Yahya Jammeh, President Adama Barrow is now a firm part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist.",
+   "src": "DW",
+   "url": "https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-africa-8291-rdf",
+   "dt": "Dec 8",
+   "img": "",
+   "id": "u3bb46bc3fe",
+   "added_at": "2026-12-09T11:25:37-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Politics & elections",
+   "cat": "Africa",
    "sub": ""
   }
  ]
