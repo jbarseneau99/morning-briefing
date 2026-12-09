@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_at": "2026-12-08T20:18:56-0500",
+ "updated_at": "2026-12-08T21:26:38-0500",
  "built_at": "2026-12-08T05:25:00-0500",
  "stories": [
   {
@@ -837,6 +837,38 @@
   },
   {
    "n": 53,
+   "title": "OpenWAAM: an Open-Source Framework Linking Melt-Pool Physics, Part-Scale Thermal History and Robot Motion for Wire Arc Additive Manufacturing",
+   "desc": "Wire arc additive manufacturing (WAAM) couples three problems usually simulated in separate tools: the melt pool of one bead, the thermal history of the part, and the motion of the robot carrying the torch. We present OpenWAAM, an open-source Python framework ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12145",
+   "dt": "Dec 7",
+   "img": "",
+   "id": "u88422566a0",
+   "added_at": "2026-12-08T21:26:38-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
+   "title": "Toward Snake-Like Magnetic Microrobots: Fabrication and Assembly of Rigid-Jointed and Compliant Modular Chains",
+   "desc": "Snake-like magnetic microrobots composed of interconnected magnetic modules offer potential for shape reconfiguration and navigation in confined environments, but their physical realization remains challenging because of microscale fabrication and assembly con",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12058",
+   "dt": "Dec 7",
+   "img": "",
+   "id": "u7bc710785e",
+   "added_at": "2026-12-08T21:26:38-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 55,
    "title": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial",
    "desc": "Adeno-associated virus gene therapy targeting the ear inner hair cells showed no dose-limiting toxicities and led to hearing improvements in eight participants, at 26 weeks of follow-up.",
    "src": "Nature Medicine",
@@ -852,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 56,
    "title": "Self-assembled nanoparticles inside mitochondria induce pyroptosis, stimulating antitumour immunity",
    "desc": "Short peptide derivatives self-assemble into nanoparticles within the mitochondria of tumour cells, physically disrupting the organelles and triggering gasdermin E (GSDME)-dependent pyroptosis.",
    "src": "Nature Nanotechnology",
@@ -868,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 57,
    "title": "Single-cell atlas reveals reactivation of chronic toxoplasmosis proceeds through a sequential developmental cascade",
    "desc": "Single-cell RNA-Seq studies reveal that semi-dormant Toxoplasma gondii bradyzoites reactivate through a sequential developmental pathway that is driven by multiple regulatory factors.",
    "src": "Nature Communications",
@@ -884,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 58,
    "title": "Dimeric architecture and membrane thinning govern substrate recognition by human signal peptide peptidase",
    "desc": "Signal peptide peptidase (SPP) is an intramembrane protease involved in protein quality control and immune regulation.",
    "src": "Nature Communications",
@@ -900,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 59,
    "title": "Frustrated neurons: Biophysical realization of incompatible timing",
    "desc": "In this second paper in the frustrated neuron series, we investigate how neuronal dynamics and synaptic interactions generate timing preferences resulting in geometrical frustration. For FitzHugh-Nagumo neurons, phase reduction leads to effective interactions ",
    "src": "arXiv",
@@ -916,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 60,
    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
    "desc": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we intro",
    "src": "arXiv",
@@ -932,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 61,
    "title": "The Billiard Shake-and-Bake Algorithm for Uniform Sampling on the Boundary of Convex Polytopes",
    "desc": "We present algorithmic and implementation advances for sampling uniformly from the boundary of a convex polytope. The problem is fundamental, with roots in optimization, where it was used to identify nonredundant constraints. It has recently found new applicat",
    "src": "arXiv",
@@ -948,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 62,
    "title": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
    "desc": "Single-cell foundation models are pretrained on millions of cells, yet their reproducibility remains largely untested. Here we show that a foundation model for cells need not be trained at scale and should not be judged by accuracy alone. We introduce KQE-FM, ",
    "src": "arXiv",
@@ -964,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 63,
    "title": "HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers",
    "desc": "Protein language models sit at one of two extremes in how they handle sequence context. Transformers such as ESM-2 attend to every pair of residues, which is precise but costs compute that grows with the square of the sequence length. State-space models such a",
    "src": "arXiv",
@@ -980,7 +1012,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 64,
    "title": "NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning",
    "desc": "EEG measures neural electrical activity at millisecond resolution but localizes it poorly, whereas fMRI localizes activity at millimeter scale across the whole brain but only through a hemodynamic response that unfolds over seconds. Simultaneous EEG-fMRI recor",
    "src": "arXiv",
