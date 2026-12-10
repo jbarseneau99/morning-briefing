@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated_at": "2026-12-10T10:21:29-0500",
+ "updated_at": "2026-12-10T11:21:36-0500",
  "built_at": "2026-12-10T05:45:00-0500",
  "stories": [
   {
@@ -1629,6 +1629,20 @@
   },
   {
    "n": 117,
+   "title": "Mapping Nvidia's China problem: A visualization from the indictments",
+   "desc": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+   "dt": "Dec 10",
+   "img": "9ffe4df5f2.jpg",
+   "id": "u9ffe4df5f2",
+   "added_at": "2026-12-10T11:21:36-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 118,
    "title": "Google will spin up quantum computer at MIT in 2028",
    "desc": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
    "src": "Ars Technica",
@@ -1642,7 +1656,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
    "desc": "Insider Brief PsiQuantum and GlobalFoundries have extended and expanded their silicon photonics partnership by three years to advance manufacturing for utility-scale, fault-tolerant quantum computers.",
    "src": "The Quantum Insider",
@@ -1656,7 +1670,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
    "desc": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
    "src": "CNBC",
@@ -1670,7 +1684,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
    "desc": "Insider Brief Researchers estimate that a fleet of future quantum computers could recover a Bitcoin private key in about 21 seconds, down from nearly five minutes in an earlier estimate.",
    "src": "The Quantum Insider",
@@ -1684,7 +1698,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "Quantum-photonic circuits made at chip size by combining materials",
    "desc": "Using silicon nitride and III–V semiconductor materials together achieves more photonic functions than either can alone.",
    "src": "Nature",
@@ -1698,7 +1712,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "Rhonexum Launches Cryo-CMOS Switch Matrix for Quantum Computers",
    "desc": "Insider Brief Rhonexum has introduced the Bernina Switch Matrix Baseband (SM-BB), its first commercial product, designed to multiplex quantum computer control lines inside cryogenic refrigerators.",
    "src": "The Quantum Insider",
@@ -1712,7 +1726,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 123,
+   "n": 124,
    "title": "QTREX Partners with AmTechs to Expand in Japan's Quantum Market",
    "desc": "Insider Brief QTREX has entered a commercial collaboration with Tokyo-based AmTechs Corporation to market and distribute its additively manufactured cryogenic interconnects in Japan.",
    "src": "The Quantum Insider",
@@ -1726,7 +1740,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "IQM Quantum Computers raises $89.5m from institutional investors",
    "desc": "Funds raised through share placement on Nasdaq Helsinki",
    "src": "Data Center Dynamics",
@@ -1740,7 +1754,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "Phantom Photonics Develops Quantum Sensors for Underwater Detection",
    "desc": "Insider Brief Ontario-based Phantom Photonics is developing quantum-enhanced photonic sensors designed to detect objects in challenging environments, with an initial focus on underwater imaging. The company’s sensors use light detection technology to create 3D maps and detect weak signals, with repo",
    "src": "Thequantuminsider",
@@ -1754,7 +1768,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 126,
+   "n": 127,
    "title": "SEALSQ and Texas Instruments Sign Long-Term Technology Agreements",
    "desc": "Insider Brief SEALSQ has entered long-term purchase, licensing and development agreements with Texas Instruments through its wholly owned subsidiary, SEALSQ France SAS. Under the agreements, SEALSQ will license its technology to Texas Instruments and collaborate on the development of next-generation",
    "src": "Thequantuminsider",
