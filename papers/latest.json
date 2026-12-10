@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated_at": "2026-12-09T22:19:02-0500",
+ "updated_at": "2026-12-09T23:21:43-0500",
  "built_at": "2026-12-09T05:30:00-0500",
  "stories": [
   {
@@ -837,6 +837,22 @@
   },
   {
    "n": 53,
+   "title": "Gradient recovery at tissue interfaces: a source of variation in transcranial magnetic stimulation electric-field modeling",
+   "desc": "Studies of transcranial magnetic stimulation (TMS) report the peak electric field, its location and cortical surface maps from first-order finite-element models, whose field is constant within each element. These point values come from a gradient-recovery rule",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.15009",
+   "dt": "Dec 9",
+   "img": "",
+   "id": "u6c17669b38",
+   "added_at": "2026-12-09T23:21:43-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
    "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
    "desc": "Precision DNA base editing is achieved with engineered adenosine deaminases acting on RNA.",
    "src": "Nature Biotechnology",
@@ -852,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 55,
    "title": "Spatiotemporal transcriptomic atlas of human embryos from gastrulation to early organogenesis",
    "desc": "Zhao, Zhai, Wang, Chen and colleagues collect human embryos from Carnegie stages 7 to 13 and generate a gastrulation and early organogenesis spatiotemporal transcriptomic atlas.",
    "src": "Nature Cell Biology",
@@ -868,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2− early breast cancer: the phase 2 RIBOLARIS trial",
    "desc": "In a prespecified interim analysis of the phase 2 RIBOLARIS trial, 6 months of neoadjuvant ribociclib plus endocrine therapy induced substantial molecular and pathological downstaging, enabling 51.8% of evaluable…",
    "src": "Nature Medicine",
@@ -884,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "Structural mechanisms of monoamine reuptake inhibition by three classes of antidepressants",
    "desc": "Monoamine reuptake transporters are major targets of antidepressants. Here, authors report cryo-EM structures of human monoamine transporters bound to three classes of antidepressants, revealing the molecular basis of…",
    "src": "Nature Communications",
@@ -900,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Pedunculopontine input to the basal ganglia controls locomotion and relieves motor symptoms in a mouse model of Parkinson’s disease",
    "desc": "How the PPN controls locomotion through downstream circuits remains unclear. Here, the authors show a glutamatergic PPN–SNr pathway that regulates locomotion through gait modulation.",
    "src": "Nature Communications",
@@ -916,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
    "desc": "H&E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits their value due to limited…",
    "src": "arXiv",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "A versatile peroxiredoxin backbone for protein scaffolding",
    "desc": "Protein engineering has emerged as a pivotal tool in biotechnology, enabling the design of tailored processes exploiting enhanced protein functions, stability, and efficiency across diverse sectors such as pharmaceuticals,…",
    "src": "arXiv",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Vision-language models as zero-shot annotators for animal pose estimation",
    "desc": "Manually labelling anatomical keypoints in video remains a major bottleneck in animal pose estimation.",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
    "desc": "Biorealistic neuron models, aiming to reproduce the broad dynamical repertoire of biological neurons, have the potential to replace the currently broadly used leaky integrate-and-fire (LIF) neurons in artificial spiking neural…",
    "src": "arXiv",
@@ -980,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "A two-decade analysis of butterfly occupancy trends in southwestern France reveals more declines than increases",
    "desc": "Tracking species trends at national or regional level allows to pilot local conservation policy.",
    "src": "arXiv",
