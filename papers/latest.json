@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated_at": "2026-12-11T05:47:23-0500",
+ "updated_at": "2026-12-11T07:26:08-0500",
  "built_at": "2026-12-11T05:47:23-0500",
  "stories": [
   {
@@ -389,6 +389,102 @@
   },
   {
    "n": 25,
+   "title": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
+   "desc": "Peer review determines which scientific claims are accepted, shapes the pace of scientific progress and influences researchers' careers. While artificial intelligence (AI) is widely perceived to be spreading through it, how far AI has entered peer review, whet",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16885",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "ubbdaa82122",
+   "added_at": "2026-12-11T07:26:08-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 26,
+   "title": "Vorticity of Magnetohydrodynamic Waves in a Straight Magnetic Flux Tube with a Field-Aligned Equilibrium Flow",
+   "desc": "We derive analytic expressions for the vorticity, defined as the curl of the velocity perturbation, and for the curl of the displacement, with arbitrary field and flow profiles, and the second-order governing equation. We verify the results numerically for cor",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16871",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "u71f21bfeb8",
+   "added_at": "2026-12-11T07:26:08-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 27,
+   "title": "Memory Formation and Organization in Adaptive Mechanical Networks",
+   "desc": "We investigate adaptive mechanical networks composed of nonlinear mechanical neurons coupled through memristive synapses with internal memory variables. Learning emerges from the competition between activity-dependent reinforcement and forgetting, which modifi",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16764",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "u54c3b2d1db",
+   "added_at": "2026-12-11T07:26:08-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 28,
+   "title": "$Δ_T$ noise reveals sign change in non-local correlations when shot noise does not",
+   "desc": "How much information about nonequilibrium quantum correlations can be accessed through charge-current noise? Although quantum shot noise probes correlations in mesoscopic conductors, its sign may not reveal qualitative changes induced by inelastic relaxation. ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16711",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "ubb2ba64cbd",
+   "added_at": "2026-12-11T07:26:08-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 29,
+   "title": "First-order Maxwell-Wigner transport of two-frequency coherence in cold magnetized plasmas",
+   "desc": "A radio receiver comparing two carriers measures a projection of the complex electric field at each frequency. We derive a first-order Maxwell-Wigner transport law for their coherence in a prescribed, smooth, cold, collisionless magnetized plasma. Exact elimin",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16688",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "u83d864016b",
+   "added_at": "2026-12-11T07:26:08-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 30,
+   "title": "Detector-Aware Feature-Set-Embedding Attention Networks for Particle Identification in ALICE Run 3 Pb-Pb Collisions",
+   "desc": "Accurate particle identification (PID) is fundamental to the ALICE physics programme, which studies the quark-gluon plasma produced in ultrarelativistic heavy-ion collisions. A simplified Bayesian baseline, which combines TPC and TOF $n_σ$ likelihoods with fix",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16384",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "u444bda8e61",
+   "added_at": "2026-12-11T07:26:08-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 31,
    "title": "Long-distance coherent quantum communication network surpassing the repeaterless network capacity bound",
    "desc": "A quantum network surpassing the repeaterless network capacity bound is demonstrated by developing a coherent network architecture.",
    "src": "Nature Photonics",
@@ -404,7 +500,7 @@
    "topic": ""
   },
   {
-   "n": 26,
+   "n": 32,
    "title": "A surface-scaffolded molecular qubit",
    "desc": "A molecular spin qubit composed of an ensemble of pentacene molecules located at a hexagonal boron nitride surface presents dynamically decoupled spin coherence times of 214 μs and 6 μs at 4 K and 295 K, respectively.",
    "src": "Nature Nanotechnology",
@@ -420,7 +516,7 @@
    "topic": ""
   },
   {
-   "n": 27,
+   "n": 33,
    "title": "Optically addressable molecular spin ensembles on two-dimensional hexagonal boron nitride",
    "desc": "Surface spin ensembles formed by pentacene molecules on hexagonal boron nitride exhibit stable optical properties and long coherence times up to room temperature, which enables the nanoscale sensing of nuclear spins and…",
    "src": "Nature Nanotechnology",
@@ -436,7 +532,7 @@
    "topic": ""
   },
   {
-   "n": 28,
+   "n": 34,
    "title": "Three-dimensional coherent transport of neutral-atom qubit arrays",
    "desc": "The ability to physically move qubits while preserving their quantum states is a defining feature of neutral-atom quantum processors, enabling dynamically reconfigurable quantum interactions and circuits.",
    "src": "arXiv",
@@ -452,7 +548,7 @@
    "topic": ""
   },
   {
-   "n": 29,
+   "n": 35,
    "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
    "desc": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar…",
    "src": "arXiv",
@@ -468,7 +564,7 @@
    "topic": ""
   },
   {
-   "n": 30,
+   "n": 36,
    "title": "Universal local decoders for confined quantum LDPC codes",
    "desc": "The landscape of qLDPC decoding suffers from a gap between the empirical success of code-generic algorithms and the largely code-specific nature of existing theoretical guarantees.",
    "src": "arXiv",
@@ -484,7 +580,7 @@
    "topic": ""
   },
   {
-   "n": 31,
+   "n": 37,
    "title": "An efficient quantum Fourier transform over the symmetric group",
    "desc": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits.",
    "src": "arXiv",
@@ -500,7 +596,7 @@
    "topic": ""
   },
   {
-   "n": 32,
+   "n": 38,
    "title": "Provably stable quantum thermal phases of matter",
    "desc": "We prove the stability of ground-state order to both nonzero temperature and arbitrary weak local Hamiltonian perturbations for a class of quantum stabilizer Hamiltonians that includes the four-dimensional toric code and certain…",
    "src": "arXiv",
@@ -516,7 +612,7 @@
    "topic": ""
   },
   {
-   "n": 33,
+   "n": 39,
    "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
    "desc": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and…",
    "src": "arXiv",
@@ -532,7 +628,7 @@
    "topic": ""
   },
   {
-   "n": 34,
+   "n": 40,
    "title": "Optimal Verification of Graph States with Minimal Measurement Settings",
    "desc": "Efficient verification of graph states is crucial for quantum computation and networks. Two key figures of merit in verification are the number of copies and the number of measurement settings.",
    "src": "arXiv",
@@ -548,7 +644,7 @@
    "topic": ""
   },
   {
-   "n": 35,
+   "n": 41,
    "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
    "desc": "Active crystal symmetry and phase control in relaxor ferroelectrics were achieved through mechanically assisted poling guided by thermodynamics and phase-field modeling.",
    "src": "Science",
@@ -564,7 +660,7 @@
    "topic": ""
   },
   {
-   "n": 36,
+   "n": 42,
    "title": "Geometric-phase resonators",
    "desc": "Geometric phases govern wave and quantum dynamics in systems ranging from optical waveguides and metasurfaces to topological materials.",
    "src": "Science",
@@ -580,7 +676,7 @@
    "topic": ""
   },
   {
-   "n": 37,
+   "n": 43,
    "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
    "desc": "Metal-halide perovskite photoluminescence intensities depend on excitation history, a consequence of opto-ionic processes that are often regarded as instabilities.",
    "src": "arXiv",
@@ -596,7 +692,7 @@
    "topic": ""
   },
   {
-   "n": 38,
+   "n": 44,
    "title": "Correlated disorder as the microscopic mechanism of subgap absorption in superconductors",
    "desc": "Subgap optical absorption is widely observed in disordered superconductors with the conventional s-wave pairing, yet its microscopic origin is still not clear.",
    "src": "arXiv",
@@ -612,7 +708,7 @@
    "topic": ""
   },
   {
-   "n": 39,
+   "n": 45,
    "title": "Field-induced shift and broadening of the superconducting transition in strained epitaxial V/Pd bilayers",
    "desc": "Vanadium films are candidates for superconducting electrodes in Josephson junctions, where any finite resistance of the electrodes causes dissipation.",
    "src": "arXiv",
@@ -628,7 +724,7 @@
    "topic": ""
   },
   {
-   "n": 40,
+   "n": 46,
    "title": "Metallic Thermoelectrics: Scattering back to the metal age",
    "desc": "Thermoelectricity was first discovered in metals over two centuries ago, but research subsequently shifted toward semiconductors, whose larger Seebeck coefficients offered a more straightforward route to high performance.",
    "src": "arXiv",
@@ -644,7 +740,7 @@
    "topic": ""
   },
   {
-   "n": 41,
+   "n": 47,
    "title": "Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling",
    "desc": "Ultrafast double-pulse laser irradiation provides a versatile methodology of tailoring transient electronic excitation, lattice heating, and surface plasmon polariton propagation on transition-metal surfaces, however, identifying…",
    "src": "arXiv",
@@ -660,7 +756,55 @@
    "topic": ""
   },
   {
-   "n": 42,
+   "n": 48,
+   "title": "Quasinormal modes, regularized quasinormal modes and quantum commutators from ordinary FDTD simulations",
+   "desc": "Quasinormal modes (QNMs) describe open optical cavities and, once quantized, enable ab initio quantum optics models. Their use is limited by specialized frequency-domain solvers and by the regularized fields that the quantized theory requires. We show that ord",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17266",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "u858ed5e465",
+   "added_at": "2026-12-11T07:26:08-0500",
+   "new": true,
+   "cat": "Semiconductors & Materials",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 49,
+   "title": "Antiphase symmetry and information limits of Floquet Majorana conductance sums in quantum-dot chains",
+   "desc": "We identify a time-glide constraint on the Floquet \\(π\\) gap and two limits on what a scalar conductance sum can determine in an antiphase-driven proximitised quantum-dot Kitaev chain. For a two-site periodic extension, the Bloch Hamiltonian is covariant under",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17259",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "uf2094b0fdc",
+   "added_at": "2026-12-11T07:26:08-0500",
+   "new": true,
+   "cat": "Semiconductors & Materials",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 50,
+   "title": "Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling",
+   "desc": "Permanent wellbore barriers in plug and abandonment (P&A) and carbon capture and storage (CCS) must accommodate downhole deformation without fracturing or leaking. However, conventional brittle cementitious materials tend to develop microcracking and debonding",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17130",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "u0f4a34b598",
+   "added_at": "2026-12-11T07:26:08-0500",
+   "new": true,
+   "cat": "Semiconductors & Materials",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 51,
    "title": "CO2-driven chemical recycling of dynamic polymers",
    "desc": "The chemical recycling of modern plastics typically requires solvents and catalysts to drive depolymerization back to monomers.",
    "src": "Science",
@@ -676,7 +820,7 @@
    "topic": ""
   },
   {
-   "n": 43,
+   "n": 52,
    "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
    "desc": "Tumors exert systemic effects that extend beyond the primary site, disrupting autonomic and endocrine homeostasis. Yet, the mechanisms underlying such effects are currently poorly understood.",
    "src": "Science",
@@ -692,7 +836,7 @@
    "topic": ""
   },
   {
-   "n": 44,
+   "n": 53,
    "title": "Targeting inflammation to intercept lung precancers",
    "desc": "Multi-omics tissue profiling implicates inflammatory signaling in early lung carcinogenesis, while a phase 2 trial tests IL-1β blockade in patients with high-risk lung nodules;",
    "src": "Nature Medicine",
@@ -708,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 45,
+   "n": 54,
    "title": "Androgen deprivation induces prostate epithelial ferroptosis",
    "desc": "The mechanisms by which sex hormones maintain tissue integrity—and by which their disruption promotes cancer—are of central biological interest.",
    "src": "Science",
@@ -724,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 46,
+   "n": 55,
    "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
    "desc": "mTORopathies are neurological disorders caused by hyperactivation of mechanistic target of rapamycin complex 1 (mTORC1), leading to drug-resistant epilepsy and cognitive impairment.",
    "src": "Science",
@@ -740,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 47,
+   "n": 56,
    "title": "An advanced head-to-tail mouse embryo model with hypoxia-mediated neural patterning",
    "desc": "Balaskas et al. develop an anteroposterior assembly strategy under hypoxia to build a mouse embryonic stem-cell-based gastruloid system that contains anterior brain-like tissues alongside posterior tissues.",
    "src": "Nature Cell Biology",
@@ -756,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 48,
+   "n": 57,
    "title": "An amodal code for occluded objects emerges in primate visual cortex",
    "desc": "Objects in natural scenes are often partially occluded by other objects, yet primates recognize them readily and perceive them as complete.",
    "src": "arXiv",
@@ -772,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 49,
+   "n": 58,
    "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation",
    "desc": "Chronic diseases such as multiple sclerosis (MS) unfold over years but are often described as a succession of distinct phases.",
    "src": "arXiv",
@@ -788,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 50,
+   "n": 59,
    "title": "Massively Parallel Simulation of Peptide Interactions",
    "desc": "Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction.",
    "src": "arXiv",
@@ -804,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 51,
+   "n": 60,
    "title": "Connectome-guided qubit layout for a quantum generative model of brain activity",
    "desc": "Near-term quantum processors couple each qubit to at most four neighbours, and a generative model that runs without routing can therefore represent only a small, fixed set of pairwise interactions.",
    "src": "arXiv",
@@ -813,6 +957,22 @@
    "img": "",
    "id": "u32099e3293",
    "added_at": "2026-12-11T05:45:40-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 61,
+   "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+   "desc": "Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain many entangled sources",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17289",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "u15fc4a204e",
+   "added_at": "2026-12-11T07:26:08-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",
