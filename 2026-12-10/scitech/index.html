@@ -1,0 +1,737 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Science & Technology · Morning Briefing · Dec 10, 2026</title>
+<link rel="manifest" href="/morning-briefing/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/morning-briefing/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1b19" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pin-h:96px;
+  --bg:#f4f1eb;--paper:#fffcf7;--ink:#141311;--mut:#5c5a55;--line:#ddd8ce;--rule:#141311;
+  --acc:#9b2c1a;--wash:#eeeae2;--up:#1f6b3a;--dn:#9b2c1a;--ne:#6a6862;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:light;overscroll-behavior-y:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;padding-top:var(--pin-h);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--acc)}
+.frame{display:block}
+.stick{position:fixed;top:0;left:0;right:0;width:100%;z-index:80;background:var(--bg);border-top:2px solid var(--rule);border-bottom:1px solid var(--line);box-shadow:0 8px 18px -12px rgba(20,19,17,.2);padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+.pin{display:flex;align-items:center;min-height:48px;box-sizing:border-box;position:relative}
+header{max-width:none;margin:0;padding:0 12px;display:flex;align-items:center;min-height:48px;box-sizing:border-box}
+.mast{display:flex;align-items:center;gap:8px;min-width:0;flex:1;border-top:0;padding:0;min-height:48px;box-sizing:border-box}
+.nav-util{max-width:none;margin:0 0 0 auto;padding:0 8px 0 0;display:flex;align-items:center;gap:0;border-bottom:0;min-width:0;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-height:48px;box-sizing:border-box}
+.side{max-width:900px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1fr auto;grid-template-areas:"crumb crumb" "secs cut";align-items:end;column-gap:12px}
+.side:not(:has(.nav-cut:not([hidden]))){grid-template-areas:"crumb crumb" "secs secs"}
+.nav-util::-webkit-scrollbar{display:none}
+.nav-util a{font:600 11.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:0;margin-right:16px;color:var(--mut);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;display:inline-flex;align-items:center;min-height:44px;min-width:44px;flex:0 0 auto;white-space:nowrap;box-sizing:border-box}
+.nav-util a:hover{color:var(--ink)}
+.nav-util a.on,.nav-util a[aria-current=page]{color:var(--ink);border-bottom-color:var(--ink)}
+.nav-crumb{grid-area:crumb;font-size:12.5px;color:var(--mut);padding:7px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.nav-crumb a{color:var(--mut);text-decoration:none}
+.nav-crumb a:hover{color:var(--acc)}
+.nav-crumb .here{color:var(--ink)}
+.nav-crumb .sep{margin:0 .15em;color:var(--mut)}
+.nav-secs{grid-area:secs;display:flex;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;flex-wrap:nowrap;scrollbar-width:none;gap:0;-webkit-overflow-scrolling:touch;border-bottom:1px solid var(--line)}
+.nav-secs::-webkit-scrollbar{display:none}
+.nav-secs button{flex:0 0 auto;font:600 15px/1 var(--sans);padding:0 8px;margin-right:8px;border:0;background:none;cursor:pointer;color:var(--mut);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;border-radius:0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;box-sizing:border-box}
+.nav-secs button:hover{color:var(--ink)}
+.nav-secs button.on{color:var(--ink);border-bottom-color:var(--acc)}
+.nav-secs button.spy{color:var(--ink)}
+.nav-cut{grid-area:cut;display:flex;align-items:center;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.nav-crumb[hidden],.nav-cut[hidden]{display:none!important}
+.nav-cut button{font:600 11px/1 var(--sans);letter-spacing:.03em;padding:0 10px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;margin:0 0 0 -1px;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.nav-cut button:first-child{margin-left:0;border-radius:3px 0 0 3px}
+.nav-cut button:last-child{border-radius:0 3px 3px 0}
+.nav-cut button.on{background:var(--ink);color:var(--paper);border-color:var(--ink);position:relative;z-index:1}
+.nav-cut[hidden]{display:none}
+section,.row,.sub,.ch{scroll-margin-top:calc(var(--pin-h) + 12px)}
+.kicker{display:none}
+.logo-link{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;min-width:44px;min-height:44px;color:var(--ink);text-decoration:none}
+.logo-mark{width:24px;height:24px;display:block;flex:0 0 auto;color:var(--ink)}
+.logo-word{height:22px;width:auto;aspect-ratio:1000/258.41;display:block;flex:0 0 auto}
+.logo-dark{display:none}
+.byline{margin:0;color:var(--mut);font:500 10px/1.2 var(--sans);letter-spacing:.08em;font-variant-caps:all-small-caps;text-transform:lowercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.byline .sep{font-variant-caps:normal;letter-spacing:0;margin:0 .35em}
+.byline .ed{font-variant-caps:normal;letter-spacing:.01em;font-weight:400;text-transform:none;color:var(--mut)}
+header h1{margin:0;font:650 15px/1.1 var(--serif);letter-spacing:-.02em;white-space:nowrap;min-width:0}
+header h1 a{color:inherit;text-decoration:none}
+.ed{margin:0;color:var(--mut);font-size:10px;letter-spacing:.01em}
+#send{display:none;flex:0 0 auto;margin-left:auto;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;padding:0 8px;cursor:pointer;font:600 10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;min-height:32px;align-items:center;justify-content:center}
+#send:hover{background:var(--ink);color:var(--paper)}
+main{max-width:900px;margin:0 auto;padding:16px 20px max(72px,calc(72px + env(safe-area-inset-bottom,0px)))}
+section{background:transparent;border:0;border-radius:0;margin:1.8rem 0 0;overflow:visible}
+.view>section:first-child{margin-top:.4rem}
+.ch{display:flex;align-items:baseline;gap:10px;padding:0 0 10px;cursor:pointer;user-select:none;border-bottom:2px solid var(--rule)}
+.ch h2{margin:0;font:650 1.45rem/1.15 var(--serif);flex:1;letter-spacing:-.015em}
+.car{transition:transform .2s;color:var(--mut);font-size:13px;line-height:1}
+section.closed .car{transform:rotate(-90deg)}
+section.closed .body{display:none}
+section.closed .ch{border-bottom-width:1px;border-bottom-color:var(--line)}
+.top{padding:14px 0 4px}
+.top h4{margin:0 0 8px;font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.top ol{margin:0;padding-left:1.15rem;font-size:15px}
+.top li{min-height:44px;padding:8px 0;box-sizing:border-box}
+.top a{color:var(--ink);text-decoration:none;font-family:var(--serif);font-weight:550}
+.top a:hover{color:var(--acc)}
+.sh{display:flex;align-items:center;gap:8px;padding:18px 0 2px}
+.sh span.t{flex:1;font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.row{display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.sh+.row{border-top:0;padding-top:10px}
+.th,.ph{flex:0 0 120px;flex-shrink:0;align-self:flex-start;width:120px;aspect-ratio:3/2;height:auto;border-radius:2px;object-fit:cover;background:var(--wash)}
+.ph{display:flex;align-items:center;justify-content:center;color:#9a968e;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.tx{flex:1;min-width:0}
+.tx b{display:block;font:600 1.12rem/1.28 var(--serif);letter-spacing:-.01em}
+.tx .n{color:var(--mut);font-weight:500;margin-right:.4em;font-variant-numeric:tabular-nums;font-family:var(--sans);font-size:.86em}
+.tx p{margin:4px 0 0;color:#3a3834;font-size:15px;line-height:1.45}
+.tx a{color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.02em;text-decoration:none}
+.tx a:hover{text-decoration:underline}
+.dt{color:var(--mut);font-size:13px}
+.more{display:none}
+.sub.open .more{display:flex}
+.mt{margin:2px 0 8px;border:0;background:none;color:var(--mut);cursor:pointer;font:600 13px/1.4 var(--sans);padding:0;letter-spacing:.02em;min-height:44px;display:inline-flex;align-items:center}
+.mt:hover{color:var(--acc)}
+.v{display:flex;flex-direction:column;gap:0;align-items:center;flex:0 0 auto;margin-left:4px}
+.v button{border:0;background:transparent;border-radius:3px;cursor:pointer;font-size:14px;padding:0;opacity:.4;line-height:1;color:var(--ink);min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.v button:hover{opacity:1;background:var(--wash)}
+.v button.on{opacity:1}
+.v button.on.up{background:#e7f1ea;color:var(--up)}
+.v button.on.dn{background:#f6e8e4;color:var(--dn)}
+.v button.on.ne{background:var(--wash);color:var(--ne)}
+.ch .v,.sh .v{flex-direction:row;align-items:center}
+.ch .v button{font-size:14px}
+@media(max-width:599px){
+  .pin,.side{display:contents}
+  .stick{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"header util" "feeds feeds" "crumb crumb" "secs cut";column-gap:4px;align-items:center}
+  .stick:not(:has(.nav-cut:not([hidden]))){grid-template-areas:"header util" "feeds feeds" "crumb crumb" "secs secs"}
+  header{grid-area:header;max-width:none;padding:0 0 0 12px;min-height:48px}
+  .nav-util{grid-area:util;max-width:none;padding:0 12px 0 4px;min-height:48px}
+  .nav-cut{grid-area:cut;justify-content:flex-end;padding:0 12px 0 0;border-bottom:0}
+  .nav-crumb{padding-left:12px;padding-right:12px}
+  .nav-secs{padding:0 12px}
+  main{padding-left:14px;padding-right:14px}
+  header h1{font-size:14px}
+  .logo-word,.byline,#send{display:none!important}
+  .nav-util a{margin-right:8px}
+  .nav-secs button{margin-right:12px;font-size:14px}
+  .pin.scrolled .nav-crumb{padding-top:2px;font-size:12px}
+  .th,.ph{flex:0 0 76px;flex-shrink:0;align-self:flex-start;width:76px;aspect-ratio:3/2;height:auto;object-fit:cover}
+  .tx b{font-size:1.02rem}
+  .tx p{font-size:14px}
+  .row{gap:10px;padding:10px 0}
+}
+@media(max-width:430px){
+  header{padding-left:10px}
+  .nav-util{padding-right:10px}
+  .nav-cut{padding-right:10px}
+  .nav-crumb,.nav-secs,main{padding-left:12px;padding-right:12px}
+  header h1{font-size:13.5px}
+  .tx b{font-size:1rem}
+  .tx p{font-size:13.5px;line-height:1.4}
+  .row{gap:8px;padding:8px 0}
+  .th,.ph{flex:0 0 72px;width:72px}
+}
+@media(max-height:420px) and (min-aspect-ratio:5/4){
+  .byline,.logo-word,#send{display:none!important}
+  header h1{font-size:13.5px}
+}
+@media(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4){
+  body{padding-top:0}.frame{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);grid-template-rows:var(--pin-h) 1fr;grid-template-areas:"pin pin" "side main";align-items:start;width:100%;max-width:1400px;margin:0 auto}
+  .stick{display:contents;position:static;padding:0;border:0;box-shadow:none;background:transparent}
+  .pin{grid-area:pin;position:fixed;top:0;left:0;right:0;width:auto;z-index:80;min-height:0;background:var(--bg);border-top:2px solid var(--rule);border-bottom:1px solid var(--line);box-shadow:0 8px 18px -12px rgba(20,19,17,.2);padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+  .pin{display:flex;align-items:center;min-height:0;box-sizing:border-box}
+  header,.nav-util{max-width:none;margin:0}
+  header{flex:1;min-width:0;padding:0 12px 0 16px;min-height:52px}
+  .mast{min-height:52px}
+  .nav-util{flex:0 0 auto;padding:0 16px 0 8px;min-height:52px;border-bottom:0}
+  #send{display:inline-flex}
+  .side{grid-area:side;display:block;position:-webkit-sticky;position:sticky;top:var(--pin-h);z-index:40;align-self:start;box-sizing:border-box;width:100%;max-width:none;margin:0;height:calc(100dvh - var(--pin-h) - env(safe-area-inset-bottom,0px));overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:var(--bg);border-right:1px solid var(--line);padding:16px 16px max(24px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+  .nav-crumb{display:block;white-space:normal;overflow:visible;text-overflow:unset;padding:0 0 12px;line-height:1.4}
+  .nav-cut{display:flex;justify-content:flex-start;border-bottom:0;padding:0 0 14px;margin:0}
+  .nav-secs{display:flex;flex-direction:column;align-items:stretch;overflow:visible;flex-wrap:nowrap;border-bottom:0;margin:0;padding:0;gap:0}
+  .nav-secs button{width:100%;margin:0;padding:0 12px;justify-content:flex-start;text-align:left;white-space:normal;border-bottom:0;border-left:2px solid transparent;border-radius:0;min-height:44px;min-width:44px}
+  .nav-secs button.on,.nav-secs button.spy{border-left-color:var(--acc);background:var(--wash);color:var(--ink)}
+  main{grid-area:main;max-width:none;margin:0;padding:16px 20px max(72px,calc(32px + env(safe-area-inset-bottom,0px))) 24px;container-type:inline-size;container-name:stories}
+  .row{padding:12px 0}
+  .th,.ph{flex:0 0 100px;width:100px}
+}
+@container stories (min-width:520px){
+  .sub{display:grid;grid-template-columns:1fr 1fr;column-gap:20px;align-items:start}
+  .sub>.sh,.sub>.mt{grid-column:1/-1}
+  .th,.ph{flex:0 0 72px;width:72px}
+  .tx b{font-size:1.05rem}
+  .tx p{font-size:14px}
+}
+@media(horizontal-viewport-segments:2){
+  .frame{grid-template-columns:env(viewport-segment-width 0 0,1fr) env(viewport-segment-width 1 0,3fr)}
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#1c1b19;--paper:#24221f;--ink:#f3efe6;--mut:#a8a49a;--line:#3a3732;--rule:#f3efe6;--acc:#e06a4f;--wash:#2c2a26;--up:#7dcea0;--dn:#e06a4f;--ne:#b0aca3}
+  html{color-scheme:dark}
+  body{background:var(--bg);color:var(--ink)}
+  .stick,.pin,.side{box-shadow:none}
+  .stick,.pin{box-shadow:0 8px 18px -12px rgba(0,0,0,.55)}
+  .tx p{color:#d7d2c8}
+  .ph{color:#7a756c}
+  #send:hover{background:var(--ink);color:var(--bg)}
+  .nav-cut button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .v button.on.up{background:#1d3a2a;color:var(--up)}
+  .v button.on.dn{background:#3a221e;color:var(--dn)}
+  .v button.on.ne{background:var(--wash);color:var(--ne)}
+  .logo-word.logo-light{display:none}
+  .logo-word.logo-dark{display:block}
+  .logo-mark{color:var(--ink)}
+}
+@media (display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui){
+  .stick,.pin{padding-top:env(safe-area-inset-top,0px)}
+}
+
+#refresh{flex:0 0 auto;width:44px;height:44px;margin:0;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;border-radius:0}
+#refresh:hover{color:var(--acc)}
+#refresh svg{width:20px;height:20px;display:block}
+#refresh.busy svg{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.updated{flex:0 0 auto;color:var(--mut);font:500 10px/1 var(--sans);letter-spacing:.04em;white-space:nowrap;margin:0 4px 0 0}
+#refresh-bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--acc);transform-origin:left;transform:scaleX(0);pointer-events:none;z-index:90}
+#refresh-bar.on{display:block;animation:loadbar 1s ease-in-out infinite}
+@keyframes loadbar{0%{transform:scaleX(0);opacity:.3}50%{transform:scaleX(1);opacity:1}100%{transform:scaleX(0);opacity:.3}}
+.tag-new{display:inline-block;margin:0 6px 0 0;padding:1px 5px;border:1px solid var(--acc);color:var(--acc);font:650 9px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;vertical-align:middle}
+.row.fresh{animation:freshfade 2.8s ease}
+@keyframes freshfade{0%{background:color-mix(in srgb,var(--acc) 16%,transparent)}100%{background:transparent}}
+#toast{position:fixed;left:50%;bottom:max(24px,calc(16px + env(safe-area-inset-bottom,0px)));transform:translateX(-50%);background:var(--ink);color:var(--paper);font:600 13px/1.3 var(--sans);letter-spacing:.02em;padding:10px 16px;border-radius:2px;z-index:200;box-shadow:0 8px 24px rgba(20,19,17,.25);opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
+
+/* in-app reader */
+.row .th,.row .ph,.row .tx b,.row .rlink{cursor:pointer}
+a.rlink{display:flex;gap:inherit;align-items:flex-start;flex:1;min-width:0;color:inherit;text-decoration:none;-webkit-tap-highlight-color:rgba(155,44,26,.12)}
+a.rlink:hover b{color:var(--acc)}
+.row .rs{color:var(--acc);font:600 13px/1.4 var(--sans)}
+.buildstamp{margin:24px 0 8px;padding:0 4px;color:var(--mut);font:500 10px/1.2 var(--sans);letter-spacing:.06em;opacity:.7}
+#reader{display:none;background:var(--bg);min-width:0;box-sizing:border-box}
+body.reading{overflow:hidden;overscroll-behavior:none;height:100vh;height:-webkit-fill-available;height:100dvh}
+body.reading .buildstamp{display:none!important}
+body.reading #m{display:none!important}
+body.reading #reader{
+  display:flex;flex-direction:column;
+  position:fixed;z-index:50;
+  top:var(--pin-h);left:0;right:0;bottom:0;
+  width:auto;
+  height:calc(100vh - var(--pin-h));
+  height:calc(100dvh - var(--pin-h));
+  min-height:calc(100vh - var(--pin-h));
+  min-height:calc(100dvh - var(--pin-h));
+  padding:0 16px env(safe-area-inset-bottom,0px);
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  overflow:hidden;
+  background:var(--bg);
+}
+.rbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;position:relative;top:auto;z-index:5;flex:0 0 auto;background:var(--bg);border-bottom:1px solid var(--line);padding:4px 0 8px;margin:0 0 12px}
+#rback{flex:0 0 auto;width:44px;height:44px;margin:0;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+#rback:hover{color:var(--acc)}
+#rback svg{display:block}
+.rsrc{font:650 11.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);min-width:0}
+.rorig{margin-left:auto;font:600 12px/1 var(--sans);letter-spacing:.04em;color:var(--acc);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 4px;white-space:nowrap}
+.rorig:hover{text-decoration:underline}
+#rvotes{flex:0 0 auto}
+#rbody{max-width:720px;flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#rbody.loading{display:flex;align-items:center;justify-content:center;min-height:0;flex:1 1 auto;color:var(--mut)}
+#rbody .rspinner{width:28px;height:28px;border:2px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:spin .8s linear infinite}
+#rbody h1{font:600 1.7rem/1.25 var(--serif);margin:0 0 8px;color:var(--ink)}
+#rbody .rby{margin:0 0 16px;color:var(--mut);font:500 14px/1.4 var(--sans)}
+#rbody .rby .rdate{font-weight:400}
+#rbody .rhero{display:block;width:100%;max-height:360px;object-fit:cover;border-radius:2px;margin:0 0 20px;background:var(--wash)}
+#rbody .rhtml{font:400 1.05rem/1.65 var(--serif);color:var(--ink)}
+#rbody .rhtml p,#rbody .rhtml li{margin:0 0 1em}
+#rbody .rhtml h2,#rbody .rhtml h3,#rbody .rhtml h4{font-family:var(--serif);font-weight:600;line-height:1.3;margin:1.4em 0 .5em}
+#rbody .rhtml img{max-width:100%;height:auto;border-radius:2px;margin:.4em 0}
+#rbody .rhtml a{color:var(--acc)}
+#rbody .rhtml blockquote{margin:0 0 1em;padding:0 0 0 14px;border-left:2px solid var(--line);color:var(--mut)}
+#rbody .rhtml .trimmed{color:var(--mut);letter-spacing:.2em}
+#rbody .rnote{background:var(--wash);border:1px solid var(--line);padding:14px 16px;margin:0 0 16px;font:400 15px/1.5 var(--sans);color:var(--ink)}
+#rbody .rnote a{color:var(--acc)}
+#rbody .rsum{font:400 1.05rem/1.6 var(--serif);margin:0 0 1em}
+@media(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4){
+  body.reading .frame{height:100vh;height:100dvh;overflow:hidden;align-items:stretch}
+  #reader{grid-area:main;max-width:none;margin:0;display:none;flex-direction:column}
+  body.reading #reader{
+    display:flex;flex-direction:column;
+    position:relative;z-index:auto;
+    top:auto;left:auto;right:auto;bottom:auto;
+    width:auto;max-width:none;margin:0;
+    height:calc(100vh - var(--pin-h));
+    height:calc(100dvh - var(--pin-h));
+    min-height:calc(100vh - var(--pin-h));
+    min-height:calc(100dvh - var(--pin-h));
+    padding:0 20px env(safe-area-inset-bottom,0px) 24px;
+    overflow:hidden;
+    background:var(--bg);
+  }
+  .rbar{top:auto;flex:0 0 auto}
+  #rbody{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+}
+@media(max-width:599px){.updated,#send{display:none!important}}
+
+.nav-feeds{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch;gap:0}
+.nav-feeds::-webkit-scrollbar{display:none}
+.nav-feeds a{flex:0 0 auto;font:600 13.5px/1 var(--sans);padding:0 8px;margin-right:8px;color:var(--mut);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}
+.nav-feeds a:hover{color:var(--ink)}
+.nav-feeds a.on,.nav-feeds a[aria-current=page]{color:var(--ink);border-bottom-color:var(--ink)}
+@media(max-width:599px){
+  .nav-feeds{grid-area:feeds;padding:0 12px}
+}
+@media(max-height:420px) and (min-aspect-ratio:5/4){
+  .nav-feeds{display:none}
+}
+@media(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4){
+  .nav-feeds{display:flex;flex-direction:column;align-items:stretch;overflow:visible;flex-wrap:nowrap;border-bottom:1px solid var(--line);margin:0 0 12px;padding:0 0 8px}
+  .nav-feeds a{width:100%;margin:0;padding:0 12px;justify-content:flex-start;text-align:left;white-space:normal;border-bottom:0;border-left:2px solid transparent;min-height:40px}
+  .nav-feeds a.on,.nav-feeds a[aria-current=page]{border-bottom:0;border-left-color:var(--ink);background:var(--wash);color:var(--ink)}
+  .nav-feeds a:hover,.nav-feeds a:focus{color:var(--ink);background:var(--wash)}
+}
+</style></head><body>
+<div class="frame">
+<div class="stick" id="stick">
+<div class="pin" id="pin">
+<header><div class="mast"><a class="logo-link" href="https://www.33fg.com/" target="_blank" rel="noopener" aria-label="Mach33"><svg class="logo-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M500,68.71C261.8,68.71,68.71,261.81,68.71,500c0,238.2,193.09,431.29,431.29,431.29c238.19,0,431.29-193.09,431.29-431.29
+	C931.29,261.81,738.19,68.71,500,68.71z M246.22,740.08l-8.24-19.42c81.2-14.71,181.82-62.96,181.82-145.34
+	c0-69.43-73.55-90.03-113.56-90.03l-5.3-15.89c68.26-49.42,95.33-79.43,95.33-122.39c0-39.42-22.95-44.72-37.66-44.72
+	c-24.72,0-54.14,14.13-81.21,32.37l-11.76-17.07l81.79-57.66c38.83,0,135.92,13.53,135.92,90.03c0,62.96-60.61,97.67-89.44,104.15
+	c27.07,0,117.1,13.53,117.1,100.03C511.01,669.47,325.66,728.9,246.22,740.08z M487.47,740.08l-8.24-19.42
+	c81.21-14.71,181.82-62.96,181.82-145.34c0-69.43-73.55-90.03-113.56-90.03l-5.3-15.89c68.26-49.42,95.33-79.43,95.33-122.39
+	c0-39.42-22.95-44.72-37.66-44.72c-24.71,0-54.14,14.13-81.2,32.37l-11.77-17.07l81.79-57.66c38.83,0,135.92,13.53,135.92,90.03
+	c0,62.96-60.6,97.67-89.44,104.15c27.07,0,117.1,13.53,117.1,100.03C752.26,669.47,566.91,728.9,487.47,740.08z"/></svg><img class="logo-word logo-light" src="/morning-briefing/img/mach33-wordmark-black.svg?v=3" alt="" width="85" height="22"><img class="logo-word logo-dark" src="/morning-briefing/img/mach33-wordmark-white.svg?v=3" alt="" width="85" height="22"></a><h1><a href="../">Morning Briefing</a></h1><p class="byline">for J. Brant Arseneau<span class="sep"> · </span><span class="ed">Thursday, December 10, 2026</span></p><button type="button" id="refresh" aria-label="Refresh news" title="Refresh news"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg></button><span id="updated" class="updated" hidden></span><div id="refresh-bar" hidden></div><button id="send">Feedback</button></div></header>
+<nav class="nav-util" aria-label="Edition"><a href="../#today" class="on" aria-current="page">Today</a><a href="../#history">History</a><a href="../#likes">Likes</a></nav>
+</div>
+<aside class="side" id="side">
+  <nav class="nav-feeds" aria-label="Feeds"><a href="../news/" data-feed="news">Global News</a><a href="../scitech/" data-feed="scitech">Science &amp; Technology</a><a href="../papers/" data-feed="papers">Research Papers</a></nav>
+  <nav class="nav-crumb" id="crumb" aria-label="Breadcrumb" hidden></nav>
+  <div class="nav-cut" id="cutslot" hidden></div>
+  <nav class="nav-secs" id="secs" aria-label="Sections"></nav>
+</aside>
+</div>
+<main id="m"></main>
+<article id="reader" hidden>
+  <div class="rbar">
+    <button type="button" id="rback" aria-label="Back to stories" title="Back">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <span id="rsrc" class="rsrc"></span>
+    <a id="rorig" class="rorig" target="_blank" rel="noopener">Open original</a>
+    <span id="rvotes"></span>
+  </div>
+  <div id="rbody"></div>
+</article>
+</div>
+<p class="buildstamp">v20261211-0819</p>
+<script>
+const DATA=[{"cat": "Technology business news", "subs": [{"sub": "Big Tech", "items": [[1, "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others", "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.", "CNBC", "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html", "Dec 9", "e35a23af22.jpg", "ue35a23af22", "2026-12-10T05:37:33-0500", true], [2, "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal", "Huang's conduct has led to several investigations into Nvidia's operations.", "BBC", "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss", "Dec 9", "7cd768f985.jpg", "u7cd768f985", "2026-12-10T05:34:19-0500", true], [3, "What we know about Megaspeed, the company at the centre of the Nvidia scandal", "Singapore has been investigating Megaspeed since February 2025.", "The Straits Times", "https://www.straitstimes.com/world/what-we-know-about-megaspeed-the-company-at-the-centre-of-the-nvidia-scandal", "Dec 10", "6fdcbbbbcb.jpg", "u6fdcbbbbcb", "2026-12-10T05:34:19-0500", true], [4, "Mathematicians decry Anthropic's Claude cryptography ban", "Mathematicians slammed Anthropic, calling an update to Claude's user policy limiting cryptographic research an undemocratic move.", "Business Insider", "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12", "Dec 9", "4881ca1930.jpg", "u4881ca1930", "2026-12-10T05:37:33-0500", true], [5, "Claude's new explore page will let you find artifacts created by your colleagues", "Anthropic is also releasing a curated page of public artifacts.", "TechCrunch", "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "Dec 9", "827b8056b7.jpg", "u827b8056b7", "2026-12-10T05:34:19-0500", true], [6, "AI’s Jevons paradox may be losing steam", "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.", "TechCrunch", "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/", "Dec 9", "35de322c10.jpg", "u35de322c10", "2026-12-10T05:34:19-0500", true], [7, "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network", "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.", "CNBC", "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html", "Dec 10", "2743c3e61f.jpg", "u2743c3e61f", "2026-12-10T05:34:19-0500", true], [8, "Palantir alums hit $1.35B valuation betting on what AI coding tools miss | TechCrunch", "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.", "TechCrunch", "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/", "Dec 10", "29a981084b.jpg", "u29a981084b", "2026-12-10T08:24:19-0500", true], [9, "Government immigration systems around the world exposed millions of people's passports and travel data | TechCrunch", "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.", "TechCrunch", "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/", "Dec 10", "202b24d2af.jpg", "u202b24d2af", "2026-12-10T08:24:19-0500", true], [10, "The Fed hiked — now all eyes are on CPI", "Thursday's November CPI print could reinforce or challenge the Federal Reserve's hawkish stance.", "CNBC", "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html", "Dec 10", "b9b0c5e9c3.jpg", "ub9b0c5e9c3", "2026-12-10T08:24:19-0500", true]]}, {"sub": "Enterprise & software", "items": [[11, "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure", "Thanks, AI", "The Register", "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704", "Dec 9", "fbf7a79a77.jpg", "ufbf7a79a77", "2026-12-10T05:34:19-0500", true], [12, "Adobe shares fall as fiscal 2027 outlook trails estimates", "Adobe stock sank on Wednesday in after-hours trading as the software maker's 2027 revenue forecast came in below Wall Street estimates.", "Yahoo Finance", "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html", "Dec 9", "f978642259.jpg", "uf978642259", "2026-12-10T05:37:33-0500", true], [13, "Germany’s Siemens pays $665-million for Manitoba Hydro’s software business", "The modelling software’s value has grown dramatically as countries increasingly demand the kinds of studies that it can produce", "The Globe and Mail", "https://www.theglobeandmail.com/business/article-germanys-siemens-buys-manitoba-hydro-software-business/", "Dec 9", "a0b850b445.jpg", "ua0b850b445", "2026-12-10T05:34:19-0500", true], [14, "IBM urges companies to upgrade encryption while they take cryptographic inventory", "New AI research is raising questions about cryptographic security. IBM experts explain why companies should upgrade vulnerable systems before completing inventories.", "IBM", "https://www.ibm.com/think/news/ai-encryption-threats-ibm-quantum-safe-security", "Dec 9", "e49c44850c.jpg", "ue49c44850c", "2026-12-10T05:37:33-0500", true], [15, "FCC Chair Brendan Carr indicates more China tech bans are coming", "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an American Enterprise Institute event on Wednesday, Carr said \"I'm confident there wi", "The Verge", "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans", "Dec 10", "932b02e697.jpg", "u932b02e697", "2026-12-10T12:19:57-0500", true], [16, "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know", "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.", "CNBC", "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html", "Dec 10", "6dddcaddf2.jpg", "u6dddcaddf2", "2026-12-10T13:20:59-0500", true]]}, {"sub": "Semis & hardware business", "items": [[17, "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%", "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.", "CNBC", "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html", "Dec 9", "e761496d24.jpg", "ue761496d24", "2026-12-10T05:37:33-0500", true], [18, "TSMC’s November sales jump as AI chip demand stays strong", "TSMC's November sales jump as global demand for AI chips remains strong.", "CNBC", "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html", "Dec 10", "26a3ceca09.jpg", "u26a3ceca09", "2026-12-10T05:34:19-0500", true], [19, "Nvidia expands AI push in chipmaking with Rapidus, Advantest, TEL", "Nvidia is expanding its AI push into semiconductor manufacturing through collaborations with Japan's Rapidus, Advantest and Tokyo Electron, targeting shorter chip development cycles, faster semiconductor testing and improved…", "DigiTimes", "https://www.digitimes.com/news/a20261210VL224/nvidia-advantest-rapidus-manufacturing-testing.html", "Dec 10", "095fd1ef0e.jpg", "u095fd1ef0e", "2026-12-10T05:34:19-0500", true], [20, "Taiwan weighs chip export curbs, raising risks for Samsung, SK Hynix", "Samsung Electronics and SK Hynix could face disruptions to memory orders from Taiwanese AI server manufacturers as Taiwan considers expanding export controls on shipments to China beyond semiconductor manufacturing equipment to…", "DigiTimes", "https://www.digitimes.com/news/a20261210VL216/samsung-sk-hynix-taiwan-licensing-equipment.html", "Dec 10", "a756e08c3f.jpg", "ua756e08c3f", "2026-12-10T05:34:19-0500", true], [21, "Nikon targets AI chip packaging with large-panel lithography", "Nikon is seeing strong customer interest in its digital lithography equipment for advanced semiconductor packaging as chipmakers explore larger panel formats to accommodate increasingly complex AI chips.", "DigiTimes", "https://www.digitimes.com/news/a20261210VL230/nikon-packaging-equipment-ai-chip-panel.html", "Dec 10", "e55b0be5dc.jpg", "ue55b0be5dc", "2026-12-10T05:34:19-0500", true], [22, "Gigabyte chief puts customers on notice over AI server transshipment", "Gigabyte Technology will hold customers legally and contractually responsible if they move its products to countries or regions where they are not allowed, chairman Dandy Yeh said on December 10.", "DigiTimes", "https://www.digitimes.com/news/a20261210PD233/gigabyte-jensen-huang-chairman-nvidia-shanghai.html", "Dec 10", "d84dfddafc.jpg", "ud84dfddafc", "2026-12-10T05:34:19-0500", true], [23, "Foxconn reportedly weighs India server production as rivals expand local AI hardware assembly", "Foxconn's interest in building servers in India would add the world's largest contract electronics manufacturer to a growing list of hardware makers, including HPE, Dell, Lenovo and Netweb Technologies, that have moved server…", "DigiTimes", "https://www.digitimes.com/news/a20261210VL227/foxconn-hardware-production-dell-electronics.html", "Dec 10", "2ef9504a7d.jpg", "u2ef9504a7d", "2026-12-10T05:34:19-0500", true], [24, "Japan's HTL to set up facility supporting Tata Electronics' Dholera chip fab", "Japanese photomask equipment supplier HTL Co. Japan will set up a facility in India to support Tata Electronics' semiconductor fab in Dholera, Gujarat, Union Minister Ashwini Vaishnaw said on December 8, adding that New Delhi has…", "DigiTimes", "https://www.digitimes.com/news/a20261210VL207/photomask-equipment-supplier-india-fab-manufacturing.html", "Dec 10", "ead3554c97.jpg", "uead3554c97", "2026-12-10T05:34:19-0500", true], [25, "Taiwan's trade surplus tops NT$6 trillion on strong chip, server exports", "Taiwan's exports rose 44.8% year-over-year to US$92.73 billion in November, marking 37 consecutive months of growth, according to preliminary customs trade figures released by the Department of Statistics, under Taiwan's Ministry…", "DigiTimes", "https://www.digitimes.com/news/a20261210PD200/taiwan-exports-growth-demand-2026.html", "Dec 10", "9c436fcc66.jpg", "u9c436fcc66", "2026-12-10T05:34:19-0500", true], [26, "Walsin Technology posts 54% November revenue surge as AI server demand fuels expansion", "Passive component manufacturer Walsin Technology said robust demand for AI-related applications, particularly AI servers, drove its November 2026 revenue up nearly 55% year-on-year to a record high for the month.", "DigiTimes", "https://www.digitimes.com/news/a20261210PD232/walsin-component-demand-revenue-2026.html", "Dec 10", "ec13138641.jpg", "uec13138641", "2026-12-10T05:34:19-0500", true]]}]}, {"cat": "Investments and deals", "subs": [{"sub": "Venture rounds", "items": [[27, "Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs", "Toronto and NYC-based startup announces $126-million USD fundraise at $1.4-billion USD valuation. The post Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs first appeared on BetaKit .", "BetaKit", "https://betakit.com/physical-ai-unicorn-mecka-raises-series-c-round-adds-research-expertise-with-taso-labs/", "Dec 9", "6da0bf6f62.jpg", "u6da0bf6f62", "2026-12-10T05:34:19-0500", true], [28, "Xage, which provides identity security in critical environments, raised a $65M Series C led by GI Partners with participation from Piva, SAI", "Chris Metinko / Axios : Xage, which provides identity security in critical environments, raised a $65M Series C led by GI Partners with participation from Piva, SAIC, Aramco, and more — Xage Security, which provides identity…", "Techmeme", "https://www.techmeme.com/261209/p61#a261209p61", "Dec 9", "a46689fbba.jpg", "ua46689fbba", "2026-12-10T05:34:19-0500", true], [29, "Quantum Startup Funding Hits All-Time High", "Investors have poured just over $6.5 billion into seed- through growth-stage rounds for startups in the space this year, per Crunchbase data. That’s up more than 60% from the previous record set in 2025.", "Crunchbase News", "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/", "Dec 9", "5b13a24303.jpg", "u5b13a24303", "2026-12-10T05:34:19-0500", true], [30, "Finnish Photonics Testing Startup Havuja Raises €3 Million in Seed Funding", "Insider Brief Finnish photonics testing company Havuja Solutions raised €3 million in seed funding led by Maki.vc and Cloudberry VC to expand U.S. sales and scale its testing platform.", "The Quantum Insider", "https://thequantuminsider.com/2026/12/10/finnish-photonics-testing-startup-havuja-raises-e3-million-in-seed-funding/", "Dec 10", "294408bef9.jpg", "u294408bef9", "2026-12-10T05:34:19-0500", true], [31, "NextDC says it is in talks with potential suitors and is seeking a $6.1B+ valuation, after Goodman Group and Digital Realty raised their com", "Keira Wright / Bloomberg : NextDC says it is in talks with potential suitors and is seeking a $6.1B+ valuation, after Goodman Group and Digital Realty raised their combined stake to 19.9% — Nextdc Ltd.", "Techmeme", "https://www.techmeme.com/261209/p63#a261209p63", "Dec 9", "5f99302a57.jpg", "u5f99302a57", "2026-12-10T05:34:19-0500", true], [32, "Private stock marketplace Clarity eats “its own dog food” with secondary sale", "The deal values the Vancouver firm, formerly called Hiive, at $850 million USD. The post Private stock marketplace Clarity eats “its own dog food” with secondary sale first appeared on BetaKit .", "BetaKit", "https://betakit.com/private-stock-marketplace-clarity-eats-its-own-dog-food-with-secondary-sale/", "Dec 9", "6f76308f3f.jpg", "u6f76308f3f", "2026-12-10T05:34:19-0500", true], [33, "South Korea’s Parliament impeaches Chief Justice Jo Hee-de over martial law cases", "The opposition and the judiciary fiercely opposed the vote that was backed by the ruling Democratic Party and its allies.", "The Straits Times", "https://www.straitstimes.com/asia/east-asia/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases", "Dec 10", "83838541e1.jpg", "u83838541e1", "2026-12-10T07:24:51-0500", true], [34, "Here are the Canadian startups in the 2027 NATO defence accelerator", "The defence and dual-use program says it’s adapting its offerings this year. The post Here are the Canadian startups in the 2027 NATO defence accelerator first appeared on BetaKit .", "BetaKit", "https://betakit.com/here-are-the-canadian-startups-in-the-2027-nato-defence-accelerator/", "Dec 10", "29bbb0bddd.jpg", "u29bbb0bddd", "2026-12-10T07:24:51-0500", true], [35, "What the numbers tell us about Canada’s entrepreneurship exodus | BetaKit", "Every year, Canadian tech is reminded that its entrepreneurs are moving elsewhere. Is that changing? The post What the numbers tell us about Canada’s entrepreneurship exodus first appeared on BetaKit .", "BetaKit", "https://betakit.com/what-the-numbers-tell-us-about-canadas-entrepreneurship-exodus/", "Dec 10", "fa7de006e3.jpg", "ufa7de006e3", "2026-12-10T07:24:51-0500", true], [36, "Public Companies Spent Record Sums Buying Startups This Year", "Public companies are putting unprecedented sums into startup acquisitions this year, Crunchbase data shows.", "News", "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/", "Dec 10", "1b070d097c.jpg", "u1b070d097c", "2026-12-10T07:24:51-0500", true]]}, {"sub": "Public markets & IPOs", "items": [[37, "S&P 500 finishes near flat after Fed raises rates, flags more hikes", "The Dow Jones Industrial Average fell 3.63 points, or 0.01%, to 50,735.17.", "The Straits Times", "https://www.straitstimes.com/business/companies-markets/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes", "Dec 9", "91cb8afd5f.jpg", "u91cb8afd5f", "2026-12-10T05:34:19-0500", true], [38, "DeepSeek weighs US$250 billion IPO valuation, filing by early February, people say", "DeepSeek aims to file for the IPO by Feb 6, coinciding with the start of the Lunar New Year.", "The Straits Times", "https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say", "Dec 10", "c3ba72b3df.jpg", "uc3ba72b3df", "2026-12-10T05:34:19-0500", true], [39, "SpaceX Stock Price Recovers Above IPO Price as $108 Billion Worth of Shares Become Eligible for Trading", "SpaceX shares closed above their IPO price of $135 on Tuesday as the expiry of a 180-day lock-in period cleared the way for nearly 798 million shares to be traded.", "Kotak Neo", "https://www.kotakneo.com/news/global-markets/spacex-stock-price-recovers-above-ipo-price-as-108-billion-worth-of-shares-become-eligible-for-trading/", "Dec 9", "5e05467c6a.jpg", "u5e05467c6a", "2026-12-10T05:34:19-0500", true], [40, "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client", "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.", "MarketWatch", "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories", "Dec 10", "", "ua0a9334d3c", "2026-12-10T05:34:19-0500", true], [41, "China’s SpaceX rival GalaxySpace advances towards IPO lift-off", "Chinese commercial space unicorn GalaxySpace is moving closer to a stock market debut, as Beijing steps up efforts to boost the industry amid intensifying competition with the United States.", "South China Morning Post", "https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push", "Dec 10", "a1c1f9c21f.jpg", "ua1c1f9c21f", "2026-12-10T05:34:19-0500", true], [42, "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary", "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.", "CNBC", "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html", "Dec 9", "e5918aab13.jpg", "ue5918aab13", "2026-12-10T05:34:19-0500", true], [43, "US House passes stock buying ban for lawmakers, top officials", "The Bill would also cover the vice-president and officials’ spouses and dependent children.", "The Straits Times", "https://www.straitstimes.com/world/united-states/us-house-passes-stock-buying-ban-for-lawmakers-top-officials", "Dec 9", "e0cc7e2ad3.jpg", "ue0cc7e2ad3", "2026-12-10T05:34:19-0500", true], [44, "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during cong", "Robert Armstrong / Financial Times : Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings — Nvidia's share price fall shows…", "Techmeme", "https://www.techmeme.com/261210/p7#a261210p7", "Dec 10", "07e776c60d.jpg", "u07e776c60d", "2026-12-10T05:34:19-0500", true], [45, "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000", "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.", "CNBC", "https://www.cnbc.com/2026/12/09/crypto-market-today.html", "Dec 9", "b0bad0a84f.jpg", "ub0bad0a84f", "2026-12-10T05:34:19-0500", true], [46, "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain", "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.", "CNBC", "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html", "Dec 10", "c116a397e9.jpg", "uc116a397e9", "2026-12-10T07:24:51-0500", true]]}, {"sub": "Government contracts", "items": [[47, "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission", "NASA selected Rocket Lab and Impulse Space to build spacecraft for its Geospace Dynamics Constellation (GDC). The post NASA Picks Rocket Lab, Impulse Space for Space Weather Mission appeared first on Payload .", "Payload", "https://payloadspace.com/nasa-picks-rocket-lab-impulse-space-for-space-weather-mission/", "Dec 9", "6fc2c5b235.jpg", "u6fc2c5b235", "2026-12-10T05:34:19-0500", true], [48, "NASA taps Italian Space Agency to build Moon Base habitat module", "It's the first Moon Base partnership since NASA announced the project in March.", "Space.com", "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module", "Dec 9", "3d6844a75e.jpg", "u3d6844a75e", "2026-12-10T05:37:33-0500", true], [49, "Space Force developing new plan to expand US launch capacity", "While stressing that he is \"not really worried yet\" about the impending launch crunch, Chief of Space Operations Gen. Doug Schiess said it is \"a concern\" going forward.", "Breaking Defense", "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity/", "Dec 9", "ce70e1747f.jpg", "uce70e1747f", "2026-12-10T05:37:33-0500", true], [50, "Far-right AfD moves to cancel regional broadcaster contract", "Germany's far-right Alternative for Germany (AfD) in eastern Saxony-Anhalt began steps to cancel the state's contract with the regional public broadcaster just days after taking the state premiership.", "DW", "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf", "Dec 10", "", "u9475b2e08e", "2026-12-10T10:21:29-0500", true], [51, "Why it's risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney - Breaking Defense", "The Connecticut Democrat sees government equity stakes in the defense industry becoming a key oversight issue for the next Congress.", "Breakingdefense", "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney/", "Dec 10", "39619119f4.jpg", "u39619119f4", "2026-12-10T15:23:14-0500", true], [52, "'A huge geopolitical mistake': U.S. senators defend military ties with Canada | CBC News", "The Trump administration's ramped-up rhetoric about Canada's military drew sharp criticism on Thursday from both Republican and Democrat senators.", "CBC", "https://www.cbc.ca/news/world/hegseth-trump-canada-defence-senate-hearing-9.7456266?cmp=rss", "Dec 10", "a5d2200dc1.jpg", "ua5d2200dc1", "2026-12-10T18:17:59-0500", true], [53, "US warns China's expanding arsenal poses 'evolving challenge' to stability", "HONG KONG, Dec 11 - China's development of advanced weapons systems \\\"presents an evolving challenge\\\" to US national security and regional stability, US Pacific Command said on Friday, after a Pentagon official visited China's biggest air show this week.", "The Straits Times", "https://www.straitstimes.com/asia/us-warns-chinas-expanding-arsenal-poses-evolving-challenge-to-stability", "Dec 10", "51c6001fd3.jpg", "u51c6001fd3", "2026-12-10T23:22:54-0500", true]]}]}, {"cat": "Sciences", "subs": [{"sub": "Physics & Astronomy", "items": [[54, "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them", "Massive cavities play a part in shaping our galaxy and dictating where stars form.", "Nature", "https://www.nature.com/articles/d41586-026-03997-x", "Dec 9", "39e5b71c76.jpg", "u39e5b71c76", "2026-12-10T05:37:33-0500", true], [55, "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system", "With an estimated age of just 1 million years, these are also the youngest candidate exomoons discovered to date.", "Space.com", "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system", "Dec 9", "a0ec69328c.jpg", "ua0ec69328c", "2026-12-10T05:37:33-0500", true], [56, "Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment", "Ubiquitous in all cosmic directions, quirky planetary nebulae are likely key to the chemical evolution of the universe.", "Universe Today", "https://www.universetoday.com/articles/enigmatic-planetary-nebulae-remain-key-to-milky-ways-chemical-enrichment", "Dec 10", "f103cdc5cd.jpg", "uf103cdc5cd", "2026-12-10T05:34:19-0500", true], [57, "Stena Line announces Holyhead Port second terminal reopening date", "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.", "BBC", "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss", "Dec 10", "123be7eb6a.jpg", "u123be7eb6a", "2026-12-10T07:24:51-0500", true], [58, "Tax rebates to help councils clear up illegal waste sites", "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.", "BBC", "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss", "Dec 10", "ba6ad849b3.jpg", "uba6ad849b3", "2026-12-10T07:24:51-0500", true], [59, "Last big question in topology solved by AI through infinite hordes of exotic spheres", "The Poincaré conjecture has been disproved in the fourth dimension with the help of math linked to physics’ monopole particles", "Scientific American", "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/", "Dec 10", "adbf2c02ef.jpg", "uadbf2c02ef", "2026-12-10T07:24:51-0500", true], [60, "Why Met office scientists 'truly shocked' by record 2027 heat forecast", "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.", "BBC", "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss", "Dec 10", "de1cdc0e5d.jpg", "ude1cdc0e5d", "2026-12-10T09:37:45-0500", true], [61, "Risk to 'degree credibility' as UK students lean on AI", "U.K. universities are grappling with AI amid fears students may use its tools to pass assessments, potentially devaluing degrees and prompting calls to return to in-person exams, academics say.", "Phys.org", "https://phys.org/news/2026-12-degree-credibility-uk-students-ai.html", "Dec 10", "4a1542f5a6.jpg", "u4a1542f5a6", "2026-12-10T10:21:29-0500", true], [62, "BBC Inside Science - Arctic Extremes", "The latest from the 2026 American Geophysical Union meeting in San Francisco.", "BBC", "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss", "Dec 10", "c7705ac177.jpg", "uc7705ac177", "2026-12-10T12:19:57-0500", true]]}, {"sub": "Biology & Medicine", "items": [[63, "In a first, mouse embryos were grown entirely outside the womb until organs began forming", "Scientists have grown mouse embryos from fertilization through the stage of development when organs begin forming entirely outside the uterus", "STAT", "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/?utm_campaign=rss", "Dec 10", "75aab19313.jpg", "u75aab19313", "2026-12-10T05:34:19-0500", true], [64, "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?", "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.", "CNBC", "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html", "Dec 10", "ae4acd9f52.jpg", "uae4acd9f52", "2026-12-10T05:34:19-0500", true], [65, "China is the global leader in clinical trials — and it’s changing what drugs get made", "Although most new medicines developed last year came from North America, China is catching up.", "Nature", "https://www.nature.com/articles/d41586-026-03918-y", "Dec 9", "78578970ec.jpg", "u78578970ec", "2026-12-10T05:37:33-0500", true], [66, "Alzheimer’s research success brings ‘hope’ to Down syndrome community", "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community.", "STAT", "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss", "Dec 10", "1c1aac1f6b.jpg", "u1c1aac1f6b", "2026-12-10T05:34:19-0500", true], [67, "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA", "A newfound enzyme snips open the mitochondrial genome in fruit-fly sperm, paving the way for dominance of maternal DNA.", "Nature", "https://www.nature.com/articles/d41586-026-04004-z", "Dec 9", "98ce113624.jpg", "u98ce113624", "2026-12-10T05:37:33-0500", true], [68, "Ecuador finds crocodiles allegedly used to 'dispose' of gang's victims", "Ecuador's government launched a long-running security operation against gangs after murder rates soared.", "BBC", "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss", "Dec 10", "2bfc8d34f0.jpg", "u2bfc8d34f0", "2026-12-10T07:24:51-0500", true], [69, "Telangana: Indian state races to fight spread of deadly Nipah virus", "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.", "BBC", "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss", "Dec 10", "e4b33935a4.jpg", "ue4b33935a4", "2026-12-10T07:24:51-0500", true], [70, "It’s what’s inside that counts", "How Kitchener’s Vena Medical is commercializing a new era of brain surgery", "The Globe and Mail", "https://www.theglobeandmail.com/business/rob-magazine/article-its-whats-inside-that-counts/", "Dec 10", "4015949ed6.jpg", "u4015949ed6", "2026-12-10T07:24:51-0500", true], [71, "Photographer says he documented over 900 killings in ex-Philippine president’s drug war", "Vincent Go said he pinned killing sites on his phone to help document deaths linked to the drug war.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/photographer-says-he-documented-over-900-killings-in-ex-philippine-presidents-drug-war", "Dec 10", "b66f016ec5.jpg", "ub66f016ec5", "2026-12-10T07:24:51-0500", true], [72, "A nontraditional outlook for biotech in 2027", "2026 was a weird and challenging year for biotech. Stability might be the best antidote for 2027.", "STAT", "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss", "Dec 10", "00aa90122d.jpg", "u00aa90122d", "2026-12-10T07:24:51-0500", true]]}, {"sub": "Earth & Climate", "items": [[73, "Global temperatures exceed 2 degrees for first time on record", "Experts warn this marks a 'stark preview' of where the climate is heading, after warmest November on record.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss", "Dec 10", "bb45aab649.jpg", "ubb45aab649", "2026-12-10T05:34:19-0500", true], [74, "2027 'virtually certain' to be world's hottest on record, says Met Office", "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.", "BBC", "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss", "Dec 9", "541a7115dc.jpg", "u541a7115dc", "2026-12-10T05:34:19-0500", true], [75, "Why this super El Niño is raising new questions about our changing climate", "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?", "BBC", "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss", "Dec 9", "ae1f2a80d6.jpg", "uae1f2a80d6", "2026-12-10T05:34:19-0500", true], [76, "Global warming will weaken ocean currents — could this make Europe colder?", "An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.", "Nature", "https://www.nature.com/articles/d41586-026-03617-8", "Dec 9", "3c7c46b54a.jpg", "u3c7c46b54a", "2026-12-10T05:37:33-0500", true], [77, "Chiding EPA, scientists say it’s clear climate change impacts health", "Review calls emissions an “indisputable danger to human health.”", "Ars Technica", "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/", "Dec 9", "51998ce4b2.jpg", "u51998ce4b2", "2026-12-10T05:34:19-0500", true], [78, "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change", "The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.", "The New York Times", "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html", "Dec 10", "", "u16e0cd7512", "2026-12-10T07:24:51-0500", true], [79, "Next year seen as Earth's hottest yet, UK weather office says", "LONDON/BRUSSELS, Dec 10 - Next year will almost certainly be Earth's hottest year, and by a \\\"large margin,\\\" Britain's weather office said on Thursday, with the El Nino weather pattern adding to the impact of human-caused climate change.", "The Straits Times", "https://www.straitstimes.com/world/this-year-could-be-the-hottest-yet-as-november-warming-exceeds-2-degrees-eu-climate-service-finds", "Dec 9", "5d88304727.jpg", "u5d88304727", "2026-12-10T07:24:51-0500", true], [80, "Rare twin tropical cyclones in the Indian Ocean", "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.", "BBC", "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss", "Dec 9", "5034ccfa69.jpg", "u5034ccfa69", "2026-12-10T07:24:51-0500", true], [81, "Monitoring Global Temperature and Precipitation in November 2026", "The global surface temperature departure in November 2026 set an all-time monthly record at 2.93°F (1.63°C) above the 20th-century average, exceeding the prior all-time record by 0.41°F (0.23°C).", "ncei.noaa.gov", "https://www.ncei.noaa.gov/news/global-climate-202611", "Dec 8", "1db07a6b5a.jpg", "u1db07a6b5a", "2026-12-10T07:24:51-0500", true], [82, "2027 predicted to be Earth’s hottest yet, U.K. weather office says", "Britain’s Met Office estimates the average global temperature would be about 1.7 degrees Celsius above the average 1850 to 1900 average", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-2027-climate-forecast-earth-hottest-year/", "Dec 10", "56ebc0f2c2.jpg", "u56ebc0f2c2", "2026-12-10T08:24:19-0500", true]]}, {"sub": "Materials & Chemistry", "items": [[83, "Breakthrough ‘metalens’ tech could transform medicine — and your phone", "Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.", "Nature", "https://www.nature.com/articles/d41586-026-03962-8", "Dec 9", "bd844e2d1a.jpg", "ubd844e2d1a", "2026-12-10T05:37:33-0500", true], [84, "Breakthrough in self-assembly process could usher in next-generation displays", "The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.", "Nature", "https://www.nature.com/articles/d41586-026-03688-7", "Dec 9", "b9c1197845.jpg", "ub9c1197845", "2026-12-10T05:37:33-0500", true], [85, "Crystal Jade shuts Tampines 1 outlet, its 11th Singapore closure in 2026", "The latest closure leaves Crystal Jade with seven operating outlets in Singapore.", "The Straits Times", "https://www.straitstimes.com/business/companies-markets/crystal-jade-shuts-tampines-1-outlet-its-11th-closure-in-singapore-in-2026", "Dec 10", "d5b10011d5.jpg", "ud5b10011d5", "2026-12-10T07:24:51-0500", true], [86, "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images", "Markle, the estranged father of Meghan, Duchess of Sussex, was arrested last month on two counts of possessing child sexual abuse material.", "BBC", "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss", "Dec 10", "5c85affef7.jpg", "u5c85affef7", "2026-12-10T18:17:59-0500", true]]}]}, {"cat": "Technology & Engineering", "subs": [{"sub": "Space", "items": [[87, "The catastrophic New Glenn failure appears to have transformed Blue Origin", "Has the sleeping giant of the US space industry finally awoken?", "Ars Technica", "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/", "Dec 9", "0f9ae8d75f.jpg", "u0f9ae8d75f", "2026-12-10T05:37:33-0500", true], [88, "US satellites sneak a peek inside China's secretive spaceplane", "Vantor images reveal an open payload bay, a deployed solar array, and hardware analysts have yet to identify", "The Register", "https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575", "Dec 9", "402081571b.jpg", "u402081571b", "2026-12-10T05:37:33-0500", true], [89, "NASA's Mars Odyssey orbiter runs out of fuel after 25 years", "\"There is a time for many words, and there is also a time for sleep.\"", "Ars Technica", "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/", "Dec 9", "39e587dbcd.jpg", "u39e587dbcd", "2026-12-10T05:34:19-0500", true], [90, "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)", "Starship's Florida debut may be just weeks away.", "Space.com", "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos", "Dec 9", "67c29aaf4a.jpg", "u67c29aaf4a", "2026-12-10T05:37:33-0500", true], [91, "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours", "Scientists spotted a possible dwarf planet with assistance from Claude AI, making sure to carefully confirm the result by other means before it was made public.", "Space.com", "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours", "Dec 10", "4c81ebf983.jpg", "u4c81ebf983", "2026-12-10T07:24:51-0500", true], [92, "APOD: 2026 December 10 - Toward the Galactic Center Roman - NASA Science", "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt", "NASA", "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/", "Dec 10", "3e6ada449d.jpg", "u3e6ada449d", "2026-12-10T07:24:51-0500", true], [93, "SpaceX's $50B, 6GW Colossus 3 data center in Arizona's Cochise County clears a key hurdle to use the land at a contentious public hearing th", "Bloomberg : SpaceX's $50B, 6GW Colossus 3 data center in Arizona's Cochise County clears a key hurdle to use the land at a contentious public hearing that lasted ~10 hours — SpaceX cleared a key hurdle in its plans to build a $50 billion data center in Arizona after a local commission voted to allow", "Techmeme", "https://www.techmeme.com/261210/p11#a261210p11", "Dec 10", "4e43d59203.jpg", "u4e43d59203", "2026-12-10T07:24:51-0500", true], [94, "A Wet Turnaround for the Four Corners - NASA Science", "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.", "NASA", "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/", "Dec 10", "cdd52ea9b0.jpg", "ucdd52ea9b0", "2026-12-10T07:24:51-0500", true], [95, "Why Tesla and SpaceX couldn’t agree on a merger | About That", "Negotiations between SpaceX and Tesla were terminated, shelving what would have been the largest corporate merger in history. Andrew Chang breaks down how interconnected the two AI companies are, and the valuation struggle preventing Elon Musk from combining his multi-trillion dollar empire.", "CBC", "https://www.cbc.ca/player/play/9.7455107?cmp=rss", "Dec 9", "765514a7e9.jpg", "u765514a7e9", "2026-12-10T07:24:51-0500", true], [96, "SpaceX Arizona 6 GW Colossus 3 Approved- Spring 2027 to 2028 – NextBigFuture.com", "SpaceX will start all four phases at the same time. Hopefully break ground spring 2027 and complete in spring 2028 to end of 2028. I gotta hand it to SpaceX’s @riley_trett43. He’s doing an incredible job tonight answering questions about SpaceX’s proposed $50+ billion supercomputing campus to Arizon", "Nextbigfuture", "https://www.nextbigfuture.com/2026/12/spacex-arizona-6-gw-colossus-3-approved-spring-2027-to-2028.html", "Dec 10", "", "ud8295d9da5", "2026-12-10T07:24:51-0500", true]]}, {"sub": "AI & Robotics", "items": [[97, "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap", "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.", "CNBC", "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html", "Dec 10", "839c564cba.jpg", "u839c564cba", "2026-12-10T05:34:19-0500", true], [98, "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers", "The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.", "CNBC", "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html", "Dec 9", "64b7957f50.jpg", "u64b7957f50", "2026-12-10T05:34:19-0500", true], [99, "Humanoid robots have achieved a surgical first — what comes next?", "With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future uses.", "Nature", "https://www.nature.com/articles/d41586-026-03786-6", "Dec 9", "ac6f16f527.jpg", "uac6f16f527", "2026-12-10T05:37:33-0500", true], [100, "Only 1 in 10 large firms use frontier AI for cyber defence despite hacker fears: Survey", "Sensitive data leaks and shortages of skilled staff are key concerns for firms adopting advanced AI.", "The Straits Times", "https://www.straitstimes.com/world/only-1-in-10-large-firms-use-frontier-ai-for-cyber-defence-despite-hacker-fears-survey", "Dec 10", "b1b88e3406.jpg", "ub1b88e3406", "2026-12-10T05:34:19-0500", true], [101, "ChatGPT spots man is having stroke in chat about tech support", "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.", "BBC", "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss", "Dec 10", "d9c1c7a41f.jpg", "ud9c1c7a41f", "2026-12-10T07:24:51-0500", true], [102, "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says", "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.", "CNBC", "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html", "Dec 10", "b3f94ea5d8.jpg", "ub3f94ea5d8", "2026-12-10T07:24:51-0500", true], [103, "Greece tightens cybersecurity after major AI-assisted attack on government services", "The attack prompted the government to take its digital services offline for several hours on Dec 9.", "The Straits Times", "https://www.straitstimes.com/world/greece-tightens-cybersecurity-after-major-ai-assisted-attack-on-government-services", "Dec 10", "8ccb4a5369.jpg", "u8ccb4a5369", "2026-12-10T07:24:51-0500", true], [104, "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers", "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.", "CNBC", "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html", "Dec 10", "cd059b920b.jpg", "ucd059b920b", "2026-12-10T08:24:19-0500", true], [105, "Scared of getting fired by AI? In Europe, it could soon be banned", "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, associate professor at IE University Law School said.", "CNBC", "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html", "Dec 10", "55c9ed9063.jpg", "u55c9ed9063", "2026-12-10T09:37:45-0500", true], [106, "Intellectual property: Why artists are worried about proposed copyright changes in Australia", "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".", "BBC", "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss", "Dec 10", "ba4be09411.jpg", "uba4be09411", "2026-12-10T15:23:14-0500", true]]}, {"sub": "Energy & Nuclear", "items": [[107, "Westinghouse ready to make reactor offer to Saudi Arabia", "Westinghouse's board of directors has approved the submission of a proposal to deploy two AP1000 reactors for the Duwaiheen Nuclear Energy Company in Saudi Arabia.", "World Nuclear News", "https://www.world-nuclear-news.org/articles/westinghouse-ready-to-make-reactor-offer-to-saudi-arabia", "Dec 9", "c498a44524.jpg", "uc498a44524", "2026-12-10T05:34:19-0500", true], [108, "Macron rekindles France’s 80-year love affair with nuclear power", "Fuelled by the oil shock in 1973, France's romance with nuclear power has survived mass protests and Chernobyl.", "France 24", "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power", "Dec 9", "", "ube94427b15", "2026-12-10T05:34:19-0500", true], [109, "Global EV sales hit a 2026 high as plug-in hybrids stumble", "Global EV sales hit 2.26 million in November, the best month of 2026 so far. Sales rose 11% year over year and 8% from October, according to Benchmark Mineral Intelligence .", "Electrek", "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/", "Dec 9", "0d72203b27.jpg", "u0d72203b27", "2026-12-10T05:34:19-0500", true], [110, "Russian nuclear plant blast killed scientists behind experimental military project: Documents", "LONDON, Dec 10 - Two leading scientists who had worked on experimental systems for Russia's Defence Ministry since 2022 were among staff killed in an explosion last week at a Russian nuclear weapons research centre, according to…", "The Straits Times", "https://www.straitstimes.com/world/europe/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-project-documents", "Dec 10", "5402898ec7.jpg", "u5402898ec7", "2026-12-10T05:34:19-0500", true], [111, "Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes", "Mumbai has officially launched its first Candela P-12 electric hydrofoil ferry, bringing one of the more interesting forms of electric transportation to one of the world’s most congested cities. more…", "Electrek", "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/", "Dec 9", "6c6504a2ec.jpg", "u6c6504a2ec", "2026-12-10T05:34:19-0500", true], [112, "Putin touts Russia’s gains in Ukraine and its nuclear arsenal at annual news conference", "Event offers ordinary Russians across the country the opportunity to ask him questions by phone, video or e-mail about their everyday concerns or problems", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-putin-russia-ukraine-war-annual-conference/", "Dec 10", "d408c49a59.jpg", "ud408c49a59", "2026-12-10T07:24:51-0500", true], [113, "NATO's Rutte and senior diplomats visit French nuclear base", "BRUSSELS, Dec 10 - NATO Secretary General Mark Rutte and ambassadors representing the alliance’s members are visiting the French nuclear base of Ile Longue on Thursday, four sources told Reuters.", "The Straits Times", "https://www.straitstimes.com/world/europe/natos-rutte-and-senior-diplomats-visit-french-nuclear-base", "Dec 10", "3cb7fd9827.jpg", "u3cb7fd9827", "2026-12-10T07:24:51-0500", true], [114, "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says", "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"", "CNBC", "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html", "Dec 9", "a967ca5a54.jpg", "ua967ca5a54", "2026-12-10T07:24:51-0500", true], [115, "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out", "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an in", "The Verge", "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered", "Dec 10", "5eebf5c03d.jpg", "u5eebf5c03d", "2026-12-10T07:24:51-0500", true], [116, "Volkswagen turned its compact electric SUV into a pint-sized minivan", "The new Volkswagen ID. Cross toCargo is now available to order starting at about $26,000 (€23,995), a fully electric “minivan” based on its compact SUV. more…", "Electrek", "https://electrek.co/2026/12/09/volkswagen-turns-compact-electric-suv-into-pint-sized-minivan/", "Dec 9", "980eedd45c.jpg", "u980eedd45c", "2026-12-10T07:24:51-0500", true]]}, {"sub": "Semiconductors", "items": [[117, "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals", "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.", "CNBC", "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html", "Dec 9", "03e273a1db.jpg", "u03e273a1db", "2026-12-10T05:37:33-0500", true], [118, "ASML warns of ‘unintended consequences’ if US passes tighter export controls", "The MATCH Act has got the company concerned that it would lose control of its equipment deployed in China.", "Tom's Hardware", "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china", "Dec 9", "3140405348.jpg", "u3140405348", "2026-12-10T05:37:33-0500", true], [119, "US AI chip curbs on China freeze Southeast Asia data centre projects: sources", "A wave of construction halts has swept through Southeast Asia’s booming data centre sector – a key offshore computing hub for Chinese tech giants – as developers pause projects following new US restrictions on remote access to…", "South China Morning Post", "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources", "Dec 10", "ad9219a9b9.jpg", "uad9219a9b9", "2026-12-10T05:34:19-0500", true], [120, "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China", "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.", "The New York Times", "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html", "Dec 10", "", "ub675302088", "2026-12-10T05:34:19-0500", true], [121, "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips", "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.", "CNBC", "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html", "Dec 10", "c797fc7f4a.jpg", "uc797fc7f4a", "2026-12-10T05:34:19-0500", true], [122, "Rubio says US chip export controls must be enforced", "He added that violations of curbs should be addressed and closed off if identified.", "The Straits Times", "https://www.straitstimes.com/world/united-states/rubio-says-us-chip-export-controls-must-be-enforced", "Dec 9", "a5957097f9.jpg", "ua5957097f9", "2026-12-10T05:34:19-0500", true], [123, "NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers", "NEDO and the Research Association for Advanced 3D Semiconductor Integration (RaaS) have developed foundational technologies for direct-bonded 3D stacking aimed at advanced semiconductors, including equipment, materials, dicing…", "DigiTimes", "https://www.digitimes.com/news/a20261210VL228/nedo-3d-12-inch-semiconductors-development.html", "Dec 10", "a086296058.jpg", "ua086296058", "2026-12-10T05:34:19-0500", true], [124, "Huawei’s HiSilicon doubles smartphone chip share in slumping market", "Huawei Technologies’ chip design arm, HiSilicon, doubled its global smartphone chipset market share in the third quarter, as rising sales of handsets powered by its proprietary Kirin processors defied a broader industry downturn, according to Counterpoint Research. The jump to 6 per cent of the mark", "South China Morning Post", "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip", "Dec 10", "7d4d146db9.jpg", "u7d4d146db9", "2026-12-10T07:24:51-0500", true], [125, "Mapping Nvidia's China problem: A visualization from the indictments", "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.", "CNBC", "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html", "Dec 10", "9ffe4df5f2.jpg", "u9ffe4df5f2", "2026-12-10T11:21:36-0500", true], [126, "Congress tries to squeeze chip export controls through year-end logjam", "Chip export controls are stuck in the mire as Congress struggles to complete its work.", "CNBC", "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html", "Dec 10", "3b23d713aa.jpg", "u3b23d713aa", "2026-12-10T12:19:57-0500", true]]}, {"sub": "Quantum", "items": [[127, "Google will spin up quantum computer at MIT in 2028", "Google is being paid an undisclosed sum to build and operate the computer for MIT.", "Ars Technica", "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/", "Dec 9", "44aed5a88b.jpg", "u44aed5a88b", "2026-12-10T05:34:19-0500", true], [128, "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership", "Insider Brief PsiQuantum and GlobalFoundries have extended and expanded their silicon photonics partnership by three years to advance manufacturing for utility-scale, fault-tolerant quantum computers.", "The Quantum Insider", "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/", "Dec 9", "df735862e5.jpg", "udf735862e5", "2026-12-10T05:34:19-0500", true], [129, "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams", "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.", "CNBC", "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html", "Dec 9", "91deaadbb1.jpg", "u91deaadbb1", "2026-12-10T05:34:19-0500", true], [130, "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds", "Insider Brief Researchers estimate that a fleet of future quantum computers could recover a Bitcoin private key in about 21 seconds, down from nearly five minutes in an earlier estimate.", "The Quantum Insider", "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/", "Dec 9", "0f2bc13ff6.jpg", "u0f2bc13ff6", "2026-12-10T05:34:19-0500", true], [131, "Quantum-photonic circuits made at chip size by combining materials", "Using silicon nitride and III–V semiconductor materials together achieves more photonic functions than either can alone.", "Nature", "https://www.nature.com/articles/d41586-026-03933-z", "Dec 9", "bcb303e333.jpg", "ubcb303e333", "2026-12-10T05:37:33-0500", true], [132, "Rhonexum Launches Cryo-CMOS Switch Matrix for Quantum Computers", "Insider Brief Rhonexum has introduced the Bernina Switch Matrix Baseband (SM-BB), its first commercial product, designed to multiplex quantum computer control lines inside cryogenic refrigerators.", "The Quantum Insider", "https://thequantuminsider.com/2026/12/09/rhonexum-launches-first-commercial-product-bernina-sm-bb/", "Dec 9", "c7fb2cb94d.jpg", "uc7fb2cb94d", "2026-12-10T05:34:19-0500", true], [133, "QTREX Partners with AmTechs to Expand in Japan's Quantum Market", "Insider Brief QTREX has entered a commercial collaboration with Tokyo-based AmTechs Corporation to market and distribute its additively manufactured cryogenic interconnects in Japan.", "The Quantum Insider", "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market/", "Dec 9", "b418cbec4b.jpg", "ub418cbec4b", "2026-12-10T05:34:19-0500", true], [134, "IQM Quantum Computers raises $89.5m from institutional investors", "Funds raised through share placement on Nasdaq Helsinki", "Data Center Dynamics", "https://www.datacenterdynamics.com/en/news/iqm-quantum-computers-raises-895m-from-institutional-investors/", "Dec 10", "138cf0c645.jpg", "u138cf0c645", "2026-12-10T07:24:51-0500", true], [135, "Phantom Photonics Develops Quantum Sensors for Underwater Detection", "Insider Brief Ontario-based Phantom Photonics is developing quantum-enhanced photonic sensors designed to detect objects in challenging environments, with an initial focus on underwater imaging. The company’s sensors use light detection technology to create 3D maps and detect weak signals, with repo", "Thequantuminsider", "https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection/", "Dec 10", "5795c608a2.jpg", "u5795c608a2", "2026-12-10T07:24:51-0500", true], [136, "SEALSQ and Texas Instruments Sign Long-Term Technology Agreements", "Insider Brief SEALSQ has entered long-term purchase, licensing and development agreements with Texas Instruments through its wholly owned subsidiary, SEALSQ France SAS. Under the agreements, SEALSQ will license its technology to Texas Instruments and collaborate on the development of next-generation", "Thequantuminsider", "https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements/", "Dec 10", "8fc480171b.jpg", "u8fc480171b", "2026-12-10T07:24:51-0500", true]]}]}], DATE='2026-12-10', REPO='jbarseneau99/morning-briefing', FEED='scitech', FEEDNAME='Science & Technology', BUILD='20261211-0819';
+document.querySelectorAll('.nav-feeds a').forEach(a=>{if(a.getAttribute('data-feed')===FEED){a.setAttribute('aria-current','page');a.classList.add('on')}});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const SHORT={'Technology business news':'Tech business','Investments and deals':'Investments & deals'};
+const label=s=>SHORT[s]||s;
+const votes=(level,id,title,x='')=>`<span class="v" data-level="${level}" data-id="${id}" data-title="${esc(title)}"${x}><button class="up" data-d="up" title="More like this">👍</button><button class="ne" data-d="neutral" title="Neutral">●</button><button class="dn" data-d="down" title="Less like this">👎</button></span>`;
+const row=(it,cls='',V='all',cat='')=>{const [n,t,s,src,url,dt,img,id]=it;const isNew=!!it[9];
+ const x=` data-url="${esc(url)}" data-img="${esc(img?'../img/'+img:'')}" data-desc="${esc(s)}" data-src="${esc(src)}" data-dt="${esc(dt)}" data-cat="${esc(cat)}"`;
+ return `<div class="row ${cls}${isNew?' fresh':''}" id="${V}-s${id}" data-id="${id}"><a class="rlink" href="#read=${id}">${img?`<img class="th" src="../img/${img}" alt="" loading="lazy">`:`<div class="ph">no image</div>`}<div class="tx"><b>${isNew?'<span class="tag-new">New</span>':''}<span class="n">${n}.</span>${esc(t)}</b><p>${esc(s)}</p><span class="rs">${esc(src)}</span> <span class="dt">· ${dt}</span></div></a>${votes('story',id,t,x)}</div>`};
+function renderCats(DATA,V){let h='';
+for(const c of DATA){const cid=slug(c.cat);
+ const top=[];for(let r=0;top.length<5&&r<10;r++)for(const s of c.subs){if(s.items[r]&&top.length<5)top.push(s.items[r])}
+ h+=`<section id="${V}-${cid}"><div class="ch"><span class="car">▾</span><h2>${esc(c.cat)}</h2>${votes('category',cid,c.cat)}</div><div class="body">`;
+ if(!(c.subs.length===1&&!c.subs[0].sub))h+=`<div class="top"><h4>Top 5</h4><ol>${top.map(it=>`<li><a class="rlink" href="#read=${it[7]}">${esc(it[1])}</a></li>`).join('')}</ol></div>`;
+ for(const s of c.subs){if(!s.items.length)continue;const sid=cid+'/'+slug(s.sub);
+  h+=`<div class="sub"${s.sub?` id="${V}-${cid}-${slug(s.sub)}"`:''}>`+(s.sub?`<div class="sh"><span class="t">${esc(s.sub)}</span>${votes('subcategory',sid,c.cat+' › '+s.sub)}</div>`:'');
+  s.items.forEach((it,i)=>h+=row(it,i>=5?'more':'',V,c.cat+(s.sub?' › '+s.sub:'')));
+  if(s.items.length>5)h+=`<button class="mt">…more (${s.items.length-5})</button>`;
+  h+=`</div>`;}
+ h+=`</div></section>`;}
+return h}
+let VIEWS=Array.isArray(DATA)?[['all','',DATA]]:DATA.views;
+let html='';
+VIEWS.forEach((v,i)=>html+=`<div class="view" data-v="${v[0]}" ${i?'hidden':''}>${renderCats(v[2],v[0])}</div>`);
+document.getElementById('m').innerHTML=html;
+
+document.querySelectorAll('.ch').forEach(e=>{e.dataset.bound='1';e.addEventListener('click',ev=>{if(ev.target.closest('.v'))return;e.parentElement.classList.toggle('closed')})});
+document.querySelectorAll('.mt').forEach(b=>{b.dataset.bound='1';b.addEventListener('click',()=>{const s=b.parentElement;s.classList.toggle('open');b.textContent=s.classList.contains('open')?'less':`…more (${s.querySelectorAll('.more').length})`})});
+const key=(l,i)=>`fb:${FEED}:${DATE}:${l}:${i}`;
+const LK='likes:v1',UK='likes:unliked',lget=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return {}}},lset=(k,o)=>localStorage.setItem(k,JSON.stringify(o));
+function likeSync(v,on){if(v.dataset.level!=='story')return;const L=lget(LK),U=lget(UK),d=v.dataset,id=d.id;
+ if(on){if(!L[id])L[id]={id,title:d.title,url:d.url,img:d.img,desc:d.desc,source:d.src,date:DATE,dt:d.dt,feed:FEED,feedname:FEEDNAME,cat:d.cat,ts:Date.now()};delete U[id]}
+ else{delete L[id];U[id]=Date.now()}
+ lset(LK,L);lset(UK,U)}
+document.querySelectorAll('.v').forEach(v=>{if(v.dataset.bound)return;v.dataset.bound='1';const {level,id,title}=v.dataset;const st=localStorage.getItem(key(level,id));
+ if(st)v.querySelectorAll(`[data-d="${st}"]`).forEach(b=>b.classList.add('on'));
+ if(st==='up'&&level==='story'&&!lget(LK)[id])likeSync(v,true);
+ v.querySelectorAll('button').forEach(b=>b.addEventListener('click',async ev=>{ev.stopPropagation();
+  const was=b.classList.contains('on');const vote=was?'clear':b.dataset.d;
+  document.querySelectorAll(`.v[data-level="${level}"][data-id="${id}"]`).forEach(w=>w.querySelectorAll('button').forEach(x=>x.classList.toggle('on',!was&&x.dataset.d===vote)));
+  was?localStorage.removeItem(key(level,id)):localStorage.setItem(key(level,id),vote);
+  if(level==='story')likeSync(v,vote==='up');
+  try{await fetch('feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({feed:FEED,date:DATE,level,id,title,vote})})}catch(e){}
+ }))});
+const icon={up:'👍',neutral:'●',down:'👎'};
+document.getElementById('send').addEventListener('click',()=>{const lines=[],seen=new Set();
+ document.querySelectorAll('.v').forEach(v=>{const k=key(v.dataset.level,v.dataset.id);if(seen.has(k))return;seen.add(k);const s=localStorage.getItem(k);if(s)lines.push(`${icon[s]} ${s} | ${v.dataset.level} ${v.dataset.id}: ${v.dataset.title}`)});
+ if(!lines.length){alert('No votes yet.');return}
+ const body=`feed: ${FEEDNAME}\ndate: ${DATE}\n\n`+lines.join('\n');
+ if(!REPO||REPO.startsWith('__')){navigator.clipboard&&navigator.clipboard.writeText(body);alert('Feedback copied to clipboard:\n\n'+body);return}
+ window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent((FEED==='news'?'Global News':FEED==='papers'?'Research Papers':'SciTech')+' feedback '+DATE)}&body=${encodeURIComponent(body)}`,'_blank');});
+
+/* ---- two-level pinned nav ---- */
+const defaultCut=VIEWS[0][0];
+let cut=defaultCut,sec='',sub='';
+let lastSpy='';
+const cats=()=>(VIEWS.find(v=>v[0]===cut)||VIEWS[0])[2];
+const catBySlug=s=>cats().find(c=>slug(c.cat)===s);
+const namedSubs=c=>(c?c.subs:[]).filter(s=>s.sub&&s.items.length);
+const UNFOLD='(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4)';
+function setPinH(){const unfolded=window.matchMedia(UNFOLD).matches;const el=document.getElementById(unfolded?'pin':'stick')||document.getElementById('pin');if(!el)return;const h=Math.round((el.getBoundingClientRect().height||el.offsetHeight||0));document.documentElement.style.setProperty('--pin-h',h+'px')}
+if(window.ResizeObserver){const _pinRO=new ResizeObserver(()=>setPinH());const _p=document.getElementById('pin'),_s=document.getElementById('stick');if(_p)_pinRO.observe(_p);if(_s)_pinRO.observe(_s)}
+function parseHash(){
+  const h=location.hash.slice(1);
+  if(!h)return {cut:null,sec:'',sub:'',el:'',read:''};
+  if(/^(cut|sec|sub|view|read)=/.test(h)){const p=new URLSearchParams(h);return {cut:p.get('cut')||p.get('view')||null,sec:p.get('sec')||'',sub:p.get('sub')||'',el:'',read:p.get('read')||''}}
+  return {cut:null,sec:'',sub:'',el:h,read:''};
+}
+function writeHash(push){
+  const p=new URLSearchParams();
+  if(cut!==defaultCut)p.set('cut',cut);
+  if(sec)p.set('sec',sec);
+  if(sub)p.set('sub',sub);
+  const next=p.toString()?('#'+p.toString()):(location.pathname+location.search);
+  const cur=location.hash|| (location.pathname+location.search);
+  if(cur===next)return;
+  (push?history.pushState:history.replaceState).call(history,null,'',next);
+}
+function revealRow(el){if(!el)return;if(el.classList.contains('more')){const s=el.closest('.sub');if(s){s.classList.add('open');const b=s.querySelector('.mt');if(b)b.textContent='less'}}}
+function scrollToId(id,smooth){const el=document.getElementById(id);if(!el)return false;revealRow(el);el.scrollIntoView({block:'start',behavior:smooth?'smooth':'auto'});return true}
+function inSubMode(){return !!(sec&&namedSubs(catBySlug(sec)).length)}
+function renderNav(){
+  const cutslot=document.getElementById('cutslot');
+  if(VIEWS.length>1){
+    cutslot.hidden=false;
+    cutslot.innerHTML=VIEWS.map(v=>`<button type="button" data-cut="${esc(v[0])}" class="${v[0]===cut?'on':''}">${esc(v[1])}</button>`).join('');
+    cutslot.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.cut===cut)return;cut=b.dataset.cut;sec='';sub='';apply(true,true);scrollTo(0,0)});
+  }else cutslot.hidden=true;
+  const crumb=document.getElementById('crumb');
+  const parts=[`<a href="../">Morning Briefing</a>`];
+  parts.push(sec?`<a href="#" data-back="feed">${esc(FEEDNAME)}</a>`:`<span class="here">${esc(FEEDNAME)}</span>`);
+  if(sec){const c=catBySlug(sec);parts.push(`<span class="here">${esc(c?c.cat:sec)}</span>`)}
+  crumb.innerHTML=parts.join('<span class="sep"> › </span>');
+  crumb.hidden=!sec;
+  const back=crumb.querySelector('[data-back=feed]');
+  if(back)back.onclick=e=>{e.preventDefault();sec='';sub='';apply(true,true);scrollTo(0,0)};
+  const secs=document.getElementById('secs');
+  const mode=inSubMode()?'sub':'sec';
+  const tabs=mode==='sub'
+    ?[{id:'',name:'All'},...namedSubs(catBySlug(sec)).map(s=>({id:slug(s.sub),name:s.sub}))]
+    :[{id:'',name:'All'},...cats().map(x=>({id:slug(x.cat),name:label(x.cat)}))];
+  const cur=mode==='sub'?sub:sec;
+  secs.innerHTML=tabs.map(t=>`<button type="button" data-mode="${mode}" data-id="${esc(t.id)}" class="${t.id===cur?'on':''}">${esc(t.name)}</button>`).join('');
+  secs.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    const id=b.dataset.id;
+    if(mode==='sub'){
+      sub=id;writeHash(true);renderNav();
+      id?scrollToId(cut+'-'+sec+'-'+id,true):document.querySelector(`.view[data-v="${cut}"] section:not([hidden])`)?.scrollIntoView({block:'start',behavior:'smooth'});
+    }else{
+      sec=id;sub='';apply(true,true);scrollTo(0,0);
+    }
+  });
+  lastSpy=cur;
+  setPinH();
+  requestAnimationFrame(scrollActiveTab);
+}
+function scrollActiveTab(){
+  const el=document.querySelector('#secs .on')||document.querySelector('#secs .spy');
+  if(el)el.scrollIntoView({inline:'center',block:'nearest'});
+}
+function apply(doHash,push){
+  document.querySelectorAll('.view').forEach(v=>v.hidden=v.dataset.v!==cut);
+  const root=document.querySelector(`.view[data-v="${cut}"]`);
+  if(root)root.querySelectorAll(':scope > section').forEach(s=>{
+    const cid=s.id.slice(cut.length+1);
+    const on=!sec||cid===sec;
+    s.hidden=!on;
+    if(on)s.classList.remove('closed');
+  });
+  try{localStorage.setItem('view:'+FEED,cut)}catch(e){}
+  renderNav();
+  if(doHash!==false)writeHash(!!push);
+  setPinH();
+}
+function applyFromHash(){
+  const st=parseHash();
+  if(st.cut&&VIEWS.some(v=>v[0]===st.cut))cut=st.cut;
+  else{try{const pv=localStorage.getItem('view:'+FEED);if(pv&&VIEWS.some(v=>v[0]===pv))cut=pv}catch(e){}}
+  sec=st.sec&&catBySlug(st.sec)?st.sec:'';
+  sub=sec&&st.sub&&namedSubs(catBySlug(sec)).some(s=>slug(s.sub)===st.sub)?st.sub:'';
+  apply(false);
+  if(st.read){openReader(st.read,false);return}
+  if(document.body.classList.contains('reading'))closeReader(true);
+  if(st.el)requestAnimationFrame(()=>scrollToId(st.el,false));
+  else if(sub)requestAnimationFrame(()=>scrollToId(cut+'-'+sec+'-'+sub,false));
+}
+document.querySelectorAll('.top a').forEach(a=>a.addEventListener('click',e=>{
+  const href=a.getAttribute('href')||'';
+  if(/read=/.test(href))return;
+  const id=href.slice(1);const el=document.getElementById(id);if(!el)return;
+  e.preventDefault();
+  const section=el.closest('section');
+  if(sec&&section&&section.hidden){sec='';sub='';apply(true,true)}
+  scrollToId(id,true);
+}));
+function spy(){
+  if(sec&&!inSubMode())return;
+  const mode=inSubMode()?'sub':'sec';
+  const pinH=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pin-h'))||0;
+  const y=pinH+20;
+  let nodes;
+  if(mode==='sec'){
+    const root=document.querySelector(`.view[data-v="${cut}"]`);if(!root)return;
+    nodes=[...root.querySelectorAll(':scope > section')].filter(s=>!s.hidden).map(s=>({id:s.id.slice(cut.length+1),el:s}));
+  }else{
+    nodes=namedSubs(catBySlug(sec)).map(s=>({id:slug(s.sub),el:document.getElementById(cut+'-'+sec+'-'+slug(s.sub))}));
+  }
+  let active='';
+  for(const n of nodes){if(!n.el)continue;if(n.el.getBoundingClientRect().top<=y)active=n.id}
+  document.querySelectorAll('#secs button').forEach(b=>{
+    if(b.dataset.mode!==mode)return;
+    b.classList.toggle('on',b.dataset.id===active);
+  });
+  if(active!==lastSpy){lastSpy=active;scrollActiveTab()}
+}
+const pin=document.getElementById('pin');
+const onScroll=()=>{if(pin)pin.classList.toggle('scrolled',scrollY>16);setPinH();spy()};
+addEventListener('scroll',onScroll,{passive:true});
+addEventListener('resize',()=>{setPinH();scrollActiveTab()});
+addEventListener('hashchange',applyFromHash);
+addEventListener('popstate',applyFromHash);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{setPinH();spy()});
+
+/* ---- intraday refresh ---- */
+function fmtHM(iso){if(!iso)return '';try{const d=new Date(iso);return d.toLocaleTimeString('en-CA',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'America/Toronto'})}catch(e){return ''}}
+function setUpdated(iso){const el=document.getElementById('updated');if(!el||!iso)return;el.textContent='Updated '+fmtHM(iso);el.hidden=false;el.dateTime=iso}
+function toast(msg){let el=document.getElementById('toast');if(!el){el=document.createElement('div');el.id='toast';document.body.appendChild(el)}el.textContent=msg;el.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.remove('show'),2800)}
+function allStoryIds(){const s=new Set();(function walk(x){if(Array.isArray(x)&&typeof x[4]==='string'&&x[4].startsWith('http')&&x[7])s.add(x[7]);else if(Array.isArray(x))x.forEach(walk);else if(x&&typeof x==='object')Object.values(x).forEach(walk)})(typeof DATA!=='undefined'?DATA:[]);return s}
+function bindVotes(root){(root||document).querySelectorAll('.v').forEach(v=>{if(v.dataset.bound)return;v.dataset.bound='1';
+  const {level,id,title}=v.dataset;const st=localStorage.getItem(key(level,id));
+  if(st)v.querySelectorAll(`[data-d="${st}"]`).forEach(b=>b.classList.add('on'));
+  if(st==='up'&&level==='story'&&!lget(LK)[id])likeSync(v,true);
+  v.querySelectorAll('button').forEach(b=>b.addEventListener('click',async ev=>{ev.stopPropagation();
+    const was=b.classList.contains('on');const vote=was?'clear':b.dataset.d;
+    document.querySelectorAll(`.v[data-level="${level}"][data-id="${id}"]`).forEach(w=>w.querySelectorAll('button').forEach(x=>x.classList.toggle('on',!was&&x.dataset.d===vote)));
+    was?localStorage.removeItem(key(level,id)):localStorage.setItem(key(level,id),vote);
+    if(level==='story')likeSync(v,vote==='up');
+    try{await fetch('feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({feed:FEED,date:DATE,level,id,title,vote})})}catch(e){}
+  }));
+});}
+function appendItem(story){
+  const item=[story.n||0,story.title,story.desc||'',story.src||'',story.url,story.dt||'',story.img||'',story.id,story.added_at||'',true];
+  if(item[7])STORY[item[7]]=item;
+  const catName=story.cat||story.region||'';
+  const subName=story.sub||'';
+  const topicName=story.topic||'';
+  function into(list,cName,sName){
+    if(!Array.isArray(list))return false;
+    let c=list.find(x=>x.cat===cName);
+    if(!c){c={cat:cName,subs:[]};list.push(c)}
+    let s=c.subs.find(z=> (z.sub||'')===(sName||''));
+    if(!s){s={sub:sName||'',items:[]};c.subs.push(s)}
+    if(s.items.some(it=>it[7]===item[7]))return false;
+    // next display number
+    const maxN=Math.max(0,...(function collect(o,a){if(Array.isArray(o)&&typeof o[7]==='string')a.push(+o[0]||0);else if(Array.isArray(o))o.forEach(x=>collect(x,a));else if(o&&typeof o==='object')Object.values(o).forEach(x=>collect(x,a));return a})(DATA,[]));
+    item[0]=maxN+1;
+    s.items.push(item);
+    return {c,s,item};
+  }
+  const views=Array.isArray(DATA)?[['all','',DATA]]:DATA.views;
+  const placed=[];
+  if(!Array.isArray(DATA)){
+    const rv=views.find(v=>v[0]==='region'); if(rv) placed.push(['region',into(rv[2],story.region||catName,'')]);
+    const tv=views.find(v=>v[0]==='topic'); if(tv) placed.push(['topic',into(tv[2],topicName||catName,'')]);
+  }else{
+    placed.push(['all',into(DATA,catName,subName)]);
+  }
+  // paint into any already-rendered matching sub
+  placed.forEach(([V,info])=>{
+    if(!info)return;
+    const {c,s,item}=info;
+    const root=document.querySelector(`.view[data-v="${V}"]`)||document.querySelector('.view');
+    if(!root)return;
+    const sec=root.querySelector(`:scope > section[id="${CSS.escape(V+'-'+slug(c.cat))}"]`);
+    if(!sec){ // new section — rebuild this view
+      const view=VIEWS.find(v=>v[0]===V); if(!view)return;
+      const wrap=document.querySelector(`.view[data-v="${V}"]`);
+      if(wrap){wrap.innerHTML=renderCats(view[2],V);bindCh(wrap);bindVotes(wrap)}
+      return;
+    }
+    const body=sec.querySelector('.body');
+    let subEl=[...sec.querySelectorAll('.sub')].find(el=>{
+      if(!s.sub)return !el.querySelector('.sh');
+      return el.id===`${V}-${slug(c.cat)}-${slug(s.sub)}`;
+    });
+    if(!subEl){
+      subEl=document.createElement('div'); subEl.className='sub';
+      if(s.sub)subEl.id=`${V}-${slug(c.cat)}-${slug(s.sub)}`;
+      subEl.innerHTML=(s.sub?`<div class="sh"><span class="t">${esc(s.sub)}</span>${votes('subcategory',slug(c.cat)+'/'+slug(s.sub),c.cat+' › '+s.sub)}</div>`:'');
+      body.appendChild(subEl);
+    }
+    const html=row(item,s.items.length>5?'more fresh':'fresh',V,c.cat+(s.sub?' › '+s.sub:''));
+    const mt=subEl.querySelector('.mt');
+    if(mt){mt.insertAdjacentHTML('beforebegin',html);const extra=subEl.querySelectorAll('.more').length;mt.textContent=subEl.classList.contains('open')?'less':`…more (${extra})`}
+    else{
+      subEl.insertAdjacentHTML('beforeend',html);
+      if(s.items.length>5){const b=document.createElement('button');b.className='mt';b.textContent=`…more (${s.items.length-5})`;b.addEventListener('click',()=>{subEl.classList.toggle('open');b.textContent=subEl.classList.contains('open')?'less':`…more (${subEl.querySelectorAll('.more').length})`});subEl.appendChild(b)}
+    }
+    bindVotes(subEl);
+  });
+}
+function bindCh(root){(root||document).querySelectorAll('.ch').forEach(e=>{if(e.dataset.bound)return;e.dataset.bound='1';e.addEventListener('click',ev=>{if(ev.target.closest('.v'))return;e.parentElement.classList.toggle('closed')})});
+ (root||document).querySelectorAll('.mt').forEach(b=>{if(b.dataset.bound)return;b.dataset.bound='1';b.addEventListener('click',()=>{const s=b.parentElement;s.classList.toggle('open');b.textContent=s.classList.contains('open')?'less':`…more (${s.querySelectorAll('.more').length})`})})}
+let refreshing=false;
+async function refreshNews(opts){const quiet=opts&&opts.quiet;if(refreshing)return;refreshing=true;
+  const btn=document.getElementById('refresh'), bar=document.getElementById('refresh-bar');
+  if(btn)btn.classList.add('busy'); if(bar){bar.hidden=false;bar.classList.add('on')}
+  try{
+    const j=await fetch('latest.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
+    if(j.date&&j.date>DATE){toast('New edition available');location.reload();return}
+    const have=allStoryIds();
+    const fresh=(j.stories||[]).filter(s=>s&&s.id&&!have.has(s.id));
+    fresh.forEach(appendItem);
+    if(fresh.length){renderNav();setPinH()}
+    setUpdated(j.updated_at);
+    if(!quiet||fresh.length)toast(fresh.length?(fresh.length+' new '+(fresh.length===1?'story':'stories')):('Up to date · updated '+fmtHM(j.updated_at)));
+  }catch(e){if(!quiet)toast('Could not refresh')}
+  finally{refreshing=false;if(btn)btn.classList.remove('busy');if(bar){bar.classList.remove('on');bar.hidden=true}}
+}
+const _rb=document.getElementById('refresh'); if(_rb)_rb.addEventListener('click',()=>refreshNews());
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refreshNews({quiet:true})});
+// pull-to-refresh (standalone PWA has no Safari reload)
+let ptrY=0, ptring=false;
+addEventListener('touchstart',e=>{if(scrollY>2||refreshing)return;const t=e.target;if(t&&t.closest&&t.closest('#pin,#stick,#refresh'))return;ptrY=e.touches[0].clientY;ptring=true},{passive:true});
+addEventListener('touchmove',e=>{if(!ptring)return;const dy=e.touches[0].clientY-ptrY;if(dy>72&&scrollY<2){ptring=false;refreshNews()}},{passive:true});
+addEventListener('touchend',()=>{ptring=false},{passive:true});
+bindCh();
+bindVotes(document);
+// ----- in-app reader -----
+const STORY={};
+(function indexStories(){
+  const views=Array.isArray(DATA)?[['all','',DATA]]:DATA.views;
+  for(const v of views)for(const c of (v[2]||[]))for(const s of (c.subs||[]))for(const it of (s.items||[]))if(it&&it[7])STORY[it[7]]=it;
+})();
+let readerPushed=false, listScroll=0, readerId='';
+function readerHash(id){
+  const h=location.hash.slice(1);
+  if(h&&/^(cut|sec|sub|view|read)=/.test(h)){const p=new URLSearchParams(h);p.set('read',id);return '#'+p.toString()}
+  return '#read='+encodeURIComponent(id);
+}
+function stripReadHash(){
+  const st=parseHash();
+  if(!st.read)return location.pathname+location.search+(location.hash||'');
+  const h=location.hash.slice(1);
+  if(/^(cut|sec|sub|view|read)=/.test(h)){const p=new URLSearchParams(h);p.delete('read');const q=p.toString();return q?('#'+q):(location.pathname+location.search)}
+  return location.pathname+location.search;
+}
+function closeReader(fromPop){
+  if(!document.body.classList.contains('reading')&&!readerId)return;
+  if(!fromPop && readerPushed){history.back();return}
+  document.body.classList.remove('reading');
+  const panel=document.getElementById('reader'); if(panel)panel.hidden=true;
+  readerId=''; readerPushed=false;
+  requestAnimationFrame(()=>{scrollTo(0,listScroll||0)});
+}
+function renderReader(rec, item){
+  const title=rec.title||(item&&item[1])||'';
+  const src=rec.source||(item&&item[3])||'';
+  const url=rec.url||(item&&item[4])||'#';
+  const by=rec.byline||'';
+  const date=rec.date||(item&&item[5])||'';
+  const sum=rec.summary||(item&&item[2])||'';
+  const img=rec.image||(rec.thumb?('../img/'+rec.thumb):'')||(item&&item[6]?('../img/'+item[6]):'');
+  const id=rec.id||(item&&item[7])||'';
+  document.getElementById('rsrc').textContent=src;
+  const orig=document.getElementById('rorig'); orig.href=url; orig.hidden=!url||url==='#';
+  document.getElementById('rvotes').innerHTML=votes('story',id,title,` data-url="${esc(url)}"`);
+  bindVotes(document.getElementById('rvotes'));
+  let body='';
+  if(title)body+=`<h1>${esc(title)}</h1>`;
+  if(by||date)body+=`<p class="rby">${by?esc(by):''}${by&&date?' · ':''}${date?`<span class="rdate">${esc(date)}</span>`:''}</p>`;
+  if(img)body+=`<img class="rhero" src="${esc(img)}" alt="">`;
+  if(rec.status==='full'&&rec.html){
+    body+=`<div class="rhtml">${rec.html}</div>`;
+  }else{
+    const why=rec.reason==='paywall'?'This article looks paywalled or limited at the source.':
+              rec.reason==='blocked'?'The publisher blocked a full-text copy.':
+              'A full-text version was not available.';
+    body+=`<div class="rnote">${why} <a href="${esc(url)}" target="_blank" rel="noopener">Open the original at ${esc(src||'the source')}</a>.</div>`;
+    if(sum)body+=`<p class="rsum">${esc(sum)}</p>`;
+  }
+  const box=document.getElementById('rbody');
+  box.classList.remove('loading');
+  box.innerHTML=body;
+}
+async function openReader(id,push){
+  if(!id)return;
+  if(document.body.classList.contains('reading')&&readerId===id&&!push)return;
+  if(!document.body.classList.contains('reading'))listScroll=scrollY;
+  readerId=id;
+  document.body.classList.add('reading');
+  const panel=document.getElementById('reader'); if(panel)panel.hidden=false;
+  const box=document.getElementById('rbody');
+  box.classList.add('loading'); box.innerHTML='<div class="rspinner" role="status" aria-label="Loading article"></div>';
+  document.getElementById('rsrc').textContent='';
+  document.getElementById('rvotes').innerHTML='';
+  const item=STORY[id];
+  if(item){
+    document.getElementById('rsrc').textContent=item[3]||'';
+    const orig=document.getElementById('rorig'); orig.href=item[4]||'#'; orig.hidden=!item[4];
+    document.getElementById('rvotes').innerHTML=votes('story',id,item[1]||'',` data-url="${esc(item[4]||'')}"`);
+    bindVotes(document.getElementById('rvotes'));
+  }
+  if(push){readerPushed=true;history.pushState({read:id},'',readerHash(id))}
+  else readerPushed=false;
+  try{
+    const rec=await fetch('../articles/'+DATE+'/'+id+'.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
+    if(readerId!==id)return;
+    renderReader(rec,item);
+  }catch(e){
+    if(readerId!==id)return;
+    renderReader({id,status:'fallback',reason:'blocked',title:item?item[1]:'',source:item?item[3]:'',url:item?item[4]:'',summary:item?item[2]:'',date:item?item[5]:'',html:'',thumb:item?item[6]:''},item);
+  }
+  const scrollBox=document.getElementById('rbody');
+  if(scrollBox)scrollBox.scrollTop=0;
+  if(!window.matchMedia('(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4)').matches)scrollTo(0,0);
+}
+document.getElementById('rback').addEventListener('click',()=>closeReader(false));
+function storyIdFromEvent(e){
+  if(e.target.closest('.v,.mt,.ch,.unl,#rback,#rorig,.rorig'))return '';
+  const a=e.target.closest('a.rlink');
+  const row=e.target.closest('.row');
+  if(a){
+    const href=a.getAttribute('href')||'';
+    const m=/read=([^&]+)/.exec(href);
+    if(m)return decodeURIComponent(m[1]);
+  }
+  if(row)return row.getAttribute('data-id')||((row.id||'').split('-s')[1]||'');
+  return '';
+}
+function onStoryActivate(e){
+  const id=storyIdFromEvent(e); if(!id)return;
+  e.preventDefault();
+  if(e.stopPropagation)e.stopPropagation();
+  openReader(id,true);
+}
+const _main=document.getElementById('m');
+_main.addEventListener('click',onStoryActivate);
+
+applyFromHash();
+onScroll();
+</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/morning-briefing/sw.js?v=20261211-0819',{scope:'/morning-briefing/'}).then(function(r){r.update();if(r.waiting)r.waiting.postMessage('skipWaiting')}).catch(function(){});navigator.serviceWorker.addEventListener('controllerchange',function(){if(sessionStorage.getItem('sw-rel')===BUILD)return;sessionStorage.setItem('sw-rel',BUILD);location.reload()});}</script></body></html>
