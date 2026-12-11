@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated_at": "2026-12-11T15:27:47-0500",
+ "updated_at": "2026-12-11T16:23:41-0500",
  "built_at": "2026-12-11T05:47:23-0500",
  "stories": [
   {
@@ -2001,6 +2001,20 @@
    "img": "31c74951dd.jpg",
    "id": "u31c74951dd",
    "added_at": "2026-12-11T09:22:48-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 144,
+   "title": "South-east Asia data centres caught in crossfire of US-China chip war",
+   "desc": "South-east Asia rolled out the red carpet for data centres. Now comes the reckoning.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/asia/se-asia/south-east-asia-data-centres-caught-in-crossfire-of-us-china-chip-war",
+   "dt": "Dec 11",
+   "img": "1674656691.jpg",
+   "id": "u1674656691",
+   "added_at": "2026-12-11T16:23:41-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
