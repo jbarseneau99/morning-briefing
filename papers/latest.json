@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated_at": "2026-12-10T20:25:14-0500",
+ "updated_at": "2026-12-10T21:27:49-0500",
  "built_at": "2026-12-10T05:45:00-0500",
  "stories": [
   {
@@ -837,6 +837,22 @@
   },
   {
    "n": 53,
+   "title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
+   "desc": "Photolithography and wafer inspection are critical to integrated circuit manufacturing, and their throughput depends on the acceleration and control performance of the wafer and reticle stages. To meet rising productivity demands, next-generation precision mot",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.15882",
+   "dt": "Dec 9",
+   "img": "",
+   "id": "u0ec116699c",
+   "added_at": "2026-12-10T21:27:49-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
    "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
    "desc": "Extracellular vesicles from activated macrophages of young donors enhance mRNA vaccine responses in aged mice by transiently improving dendritic cell function.",
    "src": "Nature",
@@ -852,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 55,
    "title": "Rapid global growth and intensification of dengue since 1990",
    "desc": "A reconstructed global dengue record shows a 33.9-fold rise in reported cases since 1990, with faster expansion in recently affected regions and increasingly synchronized epidemic cycles worldwide.",
    "src": "Nature",
@@ -868,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
    "desc": "A single injection of a miniaturized SHANK3 transgene reduced  behavioural and neural abnormalities in mouse and marmoset models of autism spectrum disorder.",
    "src": "Nature",
@@ -884,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
    "desc": "A cGAS–STING–MEF2C regulatory axis links ageing-associated innate immune signalling to impaired clearance of microglial amyloid-β, and targeting cGAS–STING restores protective microglial function in models of…",
    "src": "Nature",
@@ -900,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
    "desc": "A palaeogenomic analysis of 51 ancient dog genomes uncovers the genetic history leading to modern dog breeds in Europe, and reveals that some were already well established hundreds of years before the breeds were…",
    "src": "Nature",
@@ -916,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design",
    "desc": "Denoising generative models have been proven effective in structure-based drug design (SBDD), yet aligning them with molecular properties via gradient guidance or direct preference optimization often suffers from biased value…",
    "src": "arXiv",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "MM-PET-AI: Unified Whole-Body Lesion Segmentation across FDG, DOTATATE, and PSMA PET/CT",
    "desc": "Whole-body PET/CT interpretation is laborious because lesions are spatially dispersed and radiotracer biodistribution is heterogeneous, motivating generalizable automated segmentation.",
    "src": "arXiv",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "CIDER: Progressive Cell-Conditioning for Drug Synergy Prediction",
    "desc": "Drug synergy prediction aims to determine whether a drug pair produces synergistic effects in a specific cellular context.",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics",
    "desc": "Solving the Poisson-Boltzmann (PB) equation at every step of molecular dynamics is too costly, so implicit-solvent simulations typically use generalized Born (GB) approximations.",
    "src": "arXiv",
@@ -980,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "VoltEDA: Nonlinear Electrodermal Activity Decomposition Using Volterra-Laguerre Modeling",
    "desc": "Common decomposition methods for electrodermal activity (EDA), which reflects sympathetic sudomotor activity, assume linear driver-response dynamics. We developed VoltEDA, a Volterra-Laguerre framework modeling nonlinear interactions among delayed sudomotor in",
    "src": "arXiv",
