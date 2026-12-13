@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated_at": "2026-12-13T07:27:36-0500",
+ "updated_at": "2026-12-13T08:16:34-0500",
  "built_at": "2026-12-13T05:29:37-0500",
  "stories": [
   {
@@ -355,6 +355,34 @@
   },
   {
    "n": 26,
+   "title": "Rare Rosser's sac spider discovered in Wales for the first time",
+   "desc": "A Rosser's sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 13",
+   "img": "b099076cfc.jpg",
+   "id": "ub099076cfc",
+   "added_at": "2026-12-13T08:16:34-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 27,
+   "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
+   "desc": "In \"The Man Who Broke Reality: Niels Bohr and the Making of Modern Physics,\" historian Phillip Ball recounts the fight to define the underlying nature of reality that would guide physics for a century.",
+   "src": "Live Science",
+   "url": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality",
+   "dt": "Dec 13",
+   "img": "aeaa3b2aaa.jpg",
+   "id": "uaeaa3b2aaa",
+   "added_at": "2026-12-13T08:16:34-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 28,
    "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
    "desc": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
    "src": "STAT",
@@ -368,7 +396,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 27,
+   "n": 29,
    "title": "At ASH, excitement over Beam's sickle cell candidate and advances in multiple myeloma",
    "desc": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
    "src": "STAT",
@@ -382,7 +410,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 28,
+   "n": 30,
    "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
    "desc": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it.",
    "src": "ScienceDaily",
@@ -396,7 +424,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 29,
+   "n": 31,
    "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
    "desc": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
    "src": "WIRED",
@@ -410,7 +438,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 30,
+   "n": 32,
    "title": "Smaller bites, more protein: US fast food adapts to weight-loss drugs",
    "desc": "About 40 million Americans now take GLP-1 drugs such as Ozempic, Wegovy and Mounjaro.",
    "src": "The Straits Times",
@@ -424,7 +452,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 31,
+   "n": 33,
    "title": "Creatine may help build muscle and strength even without exercise",
    "desc": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program.",
    "src": "ScienceDaily",
@@ -438,7 +466,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 32,
+   "n": 34,
    "title": "Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
    "desc": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
    "src": "STAT",
@@ -452,7 +480,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 33,
+   "n": 35,
    "title": "Malaysian drug kingpin Devid Udin spent a week in hiding before his arrest",
    "desc": "He hid in a rented house in Kalimantan before his arrest.",
    "src": "The Straits Times",
@@ -466,7 +494,21 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 34,
+   "n": 36,
+   "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+   "desc": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+   "src": "Spaceflightnow",
+   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+   "dt": "Dec 13",
+   "img": "f932f359ab.jpg",
+   "id": "uf932f359ab",
+   "added_at": "2026-12-13T08:16:34-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Biology & Medicine"
+  },
+  {
+   "n": 37,
    "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
    "desc": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals.",
    "src": "ScienceDaily",
@@ -480,7 +522,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 35,
+   "n": 38,
    "title": "Voyager 1 resumes talking to engineers after a computer reset",
    "desc": "Have you tried turning it off and on again? Allow two days for a reply",
    "src": "The Register",
@@ -494,7 +536,7 @@
    "sub": "Space"
   },
   {
-   "n": 36,
+   "n": 39,
    "title": "AI is Speeding Up SpaceX Engineering",
    "desc": "Starbase pads can be built in a little over a year and will soon get built in under a year. Gigabays are being built in about a year. SpaceX is working on disrupting construction processes as well.",
    "src": "Nextbigfuture",
@@ -508,7 +550,7 @@
    "sub": "Space"
   },
   {
-   "n": 37,
+   "n": 40,
    "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
    "desc": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
    "src": "Space.com",
@@ -522,7 +564,7 @@
    "sub": "Space"
   },
   {
-   "n": 38,
+   "n": 41,
    "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
    "desc": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.",
    "src": "Space.com",
@@ -536,7 +578,7 @@
    "sub": "Space"
   },
   {
-   "n": 39,
+   "n": 42,
    "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
    "desc": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
    "src": "NPR",
@@ -550,7 +592,7 @@
    "sub": "Space"
   },
   {
-   "n": 40,
+   "n": 43,
    "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
    "desc": "On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.",
    "src": "Space.com",
@@ -564,7 +606,21 @@
    "sub": "Space"
   },
   {
-   "n": 41,
+   "n": 44,
+   "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
+   "desc": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
+   "src": "Space.com",
+   "url": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
+   "dt": "Dec 13",
+   "img": "875af424d6.jpg",
+   "id": "u875af424d6",
+   "added_at": "2026-12-13T08:16:34-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 45,
    "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
    "desc": "Collectively, the two companies’ AI-generated proofs could rewrite our theory of numbers and how they work",
    "src": "Scientific American",
@@ -578,7 +634,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 42,
+   "n": 46,
    "title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions",
    "desc": "LG Display will unveil a Real-Face Display for humanoid robots at CES 2027.",
    "src": "Prnewswire",
@@ -592,7 +648,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 43,
+   "n": 47,
    "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
    "desc": "The humanoid robotics industry is moving beyond technology demonstrations and proof-of-concept (POC) trials toward actual commercial deployment.",
    "src": "DigiTimes",
@@ -606,7 +662,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 44,
+   "n": 48,
    "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
    "desc": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
    "src": "The New York Times",
@@ -620,7 +676,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 45,
+   "n": 49,
    "title": "Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’",
    "desc": "Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.",
    "src": "The New York Times",
@@ -634,7 +690,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 46,
+   "n": 50,
    "title": "How AI deepfakes are being used against Arab women",
    "desc": "Arab women say they have few legal protections when deepfakes are used against them.",
    "src": "Al Jazeera",
@@ -648,7 +704,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 47,
+   "n": 51,
    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
    "desc": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
    "src": "WIRED",
@@ -662,7 +718,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 48,
+   "n": 52,
    "title": "The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion | Fortune",
    "desc": "Tech bond issuance funding AI infrastructure has slowed as rates rise and credit spreads widen.",
    "src": "Fortune",
@@ -676,7 +732,21 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 49,
+   "n": 53,
+   "title": "My Take | Was the Industrial Revolution good for ordinary people? It depends",
+   "desc": "The BBC recently held a panel debate on the promise and perils of artificial intelligence. Referring to the history of Western technologies, panellist and academic Louisa Munch caused an online stir by saying, “They were saying before about how these technological advancements improve living standar",
+   "src": "South China Morning Post",
+   "url": "https://www.scmp.com/opinion/world-opinion/article/3377696/was-industrial-revolution-good-ordinary-people-it-depends",
+   "dt": "Dec 13",
+   "img": "1413fd11f6.jpg",
+   "id": "u1413fd11f6",
+   "added_at": "2026-12-13T08:16:34-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 54,
    "title": "UK nuclear agency says ‘cyber security incident’ is contained",
    "desc": "The UK Atomic Energy Authority closed some of its Microsoft services as a precautionary measure.",
    "src": "The Straits Times",
@@ -690,7 +760,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 50,
+   "n": 55,
    "title": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates — thousands march to protest being '",
    "desc": "Irish families and households are reeling from increasing electricity costs associated with demand from AI data centers. A new report says Half of Dublin’s energy and 23% of Irish supply goes to data centers.",
    "src": "Tomshardware",
@@ -704,7 +774,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 51,
+   "n": 56,
    "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
    "desc": "This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that success is fueling a global expansion of the startup EV brand as it eyes its next million ! more…",
    "src": "Electrek",
@@ -718,7 +788,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 52,
+   "n": 57,
    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
    "desc": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from IVECO – each packing more than 1,100 peak hp from its zero-emission…",
    "src": "Electrek",
@@ -732,7 +802,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 53,
+   "n": 58,
    "title": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
    "desc": "Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days of operation over the last twelve months.",
    "src": "Electrek",
@@ -746,7 +816,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 54,
+   "n": 59,
    "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery? - Engadget",
    "desc": "Is your MacBook Pro's battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.",
    "src": "Engadget",
@@ -760,7 +830,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 55,
+   "n": 60,
    "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
    "desc": "Researcher finds numerical fingerprints of export-controlled Blackwell chips in six Chinese open-weight models.",
    "src": "IEEE Spectrum",
@@ -774,7 +844,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 56,
+   "n": 61,
    "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results, challenges AMD's X3D — unreleased next-ge",
    "desc": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9 9950X3D2.",
    "src": "Tomshardware",
@@ -788,7 +858,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 57,
+   "n": 62,
    "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader — late 1980s word processor for Windows runs in a",
    "desc": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
    "src": "Tomshardware",
@@ -802,7 +872,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 58,
+   "n": 63,
    "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple - Engadget",
    "desc": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
    "src": "Engadget",
@@ -816,7 +886,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 59,
+   "n": 64,
    "title": "Huawei says Ascend shipments topped one million, beat expectations",
    "desc": "Huawei's Eric Xu warns surging memory chip prices and weak demand could hurt its device business.",
    "src": "Theedgemalaysia",
@@ -825,6 +895,20 @@
    "img": "",
    "id": "ua0405b12ac",
    "added_at": "2026-12-13T07:27:36-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 65,
+   "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve — resellers already ask a steep premium despite no-profit",
+   "desc": "Five TSMC Lego sets are up for pre-order on the official employee store.",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+   "dt": "Dec 13",
+   "img": "d343c8ed07.jpg",
+   "id": "ud343c8ed07",
+   "added_at": "2026-12-13T08:16:34-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
