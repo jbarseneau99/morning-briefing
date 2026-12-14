@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated_at": "2026-12-13T21:21:03-0500",
+ "updated_at": "2026-12-13T22:21:02-0500",
  "built_at": "2026-12-13T05:29:37-0500",
  "stories": [
   {
@@ -421,6 +421,70 @@
   },
   {
    "n": 27,
+   "title": "A Species-Space Parallel Algorithm for Multi-Species Plasma Fluid Simulations",
+   "desc": "Plasma simulations are essential for understanding discharge behavior and optimizing semiconductor manufacturing processes. Fast simulations enable efficient exploration of operating conditions and process optimization. However, sequential species equations li",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18075",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u65f7db9629",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 28,
+   "title": "The Simplex Potts Machine for Combinatorial Optimization",
+   "desc": "Combinatorial optimization (CO) lies at the core of numerous scientific and industrial challenges. Ising machines (IMs) are promising hardware accelerators for CO, but they rely on binary decision variables. In contrast, many complex CO problems are naturally ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18439",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "ud88cc27672",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 29,
+   "title": "Magnonic Electron Micro-Optics for Ultrafast Transmission Electron Microscopy",
+   "desc": "Ultrafast transmission electron microscopy (UTEM) combines sub-nanometer spatial resolution with femtosecond temporal resolution and has emerged as a powerful dynamic imaging technique for studying ultrafast transient processes on atomic length scales. Here, w",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18152",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u84b8d2a09e",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 30,
+   "title": "PKURF: A Kinetic Full Wave Solver with FDFD Method",
+   "desc": "Ion cyclotron resonance heating (ICRH) heats ions directly in magnetic confinement fusion devices and supports plasma heating and current drive.Full wave solvers for ICRH must combine accurate kinetic physics with efficient numerical solution.The difficulty is",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18133",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u99d58e7628",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 31,
    "title": "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times",
    "desc": "A distributed quantum computer is composed of modules that can be fabricated, tested and replaced independently, but distributing entanglement between them can slow down quantum algorithms.",
    "src": "arXiv",
@@ -436,7 +500,7 @@
    "topic": ""
   },
   {
-   "n": 28,
+   "n": 32,
    "title": "The Power of Depth in QAOA",
    "desc": "We establish a query-complexity hierarchy for the quantum approximate optimization algorithm (QAOA). For every fixed $p\\geq1$, we construct a classically hard ensemble of oracle objectives $C$ on $N$-bit strings.",
    "src": "arXiv",
@@ -452,7 +516,7 @@
    "topic": ""
   },
   {
-   "n": 29,
+   "n": 33,
    "title": "Joint Optimization of Shallow Clifford Measurements for Molecular Energy Estimation",
    "desc": "Estimating molecular energies on quantum computers requires coordinating circuit selection with shot allocation.",
    "src": "arXiv",
@@ -468,7 +532,7 @@
    "topic": ""
   },
   {
-   "n": 30,
+   "n": 34,
    "title": "Security evaluation framework for integrated photonic components in quantum key distribution",
    "desc": "Integrated photonics provides a promising platform for compact, robust, and scalable quantum key distribution (QKD) systems.",
    "src": "arXiv",
@@ -484,7 +548,7 @@
    "topic": ""
   },
   {
-   "n": 31,
+   "n": 35,
    "title": "Exact Activation Boundaries and Robust Certification of Genuine Multipartite Steering",
    "desc": "Genuine multipartite entanglement (GME) cannot always be certified when some measurement devices are uncharacterised. We determine three exact boundaries for its certification through genuine multipartite steering (GMS).",
    "src": "arXiv",
@@ -500,7 +564,7 @@
    "topic": ""
   },
   {
-   "n": 32,
+   "n": 36,
    "title": "An alternative approach to nonlocality: The one-sided Bell polytope",
    "desc": "Local correlations are usually described by the local polytope, the set of correlations that admit a local hidden-variable model.",
    "src": "arXiv",
@@ -516,7 +580,7 @@
    "topic": ""
   },
   {
-   "n": 33,
+   "n": 37,
    "title": "All the linear entropies of three quantum systems",
    "desc": "Given a multipartite quantum systems, what are the allowed quantum entropies of its marginals? This question has a long history, in particular for the von Neumann entropy in form of the entropy cone.",
    "src": "arXiv",
@@ -532,7 +596,7 @@
    "topic": ""
   },
   {
-   "n": 34,
+   "n": 38,
    "title": "Multipath Interference of Every Finite Order with Commuting Arm Controls",
    "desc": "Exact quantum two-path faces are compatible with Sorkin interference of every finite order under commuting arm controls.",
    "src": "arXiv",
@@ -548,7 +612,7 @@
    "topic": ""
   },
   {
-   "n": 35,
+   "n": 39,
    "title": "Does quantum wave-particle duality relation warrant nonclassicality?",
    "desc": "We answer this question affirmatively. Wave--particle duality captures quantum complementarity via a trade-off between which-path information and interference visibility.",
    "src": "arXiv",
@@ -564,7 +628,7 @@
    "topic": ""
   },
   {
-   "n": 36,
+   "n": 40,
    "title": "Gabor transform on the two-sphere: covariant positive quantization and optimal windows",
    "desc": "Spherical harmonic modulations of rotated windows form a continuous Parseval frame on $Λ\\times S^2$, with $Λ$ labelling spherical harmonics.",
    "src": "arXiv",
@@ -580,7 +644,7 @@
    "topic": ""
   },
   {
-   "n": 37,
+   "n": 41,
    "title": "Quantification of ionic losses in perovskite solar cells by experimentally determining the \"ion-free\" voltage",
    "desc": "Lead halide perovskites are mixed ionic-electronic conductors, and their mobile ions remain a critical concern for the development of commercial perovskite solar cells (PSCs).",
    "src": "arXiv",
@@ -596,7 +660,7 @@
    "topic": ""
   },
   {
-   "n": 38,
+   "n": 42,
    "title": "Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices",
    "desc": "Neuromorphic devices with the ability to mimic synaptic plasticity and associative learning of the human brain offer promising opportunities for design and fabrication of artificial intelligence-based hardware system.",
    "src": "arXiv",
@@ -612,7 +676,7 @@
    "topic": ""
   },
   {
-   "n": 39,
+   "n": 43,
    "title": "Bias-Tunable Single-Photodiode Computational Spectrometer",
    "desc": "Computational spectrometers replace dispersive optics with detectors whose spectral responses are typically fixed at fabrication.",
    "src": "arXiv",
@@ -628,7 +692,7 @@
    "topic": ""
   },
   {
-   "n": 40,
+   "n": 44,
    "title": "Josephson Solitonic Insulator in Tl$_2$Ba$_2$CuO$_{6+δ}$",
    "desc": "Superconductivity owes its name to its most celebrated property, electric currents that flow without loss.",
    "src": "arXiv",
@@ -644,7 +708,7 @@
    "topic": ""
   },
   {
-   "n": 41,
+   "n": 45,
    "title": "Giant exchange interaction in an excitonic insulator monolayer",
    "desc": "The excitonic insulator is the long sought-after permanent Bose-Einstein condensate of excitons, electron-hole pairs bound by Coulomb interactions, which promises novel forms of superfluidity.",
    "src": "arXiv",
@@ -660,7 +724,7 @@
    "topic": ""
   },
   {
-   "n": 42,
+   "n": 46,
    "title": "Symmetry-driven Multipiezo Effect with Five Coexisting Responses in Janus Cr2XYO Altermagnets",
    "desc": "First-principles calculations show that Janus Cr2XYO (X/Y = S, Se, Te) monolayers, which are thermally, dynamically, and mechanically stable and retain the Neel antiferromagnetic order together with the nonrelativistic spin…",
    "src": "arXiv",
@@ -676,7 +740,7 @@
    "topic": ""
   },
   {
-   "n": 43,
+   "n": 47,
    "title": "Low-noise erbium-doped NALM fiber laser with dispersion wedges for precision applications",
    "desc": "In this work, we propose and experimentally investigate a low-noise figure-9 erbium-doped fiber laser mode-locked via a nonlinear amplifying loop mirror (NALM).",
    "src": "arXiv",
@@ -692,7 +756,7 @@
    "topic": ""
   },
   {
-   "n": 44,
+   "n": 48,
    "title": "Group-theoretical Hamiltonian framework for Q-factor scaling and classification of bound states in the continuum",
    "desc": "We reveal the unified origin behind previously distinct Q-factor scaling laws of bound states in the continuum.",
    "src": "arXiv",
@@ -708,7 +772,7 @@
    "topic": ""
   },
   {
-   "n": 45,
+   "n": 49,
    "title": "Cooperative optical probing of magnetic polymorphism in A-type layered antiferromagnets",
    "desc": "Layered antiferromagnets provide a unique platform for exploring magnetic polymorphism arising from the layer degree of freedom, where increasing layer number leads to a rapidly expanding landscape of layer-dependent magnetic…",
    "src": "arXiv",
@@ -724,7 +788,7 @@
    "topic": ""
   },
   {
-   "n": 46,
+   "n": 50,
    "title": "Mechanical and Structural Properties of Ultra-Low-Density Silica Aerogels Prepared by a Thermally Assisted One-Step TMOS Route",
    "desc": "Silica aerogels are relevant for diverse applications particularly studies of superfluid $^3$He imbibed within that require detailed control and characterization of the aerogel growth.",
    "src": "arXiv",
@@ -740,7 +804,87 @@
    "topic": ""
   },
   {
-   "n": 47,
+   "n": 51,
+   "title": "Data-Driven Optimisation-Based Point-to-Point Iterative Learning Control with Faster Convergence",
+   "desc": "In repetitive tasks such as spot welding, a robot must position its end-effector accurately at a few target instants while keeping the tracking error within a prescribed envelope throughout the motion. These requirements motivate point-to-point iterative learn",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18313",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "uacb8277bb3",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 52,
+   "title": "Microcontroller-Based Automatic Winding System for Improved Accuracy and Productivity in Coil Manufacturing",
+   "desc": "Manual coil winding for small transformers, motors and inductors suffers from inaccurate turn counts, non-uniform wire pitch and low throughput, while commercial CNC winders are too expensive for small-scale production and teaching laboratories. This paper pre",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18242",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u1370f0796f",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 53,
+   "title": "Opening a New Frontier for the Periodic Table: A Modern-Day Alchemy Overlooked for Half a Century - Double Glow Plasma Surface Metallurgy Technology",
+   "desc": "For over a century, plasma surface alloying has been constrained by a fundamental bottleneck: the vast majority of metallic elements could not undergo surface alloying reactions, substantially hindering advances in surface physics and chemistry of materials. T",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17888",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "uc86beca096",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
+   "title": "Continuous Manufacturing, Dynamic Control, and Array Synchronization of Long Supercoiled Artificial Muscle",
+   "desc": "Supercoiled artificial muscles are a type of twisted and coiled polymer actuators (TCPA) which offer advantages over their monocoiled counterparts in antagonistic and cyclic robotic uses. These advantages stem from their nonlinear force--displacement response ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17746",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "ue7b40c38e4",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 55,
+   "title": "A physics-informed neural network solver for isentropic Navier-Stokes flows",
+   "desc": "The isentropic Navier-Stokes equations provide a velocity-pressure formulation to study coupled flow and acoustic phenomena. The fidelity of physics-informed neural networks (PINNs) in reproducing vortex shedding and associated pressure fluctuations within thi",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17511",
+   "dt": "Dec 10",
+   "img": "",
+   "id": "u83bec5ca88",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 56,
    "title": "One-Year Survival After Acute-Care Hospitalization for Uterine, Tubo-Ovarian, and Cervical Malignancies: Cox Regression, Restricted Mean Survival Time, and Hierarchical Bayesian Time-Varying Survival Modeling",
    "desc": "Background: Population-based cancer survival estimates may not reflect prognosis after acute hospitalization, when metastatic disease, comorbidity, and emergency presentation shape short-term outcomes.",
    "src": "arXiv",
@@ -756,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 48,
+   "n": 57,
    "title": "Persistent and Changing Higher-Order Dependence in Dynamic Vine Copulas",
    "desc": "A change in association between two signals can reflect a change in their conditional relationship or in the mix of shared states. A dynamic vine copula builds a joint distribution from time-varying pair copulas.",
    "src": "arXiv",
@@ -772,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 49,
+   "n": 58,
    "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
    "desc": "Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limited. Here we introduce FragBART, to our knowledge the first encoder-decoder molecular generator pre",
    "src": "arXiv",
@@ -788,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 50,
+   "n": 59,
    "title": "Canine extrahepatic portosystemic shunt attenua-tion modeled with one-dimensional computational fluid dynamics",
    "desc": "Congenital extrahepatic portosystemic shunts (EHPSS) are vascular anomalies characterized by an abnormal vessel that connects the portal and systemic venous circulations. EHPSS are most com-mon in puppies of small, purebred dog breeds, and surgical attenuation",
    "src": "arXiv",
@@ -804,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 51,
+   "n": 60,
    "title": "The Structure of Natural Action Predicts Physical Perception",
    "desc": "Human perception extends far beyond the particular experiences from which it develops. How the statistical structure of experience supports generalization across distinct physical events remains a fundamental problem in cognitive science. Here we show that the",
    "src": "arXiv",
@@ -820,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 61,
    "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
    "desc": "Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling. While many generative systems rely on $S",
    "src": "arXiv",
@@ -829,6 +973,70 @@
    "img": "",
    "id": "u4f811001c0",
    "added_at": "2026-12-13T21:21:03-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 62,
+   "title": "Estimation of Internodal Connectivity from Seizure Progression",
+   "desc": "Stereo-EEG (sEEG) is used to map the epileptic network before epilepsy surgery, but clinical analysis usually stops at the seizure onset zone (SOZ), and the network through which seizures spread is rarely described. We estimate the directed connectivity betwee",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18426",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u3d41387a2d",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 63,
+   "title": "Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease",
+   "desc": "Amyloid (A$β$) and misfolded tau (Tau) proteins spread through the brain's anatomical connections and drive the atrophy and clinical decline of Alzheimer's disease. Recently developed network models reproduce this spreading, but do not predict when a patient w",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18360",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u2d61e98c77",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 64,
+   "title": "About a third of the disagreement in odor descriptions is stable and personal",
+   "desc": "Odor perception is often studied through the use of descriptors, yet people describe the same odor differently. Whether this disagreement is noise around a shared percept or a stable property of each person bears on how perception maps onto language and what a",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18190",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "ue343e2dfb2",
+   "added_at": "2026-12-13T22:21:02-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 65,
+   "title": "Inferring cell-cell signaling interaction by integrating spatiotemporal dynamics of gene expression and cell morphology",
+   "desc": "Intercellular signal transduction, where ligands bind to receptors to trigger cellular responses, is a crucial regulatory mechanism for a wide range of physiological processes. However, constrained by the molecular complexity and technological difficulties, it",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18157",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u09e5324bf1",
+   "added_at": "2026-12-13T22:21:02-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",
