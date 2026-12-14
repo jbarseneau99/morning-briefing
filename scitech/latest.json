@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated_at": "2026-12-13T20:19:47-0500",
+ "updated_at": "2026-12-13T21:21:03-0500",
  "built_at": "2026-12-13T05:29:37-0500",
  "stories": [
   {
@@ -789,6 +789,20 @@
   },
   {
    "n": 57,
+   "title": "China: 16 dead in earthquake in Gansu, state media report",
+   "desc": "Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 13",
+   "img": "77774f89e0.jpg",
+   "id": "u77774f89e0",
+   "added_at": "2026-12-13T21:21:03-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Earth & Climate"
+  },
+  {
+   "n": 58,
    "title": "Crystal Palace beat Manchester United 2-1 in EPL relegation upset",
    "desc": "Bottom-of-the-table Crystal Palace move level on points with Man United in latest shock for Premier League giants.",
    "src": "Al Jazeera",
@@ -802,7 +816,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "Voyager 1 resumes talking to engineers after a computer reset",
    "desc": "Have you tried turning it off and on again? Allow two days for a reply",
    "src": "The Register",
@@ -816,7 +830,7 @@
    "sub": "Space"
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "AI is Speeding Up SpaceX Engineering",
    "desc": "Starbase pads can be built in a little over a year and will soon get built in under a year. Gigabays are being built in about a year. SpaceX is working on disrupting construction processes as well.",
    "src": "Nextbigfuture",
@@ -830,7 +844,7 @@
    "sub": "Space"
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
    "desc": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
    "src": "Space.com",
@@ -844,7 +858,7 @@
    "sub": "Space"
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
    "desc": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.",
    "src": "Space.com",
@@ -858,7 +872,7 @@
    "sub": "Space"
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
    "desc": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
    "src": "NPR",
@@ -872,7 +886,7 @@
    "sub": "Space"
   },
   {
-   "n": 63,
+   "n": 64,
    "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
    "desc": "On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.",
    "src": "Space.com",
@@ -886,7 +900,7 @@
    "sub": "Space"
   },
   {
-   "n": 64,
+   "n": 65,
    "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
    "desc": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
    "src": "Space.com",
@@ -900,7 +914,7 @@
    "sub": "Space"
   },
   {
-   "n": 65,
+   "n": 66,
    "title": "Israel to probe October 7 failures",
    "desc": "Israeli Prime Minister Gadi Eisenkot says his new government will launch an inquiry into the security failures that led to the Hamas attacks of October 7. He plans to put the proposal to a vote at Monday’s cabinet meeting. His coalition partners had pledged to establish a state commission of inquiry",
    "src": "France 24",
@@ -914,7 +928,7 @@
    "sub": "Space"
   },
   {
-   "n": 66,
+   "n": 67,
    "title": "Could a Spacecraft Surf Its Own Gravitational Waves?",
    "desc": "The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That’s the case for rocket fuel, xenon, or even light itself in the case of a “photon rocket” that pushes itself by shining a laser beam as its engine. But there’s another potential method a rea",
    "src": "Universetoday",
@@ -928,7 +942,7 @@
    "sub": "Space"
   },
   {
-   "n": 67,
+   "n": 68,
    "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
    "desc": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
    "src": "Space.com",
@@ -942,7 +956,7 @@
    "sub": "Space"
   },
   {
-   "n": 68,
+   "n": 69,
    "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
    "desc": "Collectively, the two companies’ AI-generated proofs could rewrite our theory of numbers and how they work",
    "src": "Scientific American",
@@ -956,7 +970,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 69,
+   "n": 70,
    "title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions",
    "desc": "LG Display will unveil a Real-Face Display for humanoid robots at CES 2027.",
    "src": "Prnewswire",
@@ -970,7 +984,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 70,
+   "n": 71,
    "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
    "desc": "The humanoid robotics industry is moving beyond technology demonstrations and proof-of-concept (POC) trials toward actual commercial deployment.",
    "src": "DigiTimes",
@@ -984,7 +998,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 71,
+   "n": 72,
    "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
    "desc": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
    "src": "The New York Times",
@@ -998,7 +1012,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 72,
+   "n": 73,
    "title": "Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’",
    "desc": "Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.",
    "src": "The New York Times",
@@ -1012,7 +1026,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 73,
+   "n": 74,
    "title": "How AI deepfakes are being used against Arab women",
    "desc": "Arab women say they have few legal protections when deepfakes are used against them.",
    "src": "Al Jazeera",
@@ -1026,7 +1040,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 74,
+   "n": 75,
    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
    "desc": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
    "src": "WIRED",
@@ -1040,7 +1054,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 75,
+   "n": 76,
    "title": "The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion | Fortune",
    "desc": "Tech bond issuance funding AI infrastructure has slowed as rates rise and credit spreads widen.",
    "src": "Fortune",
@@ -1054,7 +1068,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 76,
+   "n": 77,
    "title": "My Take | Was the Industrial Revolution good for ordinary people? It depends",
    "desc": "The BBC recently held a panel debate on the promise and perils of artificial intelligence. Referring to the history of Western technologies, panellist and academic Louisa Munch caused an online stir by saying, “They were saying before about how these technological advancements improve living standar",
    "src": "South China Morning Post",
@@ -1068,7 +1082,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 77,
+   "n": 78,
    "title": "AI is changing how shoppers find gifts this holiday season",
    "desc": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
    "src": "CNBC",
@@ -1082,7 +1096,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 78,
+   "n": 79,
    "title": "UK nuclear agency says ‘cyber security incident’ is contained",
    "desc": "The UK Atomic Energy Authority closed some of its Microsoft services as a precautionary measure.",
    "src": "The Straits Times",
@@ -1096,7 +1110,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 79,
+   "n": 80,
    "title": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates — thousands march to protest being '",
    "desc": "Irish families and households are reeling from increasing electricity costs associated with demand from AI data centers. A new report says Half of Dublin’s energy and 23% of Irish supply goes to data centers.",
    "src": "Tomshardware",
@@ -1110,7 +1124,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 80,
+   "n": 81,
    "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
    "desc": "This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that success is fueling a global expansion of the startup EV brand as it eyes its next million ! more…",
    "src": "Electrek",
@@ -1124,7 +1138,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 81,
+   "n": 82,
    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
    "desc": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from IVECO – each packing more than 1,100 peak hp from its zero-emission…",
    "src": "Electrek",
@@ -1138,7 +1152,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 82,
+   "n": 83,
    "title": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
    "desc": "Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days of operation over the last twelve months.",
    "src": "Electrek",
@@ -1152,7 +1166,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 83,
+   "n": 84,
    "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery? - Engadget",
    "desc": "Is your MacBook Pro's battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.",
    "src": "Engadget",
@@ -1166,7 +1180,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 84,
+   "n": 85,
    "title": "How cold is too cold for your iPhone? - Engadget",
    "desc": "Using your iPhone in the freezing cold once or twice probably won't break it, but repeated exposure could mean premature battery replacement.",
    "src": "Engadget",
@@ -1180,7 +1194,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 85,
+   "n": 86,
    "title": "How to easily factory reset your MacBook Pro - Engadget",
    "desc": "Even Apple's flagship laptops can malfunction and a factory reset if the nuclear option when nothing else has worked. Thankfully, triggering one is easy.",
    "src": "Engadget",
@@ -1194,7 +1208,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 86,
+   "n": 87,
    "title": "What to do if your Samsung Weather app is showing the wrong location - Engadget",
    "desc": "Stuck with the wrong forecast on your Galaxy phone? Here's how to fix Samsung Weather's location by adjusting permissions, GPS, battery and widgets.",
    "src": "Engadget",
@@ -1208,7 +1222,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 87,
+   "n": 88,
    "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
    "desc": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
    "src": "CNBC",
@@ -1222,7 +1236,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 88,
+   "n": 89,
    "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
    "desc": "Researcher finds numerical fingerprints of export-controlled Blackwell chips in six Chinese open-weight models.",
    "src": "IEEE Spectrum",
@@ -1236,7 +1250,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 89,
+   "n": 90,
    "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results, challenges AMD's X3D — unreleased next-ge",
    "desc": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9 9950X3D2.",
    "src": "Tomshardware",
@@ -1250,7 +1264,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 90,
+   "n": 91,
    "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader — late 1980s word processor for Windows runs in a",
    "desc": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
    "src": "Tomshardware",
@@ -1264,7 +1278,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple - Engadget",
    "desc": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
    "src": "Engadget",
@@ -1278,7 +1292,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "Huawei says Ascend shipments topped one million, beat expectations",
    "desc": "Huawei's Eric Xu warns surging memory chip prices and weak demand could hurt its device business.",
    "src": "Theedgemalaysia",
@@ -1292,7 +1306,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve — resellers already ask a steep premium despite no-profit",
    "desc": "Five TSMC Lego sets are up for pre-order on the official employee store.",
    "src": "Tomshardware",
@@ -1306,7 +1320,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 94,
+   "n": 95,
    "title": "Co-founder of China's leading chipmaker says country is now five or six years behind TSMC, collapsing from one year at its best — SMIC blame",
    "desc": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
    "src": "Tomshardware",
@@ -1320,7 +1334,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 95,
+   "n": 96,
    "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
    "desc": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
    "src": "Marketwatch",
@@ -1334,7 +1348,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 96,
+   "n": 97,
    "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
    "desc": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
    "src": "CNBC",
@@ -1348,7 +1362,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 97,
+   "n": 98,
    "title": "The feds went after Nintendo’s ‘lockout chip,’ and the chip won",
    "desc": "In December 1989, a congressman asked the Justice Department to investigate Nintendo's lockout chip, which kept unlicensed games off the NES. The same fight over who controls a platform is now playing out with Amazon and AI shopping agents. Read More",
    "src": "GeekWire",
