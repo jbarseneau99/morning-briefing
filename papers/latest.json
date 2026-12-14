@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T07:24:56-0500",
+ "updated_at": "2026-12-14T08:17:23-0500",
  "built_at": "2026-12-14T05:31:14-0500",
  "stories": [
   {
@@ -453,6 +453,38 @@
   },
   {
    "n": 29,
+   "title": "Correcting for additive noise and fluctuations in correlation functions",
+   "desc": "Correlations of random variables are measured all across physics and are standard measures when it comes to the characterization of many-body systems. These correlations are often quantified by the normalized $k^\\mathrm{th}$-order correlation functions $g^{(k)",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18120",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u0efa634088",
+   "added_at": "2026-12-14T08:17:23-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 30,
+   "title": "Grant-guided pivot research fosters impactful exploration in science",
+   "desc": "Science faces a persistent tension between the individual benefits of specialization and the collective need to explore emerging frontiers and address societal challenges. When scientists pivot into new areas, the citation impact of their work typically decrea",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.18059",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u493da4b385",
+   "added_at": "2026-12-14T08:17:23-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 31,
    "title": "Universal logic with the toric code",
    "desc": "In this work, we introduce a novel technique we call cylindrisation to decouple the two logical qubits of the toric code during syndrome extraction, and present a unified framework for addressable logic with the toric code.",
    "src": "arXiv",
@@ -468,7 +500,7 @@
    "topic": ""
   },
   {
-   "n": 30,
+   "n": 32,
    "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
    "desc": "We prove an optimal scaling law for the minimum blocklength of permutation-invariant (PI) quantum codes.",
    "src": "arXiv",
@@ -484,7 +516,7 @@
    "topic": ""
   },
   {
-   "n": 31,
+   "n": 33,
    "title": "Experimental Demonstration of Long-Distance Air-to-Ground Photon-Ion Interaction",
    "desc": "The realization of long-distance quantum networks poses one of the main challenges in establishing a global quantum internet.",
    "src": "arXiv",
@@ -500,7 +532,7 @@
    "topic": ""
   },
   {
-   "n": 32,
+   "n": 34,
    "title": "Fidelity estimation of $T$-gate networks with stabilizer operations",
    "desc": "In fault-tolerant architectures based on injected magic states, non-Clifford $T$ gates can dominate resource costs and logical errors, and their errors may be coherent, correlated between uses, and carried from one use to the…",
    "src": "arXiv",
@@ -516,7 +548,7 @@
    "topic": ""
   },
   {
-   "n": 33,
+   "n": 35,
    "title": "Photon-number fluctuations and exact capacity corrections for quantum optical communication",
    "desc": "Quantum optical channel capacities allow for arbitrarily long transmissions and require reliable decoding, whereas practical links use finite blocks and tolerate a specified decoding error.",
    "src": "arXiv",
@@ -532,7 +564,7 @@
    "topic": ""
   },
   {
-   "n": 34,
+   "n": 36,
    "title": "Multifractality meets Quantum Designs",
    "desc": "Ensembles of random states that reproduce the first $k$ moments of the Haar measure, known as quantum state $k$-designs, are a central resource in quantum information and a hallmark of ergodicity.",
    "src": "arXiv",
@@ -548,7 +580,7 @@
    "topic": ""
   },
   {
-   "n": 35,
+   "n": 37,
    "title": "Additive Combinatorics and Quantum Information Theory",
    "desc": "In recent years, deep connections have emerged between quantum information theory and additive combinatorics, yielding new algorithms and mathematical insights in both fields.",
    "src": "arXiv",
@@ -564,7 +596,7 @@
    "topic": ""
   },
   {
-   "n": 36,
+   "n": 38,
    "title": "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes",
    "desc": "We establish a new framework for nonergodic quantum dynamics: many-body chiral pinning.",
    "src": "arXiv",
@@ -580,7 +612,7 @@
    "topic": ""
   },
   {
-   "n": 37,
+   "n": 39,
    "title": "Quantum Correlations Beyond Entanglement Generated in a Raman-Driven Quantum Beat Laser",
    "desc": "Entanglement and quantum discord characterize distinct forms of quantum correlations that serve as resources in various quantum information processing protocols.",
    "src": "arXiv",
@@ -596,7 +628,7 @@
    "topic": ""
   },
   {
-   "n": 38,
+   "n": 40,
    "title": "Quantum selection of classical attractors",
    "desc": "Multistable quantum systems with identical phase-space drift and diffusion can select different stationary states, even in the semiclassical limit.",
    "src": "arXiv",
@@ -612,7 +644,7 @@
    "topic": ""
   },
   {
-   "n": 39,
+   "n": 41,
    "title": "$^{229}$Th Nuclear Transition in CaF$_2$: Inhomogeneous Broadening, Linear Quadrupole Stark Effect and Site Symmetry Identification",
    "desc": "Solid-state nuclear clocks based on $^{229}$Th-doped CaF$_2$ are limited by the host crystal: each quadrupole line is inhomogeneously broadened to tens or hundreds of kilohertz, far above the natural linewidth, with a width…",
    "src": "arXiv",
@@ -628,7 +660,7 @@
    "topic": ""
   },
   {
-   "n": 40,
+   "n": 42,
    "title": "Inverse design of graphen-based subwavelength photothermoelectric detectors",
    "desc": "Graphene photodetectors with geometrically designed metal contacts provide a zero-bias photothermoelectric response and are now realized systematically from the infrared to the sub-terahertz range.",
    "src": "arXiv",
@@ -644,7 +676,7 @@
    "topic": ""
   },
   {
-   "n": 41,
+   "n": 43,
    "title": "Low-Scaling $G_0W_0$ with Real-Space Resolution of the Identity for Thousands of Atoms",
    "desc": "The $GW$ approximation predicts electron addition and removal energies accurately, but its computational cost prohibits its application to many systems of interest.",
    "src": "arXiv",
@@ -660,7 +692,7 @@
    "topic": ""
   },
   {
-   "n": 42,
+   "n": 44,
    "title": "Unveiling the ultrafast multicomponent decay dynamics of Frenkel excitons at an organic semiconductor/metal interface",
    "desc": "Understanding how excitons relax at organic-metal interfaces is key to designing efficient hybrid semiconductor devices.",
    "src": "arXiv",
@@ -676,7 +708,7 @@
    "topic": ""
   },
   {
-   "n": 43,
+   "n": 45,
    "title": "Surface $p$-wave magnetism in Mn$_5$Si$_3$",
    "desc": "Antiferromagnets with parity-time-reversal PT symmetry constitute an abundant class of magnetic materials. However, PT symmetry enforces Kramers spin degeneracy, seemingly precluding unconventional spin-splitting phenomena.",
    "src": "arXiv",
@@ -692,7 +724,7 @@
    "topic": ""
   },
   {
-   "n": 44,
+   "n": 46,
    "title": "Laser Background Suppression in High-NA Resonant Dark-Field Microscopy through Controlled Pupil Underfilling",
    "desc": "Resonant spectroscopy of solid-state quantum emitters typically requires rejection of laser light at the same wavelength as the desired optical signal.",
    "src": "arXiv",
@@ -708,7 +740,7 @@
    "topic": ""
   },
   {
-   "n": 45,
+   "n": 47,
    "title": "Soft point-contact spectroscopy of the superconducting gap in WBe$_2$",
    "desc": "The superconducting state of WBe$_2$ has recently been established through transport and thermodynamic measurements, but its superconducting energy gap has not yet been directly characterized spectroscopically.",
    "src": "arXiv",
@@ -724,7 +756,7 @@
    "topic": ""
   },
   {
-   "n": 46,
+   "n": 48,
    "title": "Self-similar quantum behavior in zigzag-edged graphene Sierpinski gaskets",
    "desc": "In this work, we construct graphene Sierpinski gasket (G-SG) fractals with zigzag-edged pores using a bottom-up self-similar iteration scheme.",
    "src": "arXiv",
@@ -740,7 +772,7 @@
    "topic": ""
   },
   {
-   "n": 47,
+   "n": 49,
    "title": "An average-atom formulation of angular-dependent potentials for random alloys",
    "desc": "Average-atom interatomic potentials describe random substitutional alloys by effective host atoms, making configurationally averaged properties accessible without extensive sampling.",
    "src": "arXiv",
@@ -756,7 +788,7 @@
    "topic": ""
   },
   {
-   "n": 48,
+   "n": 50,
    "title": "Gray Soliton Lattice Emerging from the Helical State of Rashba Superconductors",
    "desc": "Rashba superconductors under a magnetic field host finite-momentum superconductivity, which has attracted renewed attention as an intrinsic mechanism of the superconducting diode effect.",
    "src": "arXiv",
@@ -772,7 +804,7 @@
    "topic": ""
   },
   {
-   "n": 49,
+   "n": 51,
    "title": "Benchmarking Language Models on Registered Clinical Trial Analyses",
    "desc": "Most benchmarks for trial outcome prediction label whole trials, which needs a curator to decide whether a program succeeded.",
    "src": "arXiv",
@@ -788,7 +820,7 @@
    "topic": ""
   },
   {
-   "n": 50,
+   "n": 52,
    "title": "Molly.jl: flexible, fast and differentiable molecular simulation",
    "desc": "Molecular dynamics (MD) is a computational technique to explore the movement and interaction of atoms, from noble gases to biological macromolecules. Molly.jl is a pure Julia package for MD.",
    "src": "arXiv",
@@ -804,7 +836,7 @@
    "topic": ""
   },
   {
-   "n": 51,
+   "n": 53,
    "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly",
    "desc": "Symptomatic Alzheimer's disease (AD) is associated with cortical hyperexcitability, likely reflecting neuronal dysfunction. It is not known how early these alterations emerge.",
    "src": "arXiv",
@@ -820,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 54,
    "title": "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony",
    "desc": "The axon initial segment (AIS) is a specialized axonal compartment where action potentials are initiated.",
    "src": "arXiv",
@@ -836,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 55,
    "title": "Drought-Responsive Gene Regulation Prediction in Multi-Variety Rice Using Promoter Motif Counts and Biological Context Embeddings",
    "desc": "We address the binary classification problem of predicting drought-responsive gene regulation direction (up- vs. down-regulated) in rice from 1,000 bp promoter sequences and biological context metadata.",
    "src": "arXiv",
@@ -852,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 56,
    "title": "Conformity and Independence in Collective Search",
    "desc": "Many biological processes are triggered by the first of many searchers to find a target. Such redundancy is thought to make search fast and precise, but these benefits assume independent searchers.",
    "src": "arXiv",
