@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T10:30:58-0500",
+ "updated_at": "2026-12-14T11:25:17-0500",
  "built_at": "2026-12-14T05:31:14-0500",
  "stories": [
   {
@@ -244,7 +244,7 @@
    "sub": ""
   },
   {
-   "n": 46,
+   "n": 47,
    "title": "Nigeria is world's second deadliest country after Ukraine - Acled report",
    "desc": "Violence has also raised concerns ahead of the January 2027 presidential election.",
    "src": "BBC",
@@ -612,7 +612,7 @@
    "sub": ""
   },
   {
-   "n": 47,
+   "n": 48,
    "title": "Has Zambia's President Hakainde Hichilema gone from democratic darling to 'ruthless autocrat'?",
    "desc": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
    "src": "BBC",
@@ -628,7 +628,7 @@
    "sub": ""
   },
   {
-   "n": 48,
+   "n": 49,
    "title": "Somali Airlines relaunches after 35 years on the ground",
    "desc": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
    "src": "BBC",
@@ -772,7 +772,7 @@
    "sub": ""
   },
   {
-   "n": 49,
+   "n": 50,
    "title": "Players attack referee at a Uganda match over a decision dispute",
    "desc": "A fight broke out between a referee and a player at a football match in Uganda following a dispute",
    "src": "Al Jazeera",
@@ -788,7 +788,7 @@
    "sub": ""
   },
   {
-   "n": 50,
+   "n": 51,
    "title": "Drone attack on Sudan’s capital Khartoum kills one",
    "desc": "Sudanese military says drones were launched by the paramilitary Rapid Support Forces from Ethiopian territory.",
    "src": "Al Jazeera",
@@ -801,6 +801,38 @@
    "region": "Africa",
    "topic": "Geopolitics & conflict",
    "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 52,
+   "title": "School meals in Sudan become scarce, sparking fears about children’s health",
+   "desc": "Sudan has witnessed growing poverty, with tens of thousands of children going hungry.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+   "dt": "Dec 14",
+   "img": "9e5e364692.jpg",
+   "id": "u9e5e364692",
+   "added_at": "2026-12-14T11:25:17-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Society & justice",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 46,
+   "title": "Homes surrounded a Serbian explosives plant for decades. Then disaster struck",
+   "desc": "BELGRADE, Dec 14 - When a munitions factory exploded in Serbia on Saturday, sending deadly shockwaves across a suburb of Belgrade, it exposed a dangerous reality: the plant, which produces tons of explosives each week, was surrounded by hundreds of homes.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/europe/homes-surrounded-a-serbian-explosives-plant-for-decades-then-disaster-struck",
+   "dt": "Dec 14",
+   "img": "533f4408e5.jpg",
+   "id": "u533f4408e5",
+   "added_at": "2026-12-14T11:25:17-0500",
+   "new": true,
+   "region": "Asia-Pacific",
+   "topic": "Climate & disasters",
+   "cat": "Asia-Pacific",
    "sub": ""
   }
  ]
