@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T21:19:33-0500",
+ "updated_at": "2026-12-14T22:18:45-0500",
  "built_at": "2026-12-14T05:31:14-0500",
  "stories": [
   {
@@ -925,6 +925,22 @@
    "img": "",
    "id": "u83939f665f",
    "added_at": "2026-12-14T21:19:33-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 59,
+   "title": "jamica: A JAX-Based Implementation of Adaptive Mixture ICA with an MNE-Python Interface",
+   "desc": "Independent component analysis (ICA) is widely used in electroencephalography (EEG). Adaptive Mixture ICA (AMICA) learns the probability distribution of each source and can fit multiple ICA models, but is computationally demanding. We introduce jamica, an open",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.19610",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u458c1b4588",
+   "added_at": "2026-12-14T22:18:45-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",
