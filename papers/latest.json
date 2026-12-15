@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T20:19:15-0500",
+ "updated_at": "2026-12-14T21:19:33-0500",
  "built_at": "2026-12-14T05:31:14-0500",
  "stories": [
   {
@@ -893,6 +893,38 @@
    "img": "",
    "id": "u0bc7f87150",
    "added_at": "2026-12-14T05:32:58-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 57,
+   "title": "Turning AI success on human benchmarks into cognitive discovery",
+   "desc": "AI systems are increasingly succeeding on tests of mathematics, reasoning and creativity, while the urgent need to understand their behaviour is driving advances in mechanistic interpretability. This convergence creates an opportunity for behavioural science a",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.19611",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u926b9e1b3b",
+   "added_at": "2026-12-14T21:19:33-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 58,
+   "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+   "desc": "Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments, yet the two",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.19276",
+   "dt": "Dec 11",
+   "img": "",
+   "id": "u83939f665f",
+   "added_at": "2026-12-14T21:19:33-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",
