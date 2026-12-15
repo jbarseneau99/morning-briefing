@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T18:20:54-0500",
+ "updated_at": "2026-12-14T19:30:44-0500",
  "built_at": "2026-12-14T05:31:14-0500",
  "stories": [
   {
@@ -1805,6 +1805,20 @@
    "img": "133ee9f847.jpg",
    "id": "u133ee9f847",
    "added_at": "2026-12-14T10:30:58-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 130,
+   "title": "Rival firms look to take bites from Nvidia's market share",
+   "desc": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 14",
+   "img": "8f5298d218.jpg",
+   "id": "u8f5298d218",
+   "added_at": "2026-12-14T19:30:44-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
