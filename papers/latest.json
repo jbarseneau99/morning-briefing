@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated_at": "2026-12-15T05:27:27-0500",
+ "updated_at": "2026-12-15T07:24:26-0500",
  "built_at": "2026-12-15T05:40:00-0500",
  "stories": [
   {
@@ -453,6 +453,38 @@
   },
   {
    "n": 29,
+   "title": "Information Thermodynamics of Electronic Frequency and Phase Synchronization",
+   "desc": "We recently showed that when two electronic clocks tick at the same frequency, timekeeping precision can be transferred from the more precise clock to the less precise one through the acquisition of mutual information between their phases, and that this inform",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.22490",
+   "dt": "Dec 14",
+   "img": "",
+   "id": "ucb390c5519",
+   "added_at": "2026-12-15T07:24:26-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 30,
+   "title": "Near-field current cancellation signature of curve topology in space-filling patch antennas: A Lebesgue-Hilbert comparison",
+   "desc": "Fractal-like space-filling curves are widely used to design compact, multiband patch antennas; however, nearly all reported designs employ approximately space-Filling, self-Avoiding, Simple, Self-similar (FASS) curves, leaving the significance of the curve's t",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.20111",
+   "dt": "Dec 12",
+   "img": "",
+   "id": "u93479bd359",
+   "added_at": "2026-12-15T07:24:26-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 31,
    "title": "Reaching quantum speed limit in a photonic lattice",
    "desc": "Optical waveguide lattices provide a natural platform to encode and coherently transfer optical information.",
    "src": "arXiv",
@@ -468,7 +500,7 @@
    "topic": ""
   },
   {
-   "n": 30,
+   "n": 32,
    "title": "Spatially multiplexed atom interferometry for mapping structured forces and fields",
    "desc": "Atom interferometers can probe spatially varying forces by comparing measurements across an array while rejecting shared phase noise.",
    "src": "arXiv",
@@ -484,7 +516,7 @@
    "topic": ""
   },
   {
-   "n": 31,
+   "n": 33,
    "title": "How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols",
    "desc": "Obtaining optimal device independent variants of many information-theoretically secure cryptographic primitives is still an open problem.",
    "src": "arXiv",
@@ -500,7 +532,7 @@
    "topic": ""
   },
   {
-   "n": 32,
+   "n": 34,
    "title": "Practical estimation of high-dimensionality in entanglement experiments",
    "desc": "High-dimensional entanglement is a promising resource for quantum technologies, but characterizing it from available laboratory measurements remains challenging.",
    "src": "arXiv",
@@ -516,7 +548,7 @@
    "topic": ""
   },
   {
-   "n": 33,
+   "n": 35,
    "title": "A Quantum de Finetti Theorem for Full LOCC",
    "desc": "We prove a quantum de Finetti theorem for fully interactive LOCC measurements, in which the parties may keep quantum memory and communicate for any number of rounds.",
    "src": "arXiv",
@@ -532,7 +564,7 @@
    "topic": ""
   },
   {
-   "n": 34,
+   "n": 36,
    "title": "Many-Body Scars from Electron Choreography",
    "desc": "Many-body scars, atypical eigenstates in chaotic many-body systems, have been extensively studied in spin systems.",
    "src": "arXiv",
@@ -548,7 +580,7 @@
    "topic": ""
   },
   {
-   "n": 35,
+   "n": 37,
    "title": "Non-Hermitian Percolation",
    "desc": "Disorder is unavoidable in any real system, and understanding its effects has shaped much of modern lattice physics.",
    "src": "arXiv",
@@ -564,7 +596,7 @@
    "topic": ""
   },
   {
-   "n": 36,
+   "n": 38,
    "title": "Hilbert space staggering for model non-Hermitian operators",
    "desc": "A family of non-Hermitian operators ($\\hat{h}_{\\rm NH}$), obtained by augmenting a Hamiltonian ($\\hat{h}_0$) with a \\emph{masslike} anti-Hermitian term ($\\hat{h}_0\\hat{h}_{\\rm mass}$), where the Hermitian mass matrix…",
    "src": "arXiv",
@@ -580,7 +612,7 @@
    "topic": ""
   },
   {
-   "n": 37,
+   "n": 39,
    "title": "A counterexample to the total-current Hohenberg-Kohn conjecture with bounded potentials and full Coulomb coupling",
    "desc": "The total-current Hohenberg-Kohn conjecture asserts that the ground-state particle density and total current density of a many-electron system determine the external scalar potential up to an additive constant and the vector…",
    "src": "arXiv",
@@ -596,7 +628,7 @@
    "topic": ""
   },
   {
-   "n": 38,
+   "n": 40,
    "title": "Enhancing the Versatility of Controlled Remote Operations on Qudits with a Single Sender and Multiple Receivers",
    "desc": "The existing graph-state controlled remote implementation of operations (CRIO) protocol enables local operations to be projected onto distant systems through stators.",
    "src": "arXiv",
@@ -612,7 +644,7 @@
    "topic": ""
   },
   {
-   "n": 39,
+   "n": 41,
    "title": "Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs",
    "desc": "The ultrathin AlN layer at the AlGaN/GaN interface of a high-electron-mobility transistor (HEMT) lies beside the narrow two-dimensional electron channel, whose thermal resistance is dominated by lateral heat spreading rather than…",
    "src": "arXiv",
@@ -628,7 +660,7 @@
    "topic": ""
   },
   {
-   "n": 40,
+   "n": 42,
    "title": "Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy",
    "desc": "The electronic band structure is the critical characteristic of crystalline materials, determining their electrical and optical properties.",
    "src": "arXiv",
@@ -644,7 +676,7 @@
    "topic": ""
   },
   {
-   "n": 41,
+   "n": 43,
    "title": "SI-traceable, packaged photonic thermometer",
    "desc": "Photonic thermometry offers a promising alternative to resistance-based temperature sensing, yet practical implementations capable of SI-traceable measurements with millikelvin-level uncertainties remain limited.",
    "src": "arXiv",
@@ -660,7 +692,7 @@
    "topic": ""
   },
   {
-   "n": 42,
+   "n": 44,
    "title": "Quasi-Photon-Number-Resolved Joint Spectral Measurement of a Multiphoton Quantum Light Source",
    "desc": "Characterizing the spectral mode structure of multiphoton quantum states is essential for understanding and controlling the purity and brightness of quantum light sources.",
    "src": "arXiv",
@@ -676,7 +708,7 @@
    "topic": ""
   },
   {
-   "n": 43,
+   "n": 45,
    "title": "Plasmons and quantum geometry in superconducting flat-band systems",
    "desc": "We present a gauge-invariant and f-sum-rule-consistent theory of plasmons in the superconducting state of two-dimensional flat bands within the mean-field approximation.",
    "src": "arXiv",
@@ -692,7 +724,7 @@
    "topic": ""
   },
   {
-   "n": 44,
+   "n": 46,
    "title": "Subgap optical absorption via collective modes in flat-band superconductors",
    "desc": "We show how and when disorder or suitable orbital positions provide dipolar coupling of an electromagnetic field to the collective Leggett modes of a flat-band superconductor and determine its optical response.",
    "src": "arXiv",
@@ -708,7 +740,7 @@
    "topic": ""
   },
   {
-   "n": 45,
+   "n": 47,
    "title": "Josephson diode effect and $4π$-periodic pure spin supercurrent in $p_x$-wave triplet superconductor/$p$-wave magnet junctions",
    "desc": "We investigate the channel-resolved Andreev bound states, nonreciprocal quantum transport, and topological Majorana properties of a two-dimensional ballistic Josephson junction composed of equal-spin $p_x$-wave triplet…",
    "src": "arXiv",
@@ -724,7 +756,7 @@
    "topic": ""
   },
   {
-   "n": 46,
+   "n": 48,
    "title": "Polyconvex quantum constitutive networks: Physics-constrained learning of hyperelastic material behaviour",
    "desc": "We introduce polyconvex quantum constitutive networks (QCNs), a framework for learning nonlinear hyperelastic material behaviour while satisfying constitutive admissibility conditions by construction.",
    "src": "arXiv",
@@ -740,7 +772,7 @@
    "topic": ""
   },
   {
-   "n": 47,
+   "n": 49,
    "title": "Noise analysis of bimodal Stokes communications",
    "desc": "Stokes communications (S-Comm) makes use of partially coherent light supported by a finite number of modes (or structured coherence) to encode $\\mathcal{O}(N^{2})$ independent data streams in an $N$-mode optical channel, such as…",
    "src": "arXiv",
@@ -756,7 +788,7 @@
    "topic": ""
   },
   {
-   "n": 48,
+   "n": 50,
    "title": "Hilbert-Schmidt orthogonality for optical Stokes communications",
    "desc": "Orthogonal modes are key to optical communications because they can be uniquely separated (demultiplexed) at a receiver after being encoded with independent data streams and combined (multiplexed) at the transmitter.",
    "src": "arXiv",
@@ -772,7 +804,7 @@
    "topic": ""
   },
   {
-   "n": 49,
+   "n": 51,
    "title": "Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform",
    "desc": "This paper presents the design, fabrication, control, and experimental evaluation of a low-cost four-degree-of-freedom (4-DOF) 3D-printed delta robot, with particular emphasis on its potential as a multidisciplinary engineering…",
    "src": "arXiv",
@@ -788,7 +820,23 @@
    "topic": ""
   },
   {
-   "n": 50,
+   "n": 52,
+   "title": "Nanoscale quality-factor collapse and avoided-crossing phonon conversion at a van der Waals step",
+   "desc": "Atomic and multilayer surface steps interrupt every two-dimensional van der Waals crystal, yet whether an individual step drains nanomechanical cavity coherence or converts gigahertz vibrational modes remains unknown. Using polarization-selective, multi-tilt f",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.21089",
+   "dt": "Dec 13",
+   "img": "",
+   "id": "u534d9b9e7f",
+   "added_at": "2026-12-15T07:24:26-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 53,
    "title": "VitaKernels: Unlocking Hidden Speedups in Scientific AI via Agentic GPU Kernel Optimization",
    "desc": "Artificial intelligence (AI) has enabled major scientific discoveries across disciplines, driven by billion-parameter domain models and high-throughput inference pipelines.",
    "src": "arXiv",
@@ -804,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 51,
+   "n": 54,
    "title": "Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning",
    "desc": "Influenza virus remains a major public health challenge due to its high morbidity and mortality and seasonal surge.",
    "src": "arXiv",
@@ -820,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 55,
    "title": "Benchmarking large language models for antibody binding prediction with BaGround",
    "desc": "Antibody discovery outpaces lab testing, making computational screening essential.",
    "src": "arXiv",
@@ -836,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 56,
    "title": "PeptSol: An Open Benchmark for Organic-Solvent Solubility of Protected Peptide Intermediates",
    "desc": "Liquid-phase peptide synthesis (LPPS) offers a scalable route to peptide manufacturing, but route development still depends on empirical solvent screens because each protected intermediate must be soluble for reaction and…",
    "src": "arXiv",
@@ -852,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 57,
    "title": "Shared specification makes biological interactions traceable across scales in AI-generated crop models",
    "desc": "A crop model developed with generative artificial intelligence (AI) may reproduce a reference calculation even when the program relies on physiological assumptions the scientist did not intend.",
    "src": "arXiv",
@@ -868,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 58,
    "title": "GLIMPSE: Representations of gaze and pupil size for decoding and predicting behaviour and individual differences",
    "desc": "Eye movements and pupil size reflect tasks, behaviour and individual characteristics.",
    "src": "arXiv",
@@ -884,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 59,
    "title": "Complex systems approaches to brain dynamics: from synchronisation to population models",
    "desc": "The brain is a paradigmatic example of a complex system: cognitive functions emerge from the collective activity of billions of interacting neurons, organised over a wide range of spatial and temporal scales.",
    "src": "arXiv",
@@ -900,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 60,
    "title": "Resting-State NMF Suppression for Unsupervised Eigenvector-based MI Onset Detection in EEG",
    "desc": "Asynchronous brain-controlled prostheses require continuous detection of motor-intention onset rather than retrospective trial-wise classification.",
    "src": "arXiv",
@@ -916,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 61,
    "title": "Boltzmann Is All You Need",
    "desc": "Boltzmann defined entropy as the logarithm of physical microstates (1877), Shannon derived the same form for message uncertainty (1948), and Jaynes proved that maximizing Shannon entropy at fixed mean energy yields the Boltzmann…",
    "src": "arXiv",
@@ -932,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 62,
    "title": "Aphasia-informed lesions and relearning in large language models",
    "desc": "Language can recover after brain injury even when damage persists, but the mechanisms supporting recovery are difficult to isolate.",
    "src": "arXiv",
