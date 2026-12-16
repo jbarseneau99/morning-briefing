@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "updated_at": "2026-12-16T05:36:49-0500",
+ "updated_at": "2026-12-16T07:22:41-0500",
  "built_at": "2026-12-16T05:45:00-0500",
  "stories": [
   {
-   "n": 36,
+   "n": 38,
    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
    "desc": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
    "src": "CNBC",
@@ -100,7 +100,7 @@
    "sub": ""
   },
   {
-   "n": 37,
+   "n": 39,
    "title": "China enters 2027 with upper hand as US trade tensions rumble on",
    "desc": "Trump’s tariffs failed to derail China’s 2026 exports, while middle powers like Canada sought to diversify away from the US.",
    "src": "The Straits Times",
@@ -228,7 +228,7 @@
    "sub": ""
   },
   {
-   "n": 38,
+   "n": 40,
    "title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah",
    "desc": "Indonesia’s central bank has raised the benchmark rate by 150 basis points since May.",
    "src": "The Straits Times",
@@ -244,7 +244,7 @@
    "sub": ""
   },
   {
-   "n": 39,
+   "n": 41,
    "title": "Japan’s yen continues slide, nearing low that triggered intervention",
    "desc": "Currency sinks below 162 per dollar, close to 40-year low that prompted joint US-Japanese response.",
    "src": "Al Jazeera",
@@ -260,7 +260,7 @@
    "sub": ""
   },
   {
-   "n": 40,
+   "n": 42,
    "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
    "desc": "North Korea fired the missiles at around 4.20pm from the Jongju area in North Phyongan province.",
    "src": "The Straits Times",
@@ -276,7 +276,7 @@
    "sub": ""
   },
   {
-   "n": 41,
+   "n": 43,
    "title": "South Korea's Lee, Trump to hold summit at Mar-a-Lago on Friday",
    "desc": "SEOUL, Dec 16 - South Korean President Lee Jae Myung will hold a summit with US President Donald Trump on Friday at Trump's Mar-a-Lago estate in Florida, Seoul's national security adviser Wi Sung-lac said.",
    "src": "The Straits Times",
@@ -292,7 +292,7 @@
    "sub": ""
   },
   {
-   "n": 50,
+   "n": 52,
    "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
    "desc": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
    "src": "BBC",
@@ -436,7 +436,7 @@
    "sub": ""
   },
   {
-   "n": 42,
+   "n": 44,
    "title": "Kazakhstan, Uzbekistan and Türkiye join US-backed Trump Route accords declaration",
    "desc": "Kazakhstan, Uzbekistan and Türkiye join the US, Armenia and Azerbaijan in signing the Trump Route accords, as Pashinyan stresses the Türkiye border",
    "src": "Türkiye Today",
@@ -596,7 +596,7 @@
    "sub": ""
   },
   {
-   "n": 43,
+   "n": 45,
    "title": "Tribal protesters demanding land and jobs storm India state parliament",
    "desc": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
    "src": "Al Jazeera",
@@ -612,7 +612,7 @@
    "sub": ""
   },
   {
-   "n": 44,
+   "n": 46,
    "title": "All remaining people evacuated from Pakistan mine after militant attack, memo says",
    "desc": "Eight people died during the militant attack earlier in December.",
    "src": "The Straits Times",
@@ -628,7 +628,7 @@
    "sub": ""
   },
   {
-   "n": 45,
+   "n": 47,
    "title": "Indonesian police probe Presidential Palace circle in treason case",
    "desc": "The latest development brings the total number of suspects in the case to nine.",
    "src": "The Straits Times",
@@ -644,7 +644,7 @@
    "sub": ""
   },
   {
-   "n": 46,
+   "n": 48,
    "title": "China to strengthen warnings for extreme weather in 2027",
    "desc": "Authorities will conduct ongoing monitoring and assessments of El Nino events through 2027.",
    "src": "The Straits Times",
@@ -660,7 +660,7 @@
    "sub": ""
   },
   {
-   "n": 47,
+   "n": 49,
    "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
    "desc": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
    "src": "The New York Times",
@@ -676,7 +676,7 @@
    "sub": ""
   },
   {
-   "n": 48,
+   "n": 50,
    "title": "‘Easy targets’: Muslims in India’s Assam reel from state-led demolitions",
    "desc": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
    "src": "Al Jazeera",
@@ -692,7 +692,7 @@
    "sub": ""
   },
   {
-   "n": 49,
+   "n": 51,
    "title": "How India is racing to reach workers trapped in a coal mine",
    "desc": "NEW DELHI, Dec 16 - Authorities in India are racing to reach dozens of workers who have been trapped for nearly three days in a coal mine in the country's east, as hopes of finding survivors fade.",
    "src": "The Straits Times",
@@ -804,7 +804,7 @@
    "sub": ""
   },
   {
-   "n": 51,
+   "n": 53,
    "title": "Anthrax outbreak: Five die in Kenya after eating infected hippo meat",
    "desc": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
    "src": "BBC",
@@ -820,7 +820,7 @@
    "sub": ""
   },
   {
-   "n": 52,
+   "n": 54,
    "title": "More than 2 million rural Zimbabweans face food insecurity, government says",
    "desc": "HARARE, Dec 16 - More than 2 million people in rural areas of Zimbabwe are expected to face food insecurity in the first three months of next year despite a projected national cereal surplus, the government said on Tuesday.",
    "src": "The Straits Times",
@@ -833,6 +833,38 @@
    "region": "Africa",
    "topic": "Climate & disasters",
    "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 36,
+   "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+   "desc": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 16",
+   "img": "65f5161291.jpg",
+   "id": "u65f5161291",
+   "added_at": "2026-12-16T07:22:41-0500",
+   "new": true,
+   "region": "Middle East",
+   "topic": "Geopolitics & conflict",
+   "cat": "Middle East",
+   "sub": ""
+  },
+  {
+   "n": 37,
+   "title": "Why have sanctions failed to make Iran and Russia back down?",
+   "desc": "Iran and Russia's adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+   "dt": "Dec 16",
+   "img": "5bf8e756fb.jpg",
+   "id": "u5bf8e756fb",
+   "added_at": "2026-12-16T07:22:41-0500",
+   "new": true,
+   "region": "Middle East",
+   "topic": "Geopolitics & conflict",
+   "cat": "Middle East",
    "sub": ""
   }
  ]
