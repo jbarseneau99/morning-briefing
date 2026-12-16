@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated_at": "2026-12-16T09:25:19-0500",
+ "updated_at": "2026-12-16T10:24:57-0500",
  "built_at": "2026-12-16T05:45:00-0500",
  "stories": [
   {
@@ -1651,6 +1651,20 @@
    "img": "",
    "id": "u3d4be6348c",
    "added_at": "2026-12-16T08:19:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 119,
+   "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+   "desc": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at ret",
+   "src": "The Verge",
+   "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+   "dt": "Dec 16",
+   "img": "c1ab7ba979.jpg",
+   "id": "uc1ab7ba979",
+   "added_at": "2026-12-16T10:24:57-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
