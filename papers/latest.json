@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated_at": "2026-12-15T20:24:08-0500",
+ "updated_at": "2026-12-15T21:27:11-0500",
  "built_at": "2026-12-15T05:40:00-0500",
  "stories": [
   {
@@ -837,6 +837,22 @@
   },
   {
    "n": 53,
+   "title": "Maraging of LPBF Ti-6242S investigated by tensile testing and correlative atom probe tomography and transmission electron microscopy",
+   "desc": "Laser powder bed fusion (LPBF) produces Ti-6242S with a hierarchical martensitic ($α'$) microstructure whose response to post-build ageing remains incompletely understood, particularly regarding $β$ precipitation, solute redistribution and mechanical behaviour",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.23523",
+   "dt": "Dec 14",
+   "img": "",
+   "id": "u8cef95b6a7",
+   "added_at": "2026-12-15T21:27:11-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
    "title": "VitaKernels: Unlocking Hidden Speedups in Scientific AI via Agentic GPU Kernel Optimization",
    "desc": "Artificial intelligence (AI) has enabled major scientific discoveries across disciplines, driven by billion-parameter domain models and high-throughput inference pipelines.",
    "src": "arXiv",
@@ -852,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 55,
    "title": "Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning",
    "desc": "Influenza virus remains a major public health challenge due to its high morbidity and mortality and seasonal surge.",
    "src": "arXiv",
@@ -868,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Benchmarking large language models for antibody binding prediction with BaGround",
    "desc": "Antibody discovery outpaces lab testing, making computational screening essential.",
    "src": "arXiv",
@@ -884,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "PeptSol: An Open Benchmark for Organic-Solvent Solubility of Protected Peptide Intermediates",
    "desc": "Liquid-phase peptide synthesis (LPPS) offers a scalable route to peptide manufacturing, but route development still depends on empirical solvent screens because each protected intermediate must be soluble for reaction and…",
    "src": "arXiv",
@@ -900,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Shared specification makes biological interactions traceable across scales in AI-generated crop models",
    "desc": "A crop model developed with generative artificial intelligence (AI) may reproduce a reference calculation even when the program relies on physiological assumptions the scientist did not intend.",
    "src": "arXiv",
@@ -916,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "GLIMPSE: Representations of gaze and pupil size for decoding and predicting behaviour and individual differences",
    "desc": "Eye movements and pupil size reflect tasks, behaviour and individual characteristics.",
    "src": "arXiv",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "Complex systems approaches to brain dynamics: from synchronisation to population models",
    "desc": "The brain is a paradigmatic example of a complex system: cognitive functions emerge from the collective activity of billions of interacting neurons, organised over a wide range of spatial and temporal scales.",
    "src": "arXiv",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Resting-State NMF Suppression for Unsupervised Eigenvector-based MI Onset Detection in EEG",
    "desc": "Asynchronous brain-controlled prostheses require continuous detection of motor-intention onset rather than retrospective trial-wise classification.",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "Boltzmann Is All You Need",
    "desc": "Boltzmann defined entropy as the logarithm of physical microstates (1877), Shannon derived the same form for message uncertainty (1948), and Jaynes proved that maximizing Shannon entropy at fixed mean energy yields the Boltzmann…",
    "src": "arXiv",
@@ -980,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "Aphasia-informed lesions and relearning in large language models",
    "desc": "Language can recover after brain injury even when damage persists, but the mechanisms supporting recovery are difficult to isolate.",
    "src": "arXiv",
