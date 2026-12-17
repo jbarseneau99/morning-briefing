@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated_at": "2026-12-16T21:25:39-0500",
+ "updated_at": "2026-12-16T22:20:46-0500",
  "built_at": "2026-12-16T05:45:00-0500",
  "stories": [
   {
@@ -805,6 +805,54 @@
   },
   {
    "n": 51,
+   "title": "High-throughput First-principles Dielectric Function Screening and Device-level Electromagnetic Benchmarking of Binary Compounds for Infrared Plasmonics",
+   "desc": "This article presents our extensive studies on the high-throughput screening of binary plasmonic materials covering 2094 different compounds and 6707 material-device pairs. This comprehensive work provides guidelines for the selection of appropriate materials ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26348",
+   "dt": "Dec 16",
+   "img": "",
+   "id": "uea1b4fbccd",
+   "added_at": "2026-12-16T22:20:46-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 52,
+   "title": "asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger",
+   "desc": "Robots are usually developed in a line, which we call Build-then-Learning: a mechanism is designed, fabricated, and a simulation model is built by hand; only then are policies learned. We propose Design-to-Learning (D2L). The system is designed once, as a para",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26141",
+   "dt": "Dec 16",
+   "img": "",
+   "id": "u69a101c53a",
+   "added_at": "2026-12-16T22:20:46-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 53,
+   "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+   "desc": "A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26114",
+   "dt": "Dec 16",
+   "img": "",
+   "id": "u50637c68c7",
+   "added_at": "2026-12-16T22:20:46-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 54,
    "title": "Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation",
    "desc": "Neural decoding for intracortical brain-machine interfaces (BMIs) faces two persistent challenges: achieving high within-domain accuracy and maintaining cross-domain robustness.",
    "src": "arXiv",
@@ -820,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 55,
    "title": "A foundation model of visual brain activity across modalities and species",
    "desc": "Most brain foundation models are specific to a single recording modality or species. Here we introduce NeuroPlato, a model that maps between visual stimuli and neural recordings by aligning them in a shared representation space.",
    "src": "arXiv",
@@ -836,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 56,
    "title": "Decoding of visual image categories with time-domain fNIRS",
    "desc": "Decoding what a person sees from their brain activity is well established with functional magnetic resonance imaging, but is confined to dedicated imaging facilities.",
    "src": "arXiv",
@@ -852,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 57,
    "title": "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence",
    "desc": "Human cortical organoids are increasingly used as computational substrates in organoid intelligence, where patterned electrical stimulation is used to train networks, and their evoked responses are read out to classify inputs or…",
    "src": "arXiv",
@@ -868,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 58,
    "title": "EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction",
    "desc": "Predicting antibody-antigen interfaces directly from sequence is challenging because residue-residue contacts are sparse, the interface depends on the specific antibody-antigen pair, and predictions must remain consistent between…",
    "src": "arXiv",
@@ -884,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 59,
    "title": "Local path spectral learning for protein-ligand binding affinity prediction",
    "desc": "Developing informative molecular representations of protein--ligand interactions is essential for accurate binding affinity prediction and remains a challenging problem in structure-based drug discovery.",
    "src": "arXiv",
@@ -900,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 60,
    "title": "VesiBlot: Label-free proteoform profiling of individual extracellular vesicles",
    "desc": "Extracellular vesicles (EVs) mediate intercellular communication through their molecular cargo, yet how different molecular forms of a protein are distributed among individual vesicles is poorly understood.",
    "src": "arXiv",
@@ -916,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 61,
    "title": "Physics-informed diffusion model for reconstructing spatio-temporal cardiovascular flow",
    "desc": "Fluid flows within moving and deforming biological structures play a critical role in physiological function. In cardiovascular systems, characterizing blood flow patterns provides insights into cardiac function and disease.",
    "src": "arXiv",
@@ -932,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 62,
    "title": "The AKT1-MMP9 self-reinforcing pathological loop in neurological Long COVID",
    "desc": "Long COVID (LC) is a multisystem syndrome characterized by persistent fatigue, neurocognitive dysfunction and neurovascular changes following SARS-CoV-2 infection, yet its precise molecular mechanisms remain unclear.",
    "src": "arXiv",
@@ -948,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 63,
    "title": "Accelerated Yeast Hybridization Platform",
    "desc": "Classical yeast breeding enables non-GMO strain improvement by harnessing yeast sexual reproduction.",
    "src": "arXiv",
