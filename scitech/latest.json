@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated_at": "2026-12-18T18:21:20-0500",
- "built_at": "2026-12-18T18:21:20-0500",
+ "updated_at": "2026-12-18T19:24:54-0500",
+ "built_at": "2026-12-18T19:24:54-0500",
  "stories": [
   {
    "n": 1,
@@ -1153,6 +1153,20 @@
   },
   {
    "n": 83,
+   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "desc": "During recycling, the carbon dioxide gets captured into a mineral.",
+   "src": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+   "dt": "Dec 18",
+   "img": "6a4469b64a.jpg",
+   "id": "u6a4469b64a",
+   "added_at": "2026-12-18T19:24:54-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Earth & Climate"
+  },
+  {
+   "n": 84,
    "title": "The news stories we loved in 2026",
    "desc": "For the final edition of Scoop for 2026, we asked FRANCE 24 staff to pick the funniest or most heartwarming headlines and articles of the year. Then we asked them to choose a rabbit hole: serious or light-hearted, what topic did they cover that became an endless source of material and curiosity? Our",
    "src": "France 24",
@@ -1166,7 +1180,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 84,
+   "n": 85,
    "title": "For the first time in 7 years, research teams unlock new superconductivity record — exotic material shows onset of superconductivity at temp",
    "desc": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM.",
    "src": "Tomshardware",
@@ -1180,7 +1194,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 85,
+   "n": 86,
    "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
    "desc": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad …",
    "src": "Spaceflight Now",
@@ -1194,7 +1208,7 @@
    "sub": "Space"
   },
   {
-   "n": 86,
+   "n": 87,
    "title": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
    "desc": "Rocket Lab's acquisition gives the launch provider control of Iridium's 66-satellite constellation and valuable L-band spectrum rights as it expands its role in national security space missions.",
    "src": "Breaking Defense",
@@ -1208,7 +1222,7 @@
    "sub": "Space"
   },
   {
-   "n": 87,
+   "n": 88,
    "title": "NASA Shares Details of its Moon Base Buildout Plan",
    "desc": "NASA outlined more details on Artemis, the Moon Base, and Mars missions— highlighting gaps in the tech and data needed to reach those goals.",
    "src": "Payload",
@@ -1222,7 +1236,7 @@
    "sub": "Space"
   },
   {
-   "n": 88,
+   "n": 89,
    "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
    "desc": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
    "src": "Space.com",
@@ -1236,7 +1250,7 @@
    "sub": "Space"
   },
   {
-   "n": 89,
+   "n": 90,
    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
    "desc": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to",
    "src": "NASA",
@@ -1250,7 +1264,7 @@
    "sub": "Space"
   },
   {
-   "n": 90,
+   "n": 91,
    "title": "Cerberus finalizes buy of Airbus US space business",
    "desc": "\"The business will operate as Republic Space, an independent, U.S.-owned mission-critical satellite platform serving national security and commercial missions,\" the Cerberus announcement said.",
    "src": "Breaking Defense",
@@ -1264,7 +1278,7 @@
    "sub": "Space"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "ESA Ends 2026 on a Path to Independence",
    "desc": "ESA ended 2026 by declaring its pending independence from NASA.",
    "src": "Payload",
@@ -1278,7 +1292,7 @@
    "sub": "Space"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "ESA member states approve 1% of funding required for human spaceflight program",
    "desc": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
    "src": "Ars Technica",
@@ -1292,7 +1306,7 @@
    "sub": "Space"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "A Gold View of the Blue Planet",
    "desc": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
    "src": "NASA",
@@ -1306,7 +1320,7 @@
    "sub": "Space"
   },
   {
-   "n": 94,
+   "n": 95,
    "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
    "desc": "\"Could there be a spot that could do that without putting the population at risk?\"",
    "src": "Ars Technica",
@@ -1320,7 +1334,7 @@
    "sub": "Space"
   },
   {
-   "n": 95,
+   "n": 96,
    "title": "AWS discloses role in OpenAI containment testing amid broader push to secure agents",
    "desc": "Amazon Web Services says it helped OpenAI test whether its most powerful AI models could break out of the AWS systems where they’re trained. In early rounds, agents reached an outside target, AWS told GeekWire.",
    "src": "GeekWire",
@@ -1334,7 +1348,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 96,
+   "n": 97,
    "title": "Pudu Robotics to Return to CES 2027 with North American Debuts of Humanoid and Semi-Humanoid Robots, Showcasing Expanded Robotics Portfolio",
    "desc": "Pudu Robotics will show its PUDU D9 humanoid and D7 semi-humanoid in North America for the first time at CES 2027.",
    "src": "PR Newswire",
@@ -1348,7 +1362,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 97,
+   "n": 98,
    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
    "desc": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
    "src": "TechCrunch",
@@ -1362,7 +1376,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 98,
+   "n": 99,
    "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
    "desc": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
    "src": "The New York Times",
@@ -1376,7 +1390,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 99,
+   "n": 100,
    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "desc": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
    "src": "CNBC",
@@ -1390,7 +1404,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 100,
+   "n": 101,
    "title": "The Tug of War Between A.I. and Interest Rates",
    "desc": "Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.",
    "src": "The New York Times",
@@ -1404,7 +1418,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 101,
+   "n": 102,
    "title": "Anthropic offers $100m in grants to test AI-generated biology",
    "desc": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
    "src": "BBC",
@@ -1418,7 +1432,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 102,
+   "n": 103,
    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
    "desc": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
    "src": "CNBC",
@@ -1432,7 +1446,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 103,
+   "n": 104,
    "title": "How managers can coach their teams as AI changes the job",
    "desc": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
    "src": "CNBC",
@@ -1446,7 +1460,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 104,
+   "n": 105,
    "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
    "desc": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
    "src": "CNBC",
@@ -1460,7 +1474,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 105,
+   "n": 106,
    "title": "First criticality for Kaleidos microreactor",
    "desc": "Radiant's microreactor has become the sixth US Department of Energy-authorised advanced reactor to achieve criticality and is the first reactor to do so at the new DOME test bed.  ;",
    "src": "World Nuclear News",
@@ -1474,7 +1488,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 106,
+   "n": 107,
    "title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
    "desc": "Xcimer Energy plans to use lasers and molten salt to generate power. Unusually, it’s releasing peer-reviewed papers detailing the science behind its first proposed power plant.",
    "src": "WIRED",
@@ -1488,7 +1502,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 107,
+   "n": 108,
    "title": "CATL advances solid-state battery development with seven patent applications",
    "desc": "CATL published seven sulfide solid-state battery patent filings as it targets small-batch production in 2027.",
    "src": "electrive.com",
@@ -1502,7 +1516,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 108,
+   "n": 109,
    "title": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
    "desc": "Newcleo has completed the assembly of the primary system of its non-nuclear reactor demonstrator, and has begun melting the lead that will act as coolant in the system.  ;",
    "src": "World Nuclear News",
@@ -1516,7 +1530,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 109,
+   "n": 110,
    "title": "ENSREG Fusion Energy Task Force Publishes Mandate",
    "desc": "The European Nuclear Safety Regulators Group (ENSREG) published the Terms of Reference for its Task Force on Fusion Energy, outlining its mandate, regulatory priorities, and program to support the development of a…",
    "src": "Fusionindustryassociation",
@@ -1530,7 +1544,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 110,
+   "n": 111,
    "title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
    "desc": "Part of the Group's broader Saemangeum AI Valley initiative",
    "src": "Data Center Dynamics",
@@ -1544,7 +1558,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 111,
+   "n": 112,
    "title": "Lyten opens European battery R&D and testing center to industry",
    "desc": "Lyten has launched Lyten Open Labs, a comprehensive battery research, development and testing service for the European battery industry. The initiative opens up capacity at the company’s 50,000-square-meter R&D center in Västerås, Sweden, to external customers. For European battery developers, autom",
    "src": "Eenewseurope",
@@ -1558,7 +1572,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 112,
+   "n": 113,
    "title": "Equipping your electronics workbench in Elektor Lab Talk #53",
    "desc": "What is worth buying for your electronics workbench, and where should you buy it? Elektor Lab Talk #53 will bring together Brian Tristam Williams, Jens Nickel and Saad Imtiaz on Tuesday, 22 December 2026, at 16:00 CET for a live discussion about electronic modules, development boards, tools, test eq",
    "src": "Eenewseurope",
@@ -1572,7 +1586,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 113,
+   "n": 114,
    "title": "Siemens brings virtual SoC development to Google Cloud",
    "desc": "Siemens has announced support for its Innexis Architecture Native Acceleration (ANA) software on Google Cloud, enabling engineering teams to develop and validate embedded software before physical hardware becomes available. The integration targets increasingly complex physical AI applications, inclu",
    "src": "Eenewseurope",
@@ -1586,7 +1600,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 114,
+   "n": 115,
    "title": "Renesas Aras acquisition takes chipmaker into PLM software",
    "desc": "Renesas Electronics has agreed to buy Aras, the Andover, Massachusetts-based developer of product lifecycle management (PLM) software, from private investment firm GI Partners for US$2.25 billion in cash. The Renesas Aras acquisition takes the Japanese chipmaker a step further from silicon into engi",
    "src": "Eenewseurope",
@@ -1600,7 +1614,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 115,
+   "n": 116,
    "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
    "desc": "Quobly and STMicroelectronics presented a joint paper at IEDM 2026 detailing a platform that integrates silicon spin qubits and their control and readout electronics using a commercial semiconductor manufacturing process.",
    "src": "The Quantum Insider",
@@ -1614,7 +1628,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 116,
+   "n": 117,
    "title": "QuantumCT purchases $15m gate-model quantum computer from D-Wave",
    "desc": "Announcement follows D-Wave's acquisition of US defense and space engineering contractor, Davidson Technologies",
    "src": "Data Center Dynamics",
@@ -1628,7 +1642,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 117,
+   "n": 118,
    "title": "Peter Shor Joins QuSecure's Scientific Advisory Board as PQC Migration Accelerates",
    "desc": "QuSecure has appointed MIT mathematician Peter Shor, known for Shor’s algorithm, to its newly formed Scientific Advisory Board.",
    "src": "The Quantum Insider",
@@ -1642,7 +1656,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "Chattanooga Quantum Collaborative Launches Quantum Power Prize",
    "desc": "The Chattanooga Quantum Collaborative and The Company Lab have launched The Quantum Power Prize, a competition inviting teams to develop quantum-enabled solutions for energy industry challenges.",
    "src": "The Quantum Insider",
@@ -1656,7 +1670,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "Northwest Quantum Nexus and PNWER Sign Two-Year Quantum Partnership",
    "desc": "The Northwest Quantum Nexus (NQN) and the Pacific Northwest Economic Region (PNWER) have signed a two-year MoU to coordinate quantum technology development across the Pacific Northwest and Western Canada.",
    "src": "The Quantum Insider",
@@ -1670,7 +1684,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "Classiq and Inserimex Partner to Support Vietnam's National Quantum Programme",
    "desc": "Insider Brief Classiq and Inserimex have signed a strategic partnership in Hanoi to support Vietnam’s national quantum programme and advance the country’s quantum computing capabilities. The companies aim to develop local quantum software engineering talent, expand access to quantum software and har",
    "src": "Thequantuminsider",
@@ -1684,7 +1698,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "EigenQ Appoints Kineret Muller to Strengthen Global Market Presence",
    "desc": "Insider Brief EigenQ has appointed Kineret Muller as VP of Marketing, Communications, and Market Influence to lead its global marketing and communications activities. Muller brings more than 20 years of B2B experience across financial services, telecommunications and digital health, including roles ",
    "src": "Thequantuminsider",
@@ -1698,7 +1712,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use ",
    "desc": "Kyle Baird / The Block : Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March — Binance wants to reduce its quantum risks by retiring reused cold-wallet addresses, with 57 projects listed on the",
    "src": "Techmeme",
@@ -1712,7 +1726,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 123,
+   "n": 124,
    "title": "Megazone Cloud and Singularity Quantum Plan Quantum Test Infrastructure in South Korea",
    "desc": "Insider Brief Megazone Cloud has signed an MoU with U.S.-based Singularity Quantum to develop quantum computing and quantum AI test infrastructure for South Korean companies. The planned infrastructure will include quantum processing units and quantum emulators, with both companies seeking pilot pro",
    "src": "Thequantuminsider",
@@ -1726,7 +1740,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers",
    "desc": "Insider Brief Moth has run its quantum-assisted Go-playing system on Quantinuum’s Helios and IBM’s Nighthawk r2, using quantum processors to help a classical AI system evaluate the board. In a test involving 81 qubits and 2,464 two-qubit operations, Helios reproduced a classically calculated map of ",
    "src": "Thequantuminsider",
@@ -1740,7 +1754,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "Micron and Wolfspeed strike $600m SiC deal for AI packaging",
    "desc": "Micron and Wolfspeed have announced a $600 million strategic collaboration to develop next-generation semiconductor technologies for AI data centers and expand US manufacturing capabilities.",
    "src": "eeNews Europe",
@@ -1754,7 +1768,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 126,
+   "n": 127,
    "title": "Broadcom reportedly adding glass substrate pilot line to its AI chip supply chain",
    "desc": "A Broadcom-TOPPAN joint venture reportedly plans a glass-substrate pilot line for AI chip packaging, with TOPPAN's roadmap pointing to 2027.",
    "src": "Tom's Hardware",
@@ -1768,7 +1782,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 127,
+   "n": 128,
    "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
    "desc": "Taiwan's TVBS reported that nearly 100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys.",
    "src": "The Straits Times",
@@ -1782,7 +1796,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 128,
+   "n": 129,
    "title": "Qualcomm confirms job cuts amid smartphone chip slump",
    "desc": "It expects about 5% of Alphawave employees now at Qualcomm to be laid off.",
    "src": "The Straits Times",
@@ -1796,7 +1810,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 129,
+   "n": 130,
    "title": "Micron flags pressure on chip demand from export controls, China weakness",
    "desc": "It also expects smartphone shipments to fall sharply in 2026, and PC shipments to decline.",
    "src": "The Straits Times",
@@ -1810,7 +1824,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 130,
+   "n": 131,
    "title": "Vietnam opens advanced chip packaging lab to move beyond basic assembly",
    "desc": "Vietnam has opened a facility for prototyping advanced chip packages, a step toward letting local chip designers develop and test packages at home rather than sending them overseas.",
    "src": "DigiTimes",
@@ -1824,7 +1838,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 131,
+   "n": 132,
    "title": "Micron says it has no strategic memory deals with China-based customers",
    "desc": "Micron Technology said it has no strategic customer agreements (SCAs) with China-based customers, as Chinese technology giants reportedly seek to reduce memory purchase commitments under multiyear contracts with Samsung…",
    "src": "DigiTimes",
@@ -1838,7 +1852,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 132,
+   "n": 133,
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "desc": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
    "src": "BBC",
@@ -1852,7 +1866,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 133,
+   "n": 134,
    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
    "desc": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
    "src": "CNBC",
@@ -1866,7 +1880,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 134,
+   "n": 135,
    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "desc": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
    "src": "CNBC",
