@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated_at": "2026-12-19T08:23:40-0500",
+ "updated_at": "2026-12-19T09:19:02-0500",
  "built_at": "2026-12-19T05:27:00-0500",
  "stories": [
   {
@@ -215,6 +215,20 @@
   },
   {
    "n": 16,
+   "title": "10 cloud security tips you'll want to follow to protect your data - Engadget",
+   "desc": "Cloud storage is convenient, but you must make sure your data (and the accounts that log into them) are secured against invasion.",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/",
+   "dt": "Dec 19",
+   "img": "667f2db6d0.jpg",
+   "id": "u667f2db6d0",
+   "added_at": "2026-12-19T09:19:02-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Enterprise & software"
+  },
+  {
+   "n": 17,
    "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
    "desc": "Washington's latest export blocklist reaches into Taiwan's AI server trade. It names two companies whose executives were indicted in Taiwan this year in a case over Nvidia-based servers illegally shipped to China: an OTC-listed…",
    "src": "DigiTimes",
@@ -228,7 +242,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 17,
+   "n": 18,
    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
    "desc": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
    "src": "CNBC",
@@ -242,7 +256,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 18,
+   "n": 19,
    "title": "Samsung freezes pay for 600 executives as memory costs soar",
    "desc": "Samsung Electronics will freeze the 2027 salaries of approximately 600 executives in its Device eXperience (DX) division as soaring memory chip prices squeeze profitability in its smartphone, television, and home appliance…",
    "src": "DigiTimes",
@@ -256,7 +270,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 19,
+   "n": 20,
    "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
    "desc": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.",
    "src": "Tom's Hardware",
@@ -270,7 +284,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 20,
+   "n": 21,
    "title": "Micron hits an eye-watering 86.7% gross margin on surging memory pricing",
    "desc": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
    "src": "Tom's Hardware",
@@ -284,7 +298,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 21,
+   "n": 22,
    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
    "desc": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
    "src": "CNBC",
@@ -298,7 +312,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 22,
+   "n": 23,
    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
    "desc": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
    "src": "WIRED",
@@ -312,7 +326,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 23,
+   "n": 24,
    "title": "When AI's memory outgrows the GPU: The hidden opportunity behind Micron's US$13 billion SSD business",
    "desc": "What if the next major efficiency breakthrough in artificial intelligence (AI) comes not from making models think faster, but from finding a cheaper way to store and retrieve their previous calculations?",
    "src": "DigiTimes",
@@ -326,7 +340,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 24,
+   "n": 25,
    "title": "Huawei eyes over 2 million AI chips in 2027 despite production constraints",
    "desc": "Huawei Technologies is reportedly aiming to ship more than 2 million AI chips in 2027, roughly double this year's volume, as tighter US export controls drive Chinese customers toward domestic alternatives to Nvidia.",
    "src": "DigiTimes",
@@ -340,7 +354,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 25,
+   "n": 26,
    "title": "US adds Taiwanese firms and Megaspeed's Indonesian arm to Entity List after Senate hearing",
    "desc": "The US Commerce Department's Bureau of Industry and Security (BIS) has added 47 entities across 12 destinations to its Entity List, including three Japan-based companies and Megaspeed International's Indonesian unit, under a rule that took effect on December 18, 2026.",
    "src": "DigiTimes",
@@ -354,7 +368,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 26,
+   "n": 27,
    "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
    "desc": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.",
    "src": "Crunchbase News",
@@ -368,7 +382,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 27,
+   "n": 28,
    "title": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving",
    "desc": "Tsimerman left U of T this year to focus on the mathematical underpinnings of AI safety.",
    "src": "BetaKit",
@@ -382,7 +396,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 28,
+   "n": 29,
    "title": "Former SpaceX welder raises $4.5M to automate fluid line manufacturing for rockets, reactors and data centers",
    "desc": "Kent, Wash.-based Autofac Industries is using the funding to bring its first factory into operation next year, aiming to address supply chain bottlenecks across the aerospace, defense, energy and computing industries.",
    "src": "GeekWire",
@@ -396,7 +410,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 29,
+   "n": 30,
    "title": "Robotic barista maker Artly raises $8.8M to sell the AI that trains its coffee robots",
    "desc": "The Seattle startup has served more than 1 million cups of coffee and now wants businesses to use its software to teach robots other jobs.",
    "src": "GeekWire",
@@ -410,7 +424,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 30,
+   "n": 31,
    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
    "desc": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
    "src": "TechCrunch",
@@ -424,7 +438,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 31,
+   "n": 32,
    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "desc": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
    "src": "CNBC",
@@ -438,7 +452,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 32,
+   "n": 33,
    "title": "Stocks close higher for third day, but Micron weighs on chip rally",
    "desc": "The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63.",
    "src": "The Straits Times",
@@ -452,7 +466,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 33,
+   "n": 34,
    "title": "Cross-border fintech Beacon hits milestone on road to becoming a bank",
    "desc": "The startup completed the first phase of Canada’s new approvals framework for banking in early December.",
    "src": "BetaKit",
@@ -466,7 +480,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 34,
+   "n": 35,
    "title": "China’s Geely takes over two Volvo Cars factories, expanding European production",
    "desc": "Volvo Cars hands over two factories to Geely, expanding European production and funding new models amid weak demand.",
    "src": "The Straits Times",
@@ -480,7 +494,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 35,
+   "n": 36,
    "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
    "desc": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
    "src": "The New York Times",
@@ -494,7 +508,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 36,
+   "n": 37,
    "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
    "desc": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
    "src": "CNBC",
@@ -508,7 +522,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 37,
+   "n": 38,
    "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
    "desc": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
    "src": "Marketwatch",
@@ -522,7 +536,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 38,
+   "n": 39,
    "title": "PS5 goes through intense cigarette smoking torture tests, PlayStation Portal shaken in bags of flour — Sony shares QA process in response to",
    "desc": "After gamers complained about console overheating, Sony revealed some of its most interesting quality and reliability tests, including a cigarette smoking test, a dust test, intense vibration testing, and more.",
    "src": "Tomshardware",
@@ -536,7 +550,21 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 39,
+   "n": 40,
+   "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+   "desc": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
+   "src": "Marketwatch",
+   "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+   "dt": "Dec 19",
+   "img": "",
+   "id": "ufb09a53da4",
+   "added_at": "2026-12-19T09:19:02-0500",
+   "new": true,
+   "cat": "Investments and deals",
+   "sub": "Public markets & IPOs"
+  },
+  {
+   "n": 41,
    "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
    "desc": "GM Defense will produce “precision-engineered components essential to Tomahawk's long-range strike capabilities,” Raytheon’s parent company RTX stated in a news release.",
    "src": "Breaking Defense",
@@ -550,7 +578,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 40,
+   "n": 42,
    "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
    "desc": "Three studies say galaxy Hebe, seen 440 million years after the big bang, shows Population III star signals (helium, no heavier elements).",
    "src": "NASA Science",
@@ -564,7 +592,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 41,
+   "n": 43,
    "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
    "desc": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
    "src": "WIRED",
@@ -578,7 +606,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 42,
+   "n": 44,
    "title": "Desert exoplanets like Arrakis in Dune are more common than you might think",
    "desc": "On the fictional desert planet in Dune: Part Three, the ocean has evaporated. Astrobiologists say this likely isn’t rare in our universe",
    "src": "Scientific American",
@@ -592,7 +620,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 43,
+   "n": 45,
    "title": "British space worms splash down to help long-term space missions",
    "desc": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight",
    "src": "The Register",
@@ -606,7 +634,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 44,
+   "n": 46,
    "title": "Jersey Zoo seeks designs for new public art trail",
    "desc": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
    "src": "BBC",
@@ -620,7 +648,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 45,
+   "n": 47,
    "title": "The growing appeal of a handmade Christmas",
    "desc": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
    "src": "BBC",
@@ -634,7 +662,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 46,
+   "n": 48,
    "title": "Why shrinking like Ant-Man would not be nearly as fun as it looks",
    "desc": "It would take a superheroic effort to not pass out or throw up from the effects on your senses",
    "src": "Scientific American",
@@ -648,7 +676,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 47,
+   "n": 49,
    "title": "Psychedelics study aims to reveal how people use the drugs 'in the wild'",
    "desc": "Live Science spoke with Hannes Kettner and Will Lucas of UCSF about a new study of recreational psychedelic use.",
    "src": "Live Science",
@@ -662,7 +690,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 48,
+   "n": 50,
    "title": "Are some trees immortal?",
    "desc": "Ancient trees can grow for hundreds or thousands of years. But could some actually be immortal?",
    "src": "Live Science",
@@ -676,7 +704,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 49,
+   "n": 51,
    "title": "Math Puzzle: Can you pick the lock?",
    "desc": "Crack a worn-out combination lock in this math puzzle",
    "src": "Scientific American",
@@ -690,7 +718,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 50,
+   "n": 52,
    "title": "FDA proposes rule to speed up clinical trials, names participants in pilot program",
    "desc": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
    "src": "STAT",
@@ -704,7 +732,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 51,
+   "n": 53,
    "title": "UW Nobel laureate David Baker identifies 3 additional papers with ‘potentially concerning’ data",
    "desc": "After a startup that uses AI to scan scientific literature for errors flagged a paper from David Baker's lab at the University of Washington, the Nobel laureate reviewed more than 200 publications and found potential problems in…",
    "src": "GeekWire",
@@ -718,7 +746,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 52,
+   "n": 54,
    "title": "CDC director announces some laid-off employees are returning to agency",
    "desc": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
    "src": "STAT",
@@ -732,7 +760,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 53,
+   "n": 55,
    "title": "Claude ‘conjectures’ some very weird biology",
    "desc": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
    "src": "STAT",
@@ -746,7 +774,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 54,
+   "n": 56,
    "title": "What do students gain from the first two years of medical school?",
    "desc": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
    "src": "STAT",
@@ -760,7 +788,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 55,
+   "n": 57,
    "title": "Influenza, Covid-19 infections can’t be directly linked to BTS concerts: Malaysia’s Health Ministry",
    "desc": "Over 180,000 people attended two large-scale concerts by BTS at the Bukit Jalil National Stadium.",
    "src": "The Straits Times",
@@ -774,7 +802,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 56,
+   "n": 58,
    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
    "desc": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
    "src": "BBC",
@@ -788,7 +816,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 57,
+   "n": 59,
    "title": "Cancer in Kenya and the financial burden patients face: 'I feel like a beggar'",
    "desc": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
    "src": "BBC",
@@ -802,7 +830,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 58,
+   "n": 60,
    "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
    "desc": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for 6:18 a.m. EST (1118 UTC).",
    "src": "Spaceflightnow",
@@ -816,7 +844,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 59,
+   "n": 61,
    "title": "Theranos founder Elizabeth Holmes seeks prison release by alleging jury didn’t see everything",
    "desc": "Lawyers say they have accessed ‘critical data’ for her defence, including patient data, test results and clinical-lab records",
    "src": "The Globe and Mail",
@@ -830,7 +858,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 60,
+   "n": 62,
    "title": "East Asia sees more heat waves followed by heavy rainfall",
    "desc": "What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat wave is followed by bouts of heavy rain, have already become more…",
    "src": "Phys.org",
@@ -844,7 +872,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 61,
+   "n": 63,
    "title": "The shocking methane math of the data center boom",
    "desc": "Dozens of US data center proposals include plans to power the facilities off the grid, using engines known to release the powerful greenhouse gas.",
    "src": "MIT Technology Review",
@@ -858,7 +886,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 62,
+   "n": 64,
    "title": "Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing",
    "desc": "New research shows that trees around the globe have dialed up photosynthesis in reaction to rising atmospheric carbon dioxide levels, but it's unclear how long they can keep thriving.",
    "src": "Live Science",
@@ -872,7 +900,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 63,
+   "n": 65,
    "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
    "desc": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
    "src": "The New York Times",
@@ -886,7 +914,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 64,
+   "n": 66,
    "title": "SpaceX will attempt a Starship double catch again this weekend",
    "desc": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
    "src": "Engadget",
@@ -900,7 +928,7 @@
    "sub": "Space"
   },
   {
-   "n": 65,
+   "n": 67,
    "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
    "desc": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster…",
    "src": "NASASpaceflight",
@@ -914,7 +942,7 @@
    "sub": "Space"
   },
   {
-   "n": 66,
+   "n": 68,
    "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
    "desc": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
    "src": "Ars Technica",
@@ -928,7 +956,7 @@
    "sub": "Space"
   },
   {
-   "n": 67,
+   "n": 69,
    "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
    "desc": "The first phase of testing will help NASA get ready for a Red Planet liftoff no sooner than 2028.",
    "src": "Space.com",
@@ -942,7 +970,7 @@
    "sub": "Space"
   },
   {
-   "n": 68,
+   "n": 70,
    "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
    "desc": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to",
    "src": "NASA",
@@ -956,7 +984,7 @@
    "sub": "Space"
   },
   {
-   "n": 69,
+   "n": 71,
    "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
    "desc": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for",
    "src": "NASA",
@@ -970,7 +998,7 @@
    "sub": "Space"
   },
   {
-   "n": 70,
+   "n": 72,
    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
    "desc": "Cryogenic propellants present numerous challenges. They boil into a vapor if they are not kept extremely cold, about minus 300 degrees Fahrenheit minimum in",
    "src": "NASA",
@@ -984,7 +1012,7 @@
    "sub": "Space"
   },
   {
-   "n": 71,
+   "n": 73,
    "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
    "desc": "Avengers: Doomsday is bringing annihilation, but there are other sci-fi movies about the end of the world that you need to watch.",
    "src": "Space.com",
@@ -998,7 +1026,7 @@
    "sub": "Space"
   },
   {
-   "n": 72,
+   "n": 74,
    "title": "APOD: 2026 December 19 - Pinhole Panorama Solargraph - NASA Science",
    "desc": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
    "src": "NASA",
@@ -1012,7 +1040,7 @@
    "sub": "Space"
   },
   {
-   "n": 73,
+   "n": 75,
    "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
    "desc": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and lan",
    "src": "NASA",
@@ -1026,7 +1054,7 @@
    "sub": "Space"
   },
   {
-   "n": 74,
+   "n": 76,
    "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
    "desc": "The finding fuels a global debate over whether curbs on AI-assisted cryptography research in US hinder cyber defence.",
    "src": "South China Morning Post",
@@ -1040,7 +1068,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 75,
+   "n": 77,
    "title": "Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
    "desc": "Taiwan said the “made in Taiwan” label represents the island’s long-term accumulation of technological capabilities.",
    "src": "The Straits Times",
@@ -1054,7 +1082,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 76,
+   "n": 78,
    "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
    "desc": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
    "src": "CNBC",
@@ -1068,7 +1096,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 77,
+   "n": 79,
    "title": "China maps out humanoid robot standards system, targeting 100 key standards by 2028",
    "desc": "China's Ministry of Industry and Information Technology (MIIT) and eight other government departments have issued national guidelines to build a standard system for the humanoid robot industry, aiming to draft at least 100 key…",
    "src": "DigiTimes",
@@ -1082,7 +1110,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 78,
+   "n": 80,
    "title": "Perplexity's new agent collaborates with a medley of models",
    "desc": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
    "src": "The Register",
@@ -1096,7 +1124,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 79,
+   "n": 81,
    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
    "desc": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”...",
    "src": "Ars Technica",
@@ -1110,7 +1138,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 80,
+   "n": 82,
    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "desc": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
    "src": "CNBC",
@@ -1124,7 +1152,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 81,
+   "n": 83,
    "title": "Why is the world fighting over AI chips?",
    "desc": "Governments are stopping shipments of advanced computer chips at borders.",
    "src": "Al Jazeera",
@@ -1138,7 +1166,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 82,
+   "n": 84,
    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
    "desc": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
    "src": "WIRED",
@@ -1152,7 +1180,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 83,
+   "n": 85,
    "title": "Our favorite Installer things of 2026",
    "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ",
    "src": "The Verge",
@@ -1166,7 +1194,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 84,
+   "n": 86,
    "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
    "desc": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
    "src": "CNBC",
@@ -1180,7 +1208,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 85,
+   "n": 87,
    "title": "US data centre developer to evaluate Xe-100 deployment",
    "desc": "Tract, a developer of data centre campuses, has entered into a strategic partnership with X-energy to explore the construction of up to 24 Xe-100 high-temperature gas-cooled reactors at Tract's data centre campuses in the western…",
    "src": "World Nuclear News",
@@ -1194,7 +1222,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 86,
+   "n": 88,
    "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
    "desc": "The Texas commission approved an agreement between Comanche Peak and Amazon to supply power for data centers.",
    "src": "ANS Nuclear Newswire",
@@ -1208,7 +1236,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 87,
+   "n": 89,
    "title": "Colorado utility considers deploying Xcimer fusion plant",
    "desc": "US laser fusion company Xcimer has signed a memorandum of understanding with community-owned public power utility Platte River Power Authority to assess the potential for a first-of-a-kind commercial laser fusion power plant in…",
    "src": "World Nuclear News",
@@ -1222,7 +1250,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 88,
+   "n": 90,
    "title": "Taipower applies to restart second nuclear power plant",
    "desc": "Taiwan Power Company has applied to the Nuclear Safety Commission for the renewal of the operating licence of the Kuosheng nuclear power plant, together with a plan for the restart of the two units, which were taken offline in…",
    "src": "World Nuclear News",
@@ -1236,7 +1264,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 89,
+   "n": 91,
    "title": "MARVEL microreactor goes critical",
    "desc": "The MARVEL microreactor at Idaho National Laboratory has achieved first criticality, a key milestone for the experimental reactor.",
    "src": "ANS Nuclear Newswire",
@@ -1250,7 +1278,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 90,
+   "n": 92,
    "title": "Installation of Bailong 2 containment starts",
    "desc": "The containment vessel bottom head has been hoisted into place for unit 2 of the Bailong nuclear power plant in the Guangxi Zhuang Autonomous Region of southern China, State Power Investment Corporation announced.  ;",
    "src": "World Nuclear News",
@@ -1264,7 +1292,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 91,
+   "n": 93,
    "title": "Underwater Volcano Power Could Help Islands Ditch Costly Diesel",
    "desc": "Seafloor geothermal avoids natural and geopolitical disasters",
    "src": "IEEE Spectrum",
@@ -1278,7 +1306,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 92,
+   "n": 94,
    "title": "Scientists build edible 'noodle battery' powered by gastric fluids — 2-inch zinc-and-gold strand holds 18 times a pacemaker's daily energy n",
    "desc": "The edible battery uses zinc and gold to store energy and connects to devices implanted in the gastrointestinal tract.",
    "src": "Tomshardware",
@@ -1292,7 +1320,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 93,
+   "n": 95,
    "title": "ST InP lasers land second AWS deal after Almae agreement",
    "desc": "STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity f",
    "src": "Eenewseurope",
@@ -1306,7 +1334,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 94,
+   "n": 96,
    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
    "desc": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
    "src": "CNBC",
@@ -1320,7 +1348,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 95,
+   "n": 97,
    "title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
    "desc": "Alice & Bob's Shor Cuts paper reduces the logical qubits and operations needed for Shor's algorithm to factor RSA-2048, compared with earlier estimates.",
    "src": "The Quantum Insider",
@@ -1334,7 +1362,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 96,
+   "n": 98,
    "title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
    "desc": "Quantum Machines will provide control technology for Elevate Quantum's planned IBM Falcon testbed, which is scheduled to open for commercial services in 2027.",
    "src": "The Quantum Insider",
@@ -1348,7 +1376,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 97,
+   "n": 99,
    "title": "NASA Takes Quantum Communications to Skies",
    "desc": "For the first time NASA sent individual particles of light between an aircraft and a ground station to help create a future of secure, quantum communications.",
    "src": "NASA",
@@ -1362,7 +1390,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 98,
+   "n": 100,
    "title": "Scientists Demonstrate Quantum Spin Control Inside Living Human Cells at Room Temperature",
    "desc": "Artistic representation of quantum spin control in an engineered fluorescent protein inside a living cell.",
    "src": "The Quantum Insider",
@@ -1376,7 +1404,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 99,
+   "n": 101,
    "title": "EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks",
    "desc": "EigenOrbit has rerun published quantum attack estimates for RSA-2048 and lattice cryptography, adding hardware error-rate scenarios to its threat register.",
    "src": "The Quantum Insider",
@@ -1390,7 +1418,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 100,
+   "n": 102,
    "title": "Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization",
    "desc": "Foxconn has staked out a distinctive position in the quantum computing industry by choosing trapped-ion technology as its primary architectural path.",
    "src": "DigiTimes",
@@ -1404,7 +1432,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 101,
+   "n": 103,
    "title": "Inside Europe’s fight to protect the technology behind its chipmaking edge",
    "desc": "Zeiss, the sole maker of mirrors for ASML's advanced lithography machines, is ramping up patents and lobbying as China and Washington apply pressure.",
    "src": "Fortune",
@@ -1418,7 +1446,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 102,
+   "n": 104,
    "title": "JX Advanced Metals to expand InP substrate capacity tenfold",
    "desc": "Japan's JX Advanced Metals has approved JPY120 billion (approx. US$741 million) in capital spending to expand production of indium phosphide (InP) substrates, a key material for optical communications, as data center operators…",
    "src": "DigiTimes",
@@ -1432,7 +1460,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 103,
+   "n": 105,
    "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
    "desc": "Samsung Electronics is reportedly developing faster versions of its eighth- and ninth-generation NAND flash chips to meet demand for high-performance storage as large-scale investment in its next-generation V10 NAND faces delays.",
    "src": "DigiTimes",
@@ -1446,7 +1474,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 104,
+   "n": 106,
    "title": "AMD's 22-core 'Medusa Point' APU surfaces with Radeon 960M graphics",
    "desc": "AMD's next-generation mobile processor could combine a 10-core Zen 6 APU with a 12-core chiplet, while retaining RDNA 3.5 integrated graphics.",
    "src": "Tom's Hardware",
@@ -1460,7 +1488,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 105,
+   "n": 107,
    "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
    "desc": "Not much Christmas cheer for staff at chipmaker's datacenter business",
    "src": "The Register",
@@ -1474,7 +1502,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 106,
+   "n": 108,
    "title": "Trump says Bessent, Lutnick ‘straightened out’ their China chip export dispute",
    "desc": "His remarks followed the unusually public feud between the 2 senior cabinet officials.",
    "src": "The Straits Times",
@@ -1488,7 +1516,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 107,
+   "n": 109,
    "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs — boosts Metro: Last Light to 245 FPS and beats GPU acceler",
    "desc": "The new open-source tool, called UnhobbleX, unlocks multi-threaded CPU support for classic PhysX PC games. It gives gamers on AMD and Intel systems the opportunity to play titles like Batman: Arkham Asylum in their original glory, and it can boost the frame rates of PhysX titles even on Nvidia gamin",
    "src": "Tomshardware",
@@ -1502,7 +1530,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 108,
+   "n": 110,
    "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings — workaround needs no GPU flashing,",
    "desc": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
    "src": "Tomshardware",
