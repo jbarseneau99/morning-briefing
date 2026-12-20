@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated_at": "2026-12-20T12:15:32-0500",
+ "updated_at": "2026-12-20T13:21:44-0500",
  "built_at": "2026-12-20T05:42:00-0500",
  "stories": [
   {
@@ -1153,6 +1153,20 @@
   },
   {
    "n": 83,
+   "title": "Change these settings on your Blink security cameras right away - Engadget",
+   "desc": "Ensure your footage is secure, and stop your camera from draining its battery.",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/",
+   "dt": "Dec 20",
+   "img": "94ea216099.jpg",
+   "id": "u94ea216099",
+   "added_at": "2026-12-20T13:21:44-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 84,
    "title": "Foxconn interview, part 3: can Taiwan become quantum's TSMC?",
    "desc": "Taiwan's quantum industry has moved from watching to following, but it still trails its rivals in investment and ecosystem maturity. The US has tech giants, national labs, universities and venture capital working together. Europe has long-running flagship programmes and cross-border frameworks. Japa",
    "src": "DigiTimes",
@@ -1166,7 +1180,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 84,
+   "n": 85,
    "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’",
    "desc": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to cost $8 billion, according to a report.",
    "src": "Tomshardware",
@@ -1180,7 +1194,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 85,
+   "n": 86,
    "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM — Unitcom pairs a single refurbished 16GB DDR4 stick with Ryzen chip start",
    "desc": "Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a single refurbished 16GB DDR4-3200 memory module.",
    "src": "Tomshardware",
@@ -1194,7 +1208,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 86,
+   "n": 87,
    "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU — Intel Core i9-14900K CPU temps drop to 20C",
    "desc": "TrashBench carved out the internals of an old AC outdoor unit and put an Intel Core i9-14900K and RTX 3080 inside.",
    "src": "Tomshardware",
@@ -1208,7 +1222,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 87,
+   "n": 88,
    "title": "AMD runs DeepSeek’s massive 763-billion-parameter Flash AI model on a single 192GB Ryzen chip by keeping a 135GB lookup table on the SSD — h",
    "desc": "AMD says a 192GB Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at up to 32 tokens per second with its lookup table on an SSD.",
    "src": "Tomshardware",
@@ -1222,7 +1236,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 88,
+   "n": 89,
    "title": "Flipper Zero used as a live GPU monitor for Linux users — the handy gadget's display can toggle between stats and charts for up to four GPUs",
    "desc": "Flipper Zero, the popular pocket-sized hardware hacking and electronics multitool, has been demonstrated working as a handy GPU monitoring gadget.",
    "src": "Tomshardware",
@@ -1236,7 +1250,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 89,
+   "n": 90,
    "title": "Taiwan to probe firms blacklisted by US over AI chips",
    "desc": "Taiwan will investigate companies the US blacklisted over AI chip exports.",
    "src": "nytimes.com",
@@ -1250,7 +1264,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 90,
+   "n": 91,
    "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
    "desc": "The proposed measures would establish mechanism to verify chip export destinations, increase congressional oversight and impose restrictions on US allies.",
    "src": "The Straits Times",
@@ -1264,7 +1278,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia ",
    "desc": "Financial Times : Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals — ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
    "src": "Techmeme",
@@ -1278,7 +1292,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Comme",
    "desc": "Tokyo-based firms Ubitus, Visual Technology, and NHP Solution were added to the export control list, making it difficult, if not impossible, for them to purchase the most powerful Nvidia chips.",
    "src": "Tomshardware",
@@ -1292,7 +1306,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
    "desc": "Try Meshy 7.5, Meshy's newest AI 3D model generator, for 70% off. New customers pay only $6 for the first month with an exclusive Tom's Hardware code.",
    "src": "Tomshardware",
