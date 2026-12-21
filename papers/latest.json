@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated_at": "2026-12-20T21:17:27-0500",
+ "updated_at": "2026-12-20T22:20:35-0500",
  "built_at": "2026-12-20T05:42:00-0500",
  "stories": [
   {
@@ -957,6 +957,22 @@
    "img": "",
    "id": "u69995bd58b",
    "added_at": "2026-12-20T21:17:27-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 61,
+   "title": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)",
+   "desc": "Inspired by the neuroscientific theory of a global neuronal workspace (GNW), Gurnee et al. report the discovery, within a band of intermediate layers of a large language model, of a reportable subframe called \"J-space\" with several points of close similarity t",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.30393",
+   "dt": "Dec 18",
+   "img": "",
+   "id": "ud8cccf1af9",
+   "added_at": "2026-12-20T22:20:35-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",
