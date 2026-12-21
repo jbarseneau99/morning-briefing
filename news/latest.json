@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "updated_at": "2026-12-21T10:29:45-0500",
+ "updated_at": "2026-12-21T11:26:04-0500",
  "built_at": "2026-12-21T05:29:30-05:00",
  "stories": [
   {
@@ -993,6 +993,22 @@
    "region": "North America",
    "topic": "Climate & disasters",
    "cat": "North America",
+   "sub": ""
+  },
+  {
+   "n": 63,
+   "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+   "desc": "Sudan drone attack kills more than 40 civilians, says MSF",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+   "dt": "Dec 21",
+   "img": "941c0b1acb.jpg",
+   "id": "u941c0b1acb",
+   "added_at": "2026-12-21T11:26:04-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Society & justice",
+   "cat": "Africa",
    "sub": ""
   }
  ]
