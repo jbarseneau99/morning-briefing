@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-22T16:25:02-0500",
+ "updated_at": "2026-12-22T17:18:03-0500",
  "built_at": "2026-12-22T05:36:50-05:00",
  "stories": [
   {
@@ -1251,6 +1251,20 @@
   },
   {
    "n": 90,
+   "title": "Alberta’s plan to enforce minimum carbon price squeezes renewables, experts warn",
+   "desc": "Addressing the oversupplied carbon market was a condition for Ottawa’s backing of Pacific Link pipeline",
+   "src": "The Globe and Mail",
+   "url": "https://www.theglobeandmail.com/business/article-alberta-minimum-carbon-price-renewables-pacific-link-pipeline/",
+   "dt": "Dec 22",
+   "img": "89dc61cf35.jpg",
+   "id": "u89dc61cf35",
+   "added_at": "2026-12-22T17:18:03-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Earth & Climate"
+  },
+  {
+   "n": 91,
    "title": "An advance in electric ammonia production could help cut fertilizer emissions",
    "desc": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4% of the world's energy and accounts for about 2% of global greenhouse gas emissions every year.",
    "src": "Phys.org",
@@ -1264,7 +1278,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals",
    "desc": "Researchers have developed an efficient method for the exclusive catalytic chemical conversion of polyesters, including PET (polyethylene terephthalate), using alcohols.",
    "src": "Phys.org",
@@ -1278,7 +1292,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
    "desc": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas.",
    "src": "Phys.org",
@@ -1292,7 +1306,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "Swancor aims for 2027 mass production of CCL materials to tap AI server demand",
    "desc": "Swancor Holding plans to step up research and development and capital spending in 2027, when the first phase of its first production line for copper-clad laminate (CCL) materials is expected to enter mass production,…",
    "src": "DigiTimes",
@@ -1306,7 +1320,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 94,
+   "n": 95,
    "title": "Crystal Jade Fine Dining fined $1,250 for tax breach; Eagle I Security fined $10,000 over CPF",
    "desc": "Restaurant group subsidiary failed to submit a complete income tax return for the Year of Assessment 2025.",
    "src": "The Straits Times",
@@ -1320,7 +1334,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 95,
+   "n": 96,
    "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
    "desc": "Dec 22 - SpaceX's next-generation Starship rocket sailed through Earth orbit on Tuesday as it neared the end of its latest test flight and an attempt to pilot itself safely back to the Texas launch tower where the…",
    "src": "The Straits Times",
@@ -1334,7 +1348,7 @@
    "sub": "Space"
   },
   {
-   "n": 96,
+   "n": 97,
    "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
    "desc": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
    "src": "Ars Technica",
@@ -1348,7 +1362,7 @@
    "sub": "Space"
   },
   {
-   "n": 97,
+   "n": 98,
    "title": "Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
    "desc": "China has not acknowledged the test.",
    "src": "The Straits Times",
@@ -1362,7 +1376,7 @@
    "sub": "Space"
   },
   {
-   "n": 98,
+   "n": 99,
    "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
    "desc": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
    "src": "Al Jazeera",
@@ -1376,7 +1390,7 @@
    "sub": "Space"
   },
   {
-   "n": 99,
+   "n": 100,
    "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
    "desc": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
    "src": "Ars Technica",
@@ -1390,7 +1404,7 @@
    "sub": "Space"
   },
   {
-   "n": 100,
+   "n": 101,
    "title": "NASA working to fix faulty cooling unit on the International Space Station",
    "desc": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
    "src": "Space.com",
@@ -1404,7 +1418,7 @@
    "sub": "Space"
   },
   {
-   "n": 101,
+   "n": 102,
    "title": "NASA Looks Ahead to Moon Base Mission Control",
    "desc": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
    "src": "NASA",
@@ -1418,7 +1432,7 @@
    "sub": "Space"
   },
   {
-   "n": 102,
+   "n": 103,
    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
    "desc": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
    "src": "NASA",
@@ -1432,7 +1446,7 @@
    "sub": "Space"
   },
   {
-   "n": 103,
+   "n": 104,
    "title": "Japan to launch first space surveillance satellite for monitoring other countries’ satellites",
    "desc": "The first satellite with a flagship H3 rocket will be launched from the Tanegashima Space Center on Feb 27.",
    "src": "The Straits Times",
@@ -1446,7 +1460,7 @@
    "sub": "Space"
   },
   {
-   "n": 104,
+   "n": 105,
    "title": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports",
    "desc": "JERUSALEM, Dec 22 - A move by Benjamin Netanyahu to launch an attack on Iran right before he was ousted this month failed because neither Washington nor the Israeli military supported it, Israel's Army Radio reported on Tuesday.",
    "src": "The Straits Times",
@@ -1460,7 +1474,7 @@
    "sub": "Space"
   },
   {
-   "n": 105,
+   "n": 106,
    "title": "Anthropic expects self-improving AI to arrive by next summer",
    "desc": "Company believes systems will be able to build and upgrade themselves without human input within the next six months",
    "src": "Financial Times",
@@ -1474,7 +1488,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 106,
+   "n": 107,
    "title": "DeepSeek’s new open-weight AI model beats rivals, is able to hack systems for 23 US cents",
    "desc": "DeepSeek’s latest open-weight artificial intelligence model has ranked as the most powerful model in the world for its cyber hacking capabilities such as compromising multiple IT systems for as little as 23 US cents,…",
    "src": "South China Morning Post",
@@ -1488,7 +1502,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 107,
+   "n": 108,
    "title": "Moonshot launches Kimi K3.2 Flash for speed and low cost",
    "desc": "Moonshot AI released Kimi K3.2 Flash, its first smaller, low-cost Flash model, with a 1M-token context window.",
    "src": "Moonshot AI",
@@ -1502,7 +1516,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 108,
+   "n": 109,
    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
    "desc": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
    "src": "TechCrunch",
@@ -1516,7 +1530,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 109,
+   "n": 110,
    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
    "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
    "src": "TechCrunch",
@@ -1530,7 +1544,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 110,
+   "n": 111,
    "title": "China's X-Humanoid bets on wheels over legs for factory robots",
    "desc": "X-Humanoid has given its latest industrial humanoid robot wheels instead of legs, betting that factories will value endurance over agility.",
    "src": "DigiTimes",
@@ -1544,7 +1558,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 111,
+   "n": 112,
    "title": "Robots build solar farms as US solar power growth faces labor shortage",
    "desc": "One robot can install 600 solar panels per day in tandem with a human coworker.",
    "src": "Ars Technica",
@@ -1558,7 +1572,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 112,
+   "n": 113,
    "title": "UK looks to allies to help build sovereign AI models",
    "desc": "Capital required to create ‘BritGPT’ represents steep barrier that could be lowered by collaboration",
    "src": "Financial Times",
@@ -1572,7 +1586,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 113,
+   "n": 114,
    "title": "Soaring AI Costs Fuel a New Market for Stolen Computing Power",
    "desc": "AI startups are on the hunt for a new type of attack targeting an increasingly valuable asset: computing power.",
    "src": "Bloomberg",
@@ -1586,7 +1600,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 114,
+   "n": 115,
    "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
    "desc": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
    "src": "Tom's Hardware",
@@ -1600,7 +1614,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 115,
+   "n": 116,
    "title": "First criticality for MARVEL research reactor",
    "desc": "The US Department of Energy's MARVEL microreactor, a new test bed designed to accelerate advanced nuclear technologies, is the first new US research reactor to be started up at Idaho National Laboratory in five decades.",
    "src": "World Nuclear News",
@@ -1614,7 +1628,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 116,
+   "n": 117,
    "title": "Big Tech carbon footprint from the grid grows with AI boom",
    "desc": "Utilities serving hyperscalers have expanded new gas-fired power capacity and delayed coal-powered plant closures while also adding clean energy",
    "src": "Financial Times",
@@ -1628,7 +1642,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 117,
+   "n": 118,
    "title": "Beyond chips: China's AI race shifts to the power grid",
    "desc": "China's National Energy Administration (NEA) estimates that electricity consumption by computing power in China will reach 800 billion kilowatt-hours by 2030, accounting for about 6% of total national power consumption.",
    "src": "DigiTimes",
@@ -1642,7 +1656,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "Fully electric cars pass a quarter of global sales",
    "desc": "BEVs reached 25.6% of global new car sales in November, a first, per Ember data.",
    "src": "InsideEVs",
@@ -1656,7 +1670,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
    "desc": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
    "src": "TechCrunch",
@@ -1670,7 +1684,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "Made in America: Toyota’s $100 million electric forklift factory",
    "desc": "Toyota Material Handling “officially” kicked off production at its new $100 million electric forklift factory in Indiana to much fanfare this past summer – and now, the first American-made electric forklifts are making…",
    "src": "Electrek",
@@ -1684,7 +1698,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "MoD in talks to salvage UK’s £200mn battery facility with drone orders",
    "desc": "Move to support Coventry hub comes as government aims to shift production of homegrown battery cells away from use in EVs",
    "src": "Financial Times",
@@ -1698,7 +1712,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
    "desc": "Producing fuels and chemicals with renewable electricity could help reduce our dependence on fossil fuels. One way to do this is through electrolysis, a process that uses electricity to drive chemical reactions.",
    "src": "Phys.org",
@@ -1712,7 +1726,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 123,
+   "n": 124,
    "title": "Darlington nuclear reactor taken offline for maintenance",
    "desc": "Ontario’s nuclear stations are generating less power amid large-scale refurbishments and increased outage days",
    "src": "The Globe and Mail",
@@ -1726,7 +1740,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "Pebble Is Making the Smartwatch Fun Again",
    "desc": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
    "src": "WIRED",
@@ -1740,7 +1754,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "India unveils 10-qubit quantum processor as Andhra Pradesh starts quantum hardware exports",
    "desc": "Andhra Pradesh is positioning its Amaravati Quantum Valley as a supplier of quantum hardware, not just a buyer, pairing the launch of an indigenously developed 10-qubit processor with the state's first export orders for…",
    "src": "DigiTimes",
@@ -1754,7 +1768,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 126,
+   "n": 127,
    "title": "Microsoft to complete post-quantum cryptography transition by end-2027 as CEO urges lower AI security costs",
    "desc": "Artificial intelligence (AI) is accelerating the discovery of vulnerabilities in enterprise software.",
    "src": "DigiTimes",
@@ -1768,7 +1782,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 127,
+   "n": 128,
    "title": "Germany-based surveillance drone maker Quantum Systems extends its $1.2B Series D in July, boosting its valuation from $8B to $11B, as it pl",
    "desc": "Mark Bergen / Bloomberg : Germany-based surveillance drone maker Quantum Systems extends its $1.2B Series D in July, boosting its valuation from $8B to $11B, as it plans an IPO — Drone startup Quantum Systems has extended its July funding round to reach an $11 billion valuation, more than triple wha",
    "src": "Techmeme",
@@ -1782,7 +1796,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 128,
+   "n": 129,
    "title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
    "desc": "Insider Brief Merlin Cyber and Keyfactor have partnered to help U.S. federal agencies identify cryptographic risks and prepare for the transition to post-quantum cryptography. The partnership combines Keyfactor‘s AgileSec cryptographic discovery and crypto-agility capabilities with Merlin Cyber’s fe",
    "src": "Thequantuminsider",
@@ -1796,7 +1810,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 129,
+   "n": 130,
    "title": "From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions",
    "desc": "Insider’s Brief China is expanding its national quantum technology strategy to pursue fault-tolerant quantum computing, integrated space-ground quantum communications and high-precision quantum sensing, according to a congressional commission. The commission warns that China is already collecting en",
    "src": "Thequantuminsider",
@@ -1810,7 +1824,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 130,
+   "n": 131,
    "title": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing",
    "desc": "Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities. The proposed acquisition combines the companies’ Rydberg atom-based sensing and photonics expertise to develop ",
    "src": "Thequantuminsider",
@@ -1824,7 +1838,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 131,
+   "n": 132,
    "title": "Aalto University Secures €16.5 Million for Quantum and Space Research",
    "desc": "Insider Brief The Technology Industries of Finland Centennial Foundation has awarded €16.5 million to two Aalto University-led research programmes covering scalable quantum computing and very low Earth orbit satellites. The €9 million SQLab project will develop an autonomous quantum processing unit ",
    "src": "Thequantuminsider",
@@ -1838,7 +1852,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 132,
+   "n": 133,
    "title": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding",
    "desc": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies. The funding aims to help eligible companies advance towards fault-tolerant quantum computing and strengthen Canada’",
    "src": "Thequantuminsider",
@@ -1852,7 +1866,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 133,
+   "n": 134,
    "title": "TQI's 5 Most-Read Quantum Security Stories of 2026",
    "desc": "As artificial intelligence and quantum computing matured in 2026, cryptography was — by no means an exaggeration and perhaps an understatement — one of the biggest topics in the quantum industry and unquestionably the biggest story in the quantum security sector. Here are the five security stories p",
    "src": "Thequantuminsider",
@@ -1866,7 +1880,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 134,
+   "n": 135,
    "title": "Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers — PCIe 6.0 X3 enterprise chip gets it ou",
    "desc": "Phison has built post-quantum cryptography into its E28 and E37T SSD controllers, now in full mass production.",
    "src": "Tomshardware",
@@ -1880,7 +1894,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 135,
+   "n": 136,
    "title": "What US chip export controls will mean for Nvidia and the world",
    "desc": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
    "src": "Financial Times",
@@ -1894,7 +1908,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 136,
+   "n": 137,
    "title": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
    "desc": "China slammed expansive new chip curbs passed by Congress and threatened to retaliate, accusing Washington of coercion and infringing on other nations’ sovereignty.",
    "src": "Bloomberg",
@@ -1908,7 +1922,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 137,
+   "n": 138,
    "title": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty",
    "desc": "New US measures to further curb China’s access to AI chip technology may undermine the right of other nations to make decisions over export controls, Japan’s Trade Minister Ryosei Akazawa said.",
    "src": "Bloomberg",
@@ -1922,7 +1936,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 138,
+   "n": 139,
    "title": "ASML to continue 30% DUV expansion plans despite new US MATCH Act chip curbs",
    "desc": "Dutch chipmaking equipment giant ASML said it is sticking with plans to expand deep-ultraviolet lithography output by 30% even as US lawmakers pass tighter restrictions on China sales.",
    "src": "Reuters",
@@ -1936,7 +1950,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 139,
+   "n": 140,
    "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
    "desc": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade…",
    "src": "EE Times",
@@ -1950,7 +1964,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 140,
+   "n": 141,
    "title": "Taiwan's CMMT, East Tender swap shares to chase AI chip packaging demand",
    "desc": "Taiwanese polarizer maker Cheng Mei Materials Technology (CMMT) and optical communications filter and materials supplier East Tender Optoelectronics have agreed to swap shares and form a long-term strategic alliance to…",
    "src": "DigiTimes",
@@ -1964,7 +1978,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 141,
+   "n": 142,
    "title": "China's Longsys launches removable LPDDR modules to cut PC memory costs",
    "desc": "Chinese memory module and storage supplier Longsys has launched its first LPDIMM, a removable low-power memory module for laptops, mini PCs and edge artificial intelligence (AI) devices, as rising memory prices put…",
    "src": "DigiTimes",
@@ -1978,7 +1992,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 142,
+   "n": 143,
    "title": "SK Hynix bets on AI storage despite NAND glut fears",
    "desc": "SK Hynix has reportedly stopped feeding new wafers into production of its 128-layer NAND flash, beginning the retirement of a chip generation it has made for about seven years.",
    "src": "DigiTimes",
@@ -1992,7 +2006,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 143,
+   "n": 144,
    "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
    "desc": "Beijing also wants to uphold the security and resilience of global industrial and supply chains.",
    "src": "The Straits Times",
@@ -2006,7 +2020,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 144,
+   "n": 145,
    "title": "China and EU criticise US move to restrict AI chip exports",
    "desc": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "src": "BBC",
