@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-22T08:25:09-0500",
+ "updated_at": "2026-12-22T09:27:58-0500",
  "built_at": "2026-12-22T05:36:50-05:00",
  "stories": [
   {
@@ -1699,6 +1699,76 @@
   },
   {
    "n": 122,
+   "title": "From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions",
+   "desc": "Insider’s Brief China is expanding its national quantum technology strategy to pursue fault-tolerant quantum computing, integrated space-ground quantum communications and high-precision quantum sensing, according to a congressional commission. The commission warns that China is already collecting en",
+   "src": "Thequantuminsider",
+   "url": "https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions/",
+   "dt": "Dec 22",
+   "img": "39f4c5ae2c.jpg",
+   "id": "u39f4c5ae2c",
+   "added_at": "2026-12-22T09:27:58-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 123,
+   "title": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing",
+   "desc": "Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities. The proposed acquisition combines the companies’ Rydberg atom-based sensing and photonics expertise to develop ",
+   "src": "Thequantuminsider",
+   "url": "https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/",
+   "dt": "Dec 22",
+   "img": "057131efbb.jpg",
+   "id": "u057131efbb",
+   "added_at": "2026-12-22T09:27:58-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 124,
+   "title": "Aalto University Secures €16.5 Million for Quantum and Space Research",
+   "desc": "Insider Brief The Technology Industries of Finland Centennial Foundation has awarded €16.5 million to two Aalto University-led research programmes covering scalable quantum computing and very low Earth orbit satellites. The €9 million SQLab project will develop an autonomous quantum processing unit ",
+   "src": "Thequantuminsider",
+   "url": "https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/",
+   "dt": "Dec 22",
+   "img": "a7791a8f8c.jpg",
+   "id": "ua7791a8f8c",
+   "added_at": "2026-12-22T09:27:58-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 125,
+   "title": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding",
+   "desc": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies. The funding aims to help eligible companies advance towards fault-tolerant quantum computing and strengthen Canada’",
+   "src": "Thequantuminsider",
+   "url": "https://thequantuminsider.com/2026/12/22/canada-quantum-champions-program-phase-2-200-million/",
+   "dt": "Dec 22",
+   "img": "1ddbf89708.jpg",
+   "id": "u1ddbf89708",
+   "added_at": "2026-12-22T09:27:58-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 126,
+   "title": "TQI's 5 Most-Read Quantum Security Stories of 2026",
+   "desc": "As artificial intelligence and quantum computing matured in 2026, cryptography was — by no means an exaggeration and perhaps an understatement — one of the biggest topics in the quantum industry and unquestionably the biggest story in the quantum security sector. Here are the five security stories p",
+   "src": "Thequantuminsider",
+   "url": "https://thequantuminsider.com/2026/12/22/tqis-5-most-read-quantum-security-stories-of-2026/",
+   "dt": "Dec 22",
+   "img": "fcf449ab07.jpg",
+   "id": "ufcf449ab07",
+   "added_at": "2026-12-22T09:27:58-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 127,
    "title": "What US chip export controls will mean for Nvidia and the world",
    "desc": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
    "src": "Financial Times",
@@ -1712,7 +1782,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 123,
+   "n": 128,
    "title": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
    "desc": "China slammed expansive new chip curbs passed by Congress and threatened to retaliate, accusing Washington of coercion and infringing on other nations’ sovereignty.",
    "src": "Bloomberg",
@@ -1726,7 +1796,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 124,
+   "n": 129,
    "title": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty",
    "desc": "New US measures to further curb China’s access to AI chip technology may undermine the right of other nations to make decisions over export controls, Japan’s Trade Minister Ryosei Akazawa said.",
    "src": "Bloomberg",
@@ -1740,7 +1810,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 125,
+   "n": 130,
    "title": "ASML to continue 30% DUV expansion plans despite new US MATCH Act chip curbs",
    "desc": "Dutch chipmaking equipment giant ASML said it is sticking with plans to expand deep-ultraviolet lithography output by 30% even as US lawmakers pass tighter restrictions on China sales.",
    "src": "Reuters",
@@ -1754,7 +1824,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 126,
+   "n": 131,
    "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
    "desc": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade…",
    "src": "EE Times",
@@ -1768,7 +1838,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 127,
+   "n": 132,
    "title": "Taiwan's CMMT, East Tender swap shares to chase AI chip packaging demand",
    "desc": "Taiwanese polarizer maker Cheng Mei Materials Technology (CMMT) and optical communications filter and materials supplier East Tender Optoelectronics have agreed to swap shares and form a long-term strategic alliance to…",
    "src": "DigiTimes",
@@ -1782,7 +1852,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 128,
+   "n": 133,
    "title": "China's Longsys launches removable LPDDR modules to cut PC memory costs",
    "desc": "Chinese memory module and storage supplier Longsys has launched its first LPDIMM, a removable low-power memory module for laptops, mini PCs and edge artificial intelligence (AI) devices, as rising memory prices put…",
    "src": "DigiTimes",
@@ -1796,7 +1866,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 129,
+   "n": 134,
    "title": "SK Hynix bets on AI storage despite NAND glut fears",
    "desc": "SK Hynix has reportedly stopped feeding new wafers into production of its 128-layer NAND flash, beginning the retirement of a chip generation it has made for about seven years.",
    "src": "DigiTimes",
@@ -1810,7 +1880,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 130,
+   "n": 135,
    "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
    "desc": "Beijing also wants to uphold the security and resilience of global industrial and supply chains.",
    "src": "The Straits Times",
@@ -1819,6 +1889,20 @@
    "img": "1da9d37874.jpg",
    "id": "u1da9d37874",
    "added_at": "2026-12-22T07:25:55-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 136,
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "desc": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 21",
+   "img": "1ee2b4c97a.jpg",
+   "id": "u1ee2b4c97a",
+   "added_at": "2026-12-22T09:27:58-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
