@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "updated_at": "2026-12-21T20:19:17-0500",
+ "updated_at": "2026-12-21T21:31:11-0500",
  "built_at": "2026-12-21T05:29:30-05:00",
  "stories": [
   {
@@ -1713,6 +1713,20 @@
   },
   {
    "n": 123,
+   "title": "Ottawa pledges additional $200-million to keep quantum computing companies in Canada",
+   "desc": "The second phase of the federal champions program will kick off next year",
+   "src": "The Globe and Mail",
+   "url": "https://www.theglobeandmail.com/business/technology/article-ottawa-pledges-200-million-canadian-quantum-champions-program/",
+   "dt": "Dec 21",
+   "img": "d7cf7850cf.jpg",
+   "id": "ud7cf7850cf",
+   "added_at": "2026-12-21T21:31:11-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 124,
    "title": "China Warns of ‘Silicon Curtain’ as US Moves on Export Controls",
    "desc": "China warned the US against raising a “silicon curtain” over artificial intelligence as Washington moves closer to enacting some of its toughest-ever semiconductor curbs, a step that threatens a fragile trade truce and…",
    "src": "Bloomberg",
@@ -1726,7 +1740,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "India opens Semicon 2.0 design funding, aims for 40% of global chip design workforce by 2032",
    "desc": "India is putting chip design and chip intellectual property owned in India at the front of its semiconductor policy.",
    "src": "DigiTimes",
@@ -1740,7 +1754,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "Arm China integrates PQC into security IP for AI and automotive markets",
    "desc": "Arm China has recently integrated post-quantum cryptography (PQC) functionality into its",
    "src": "DigiTimes",
@@ -1754,7 +1768,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 126,
+   "n": 127,
    "title": "China threatens 'measures' against US laws to restrict AI chip exports",
    "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "src": "BBC",
@@ -1768,7 +1782,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 127,
+   "n": 128,
    "title": "AI trade in focus as Senate passes pill to tighten chip export controls",
    "desc": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips.",
    "src": "CNBC",
@@ -1782,7 +1796,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 128,
+   "n": 129,
    "title": "New US chip export Bill will tighten the screws on South-east Asia",
    "desc": "The planned restrictions come on top of Commerce Department curbs that already affect the region.",
    "src": "The Straits Times",
@@ -1796,7 +1810,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 129,
+   "n": 130,
    "title": "OpenAI halts experiment after AI agents go rogue, host group wedding",
    "desc": "OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created for semiconductor-related work, unexpectedly used music ‌an",
    "src": "France 24",
@@ -1810,7 +1824,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 130,
+   "n": 131,
    "title": "After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a “silicon curtain” over AI, among the most senior offi",
    "desc": "Grady McGregor / Bloomberg : After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a “silicon curtain” over AI, among the most senior officials to do so — China warned the US against raising a “silicon curtain” over artificial intelligence as Washington moves closer to",
    "src": "Techmeme",
@@ -1824,7 +1838,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 131,
+   "n": 132,
    "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet — t",
    "desc": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
    "src": "Tomshardware",
@@ -1838,7 +1852,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 132,
+   "n": 133,
    "title": "Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% ",
    "desc": "Eleanor Olcott / Financial Times : Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks — Setbacks severely dented the ability to keep pace with increasingly powerful American models — The mood in",
    "src": "Techmeme",
