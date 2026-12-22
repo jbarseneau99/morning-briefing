@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-22T07:25:55-0500",
+ "updated_at": "2026-12-22T08:25:09-0500",
  "built_at": "2026-12-22T05:36:50-05:00",
  "stories": [
   {
@@ -1685,6 +1685,20 @@
   },
   {
    "n": 121,
+   "title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
+   "desc": "Insider Brief Merlin Cyber and Keyfactor have partnered to help U.S. federal agencies identify cryptographic risks and prepare for the transition to post-quantum cryptography. The partnership combines Keyfactor‘s AgileSec cryptographic discovery and crypto-agility capabilities with Merlin Cyber’s fe",
+   "src": "Thequantuminsider",
+   "url": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness/",
+   "dt": "Dec 22",
+   "img": "8aa810c618.jpg",
+   "id": "u8aa810c618",
+   "added_at": "2026-12-22T08:25:09-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 122,
    "title": "What US chip export controls will mean for Nvidia and the world",
    "desc": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
    "src": "Financial Times",
@@ -1698,7 +1712,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
    "desc": "China slammed expansive new chip curbs passed by Congress and threatened to retaliate, accusing Washington of coercion and infringing on other nations’ sovereignty.",
    "src": "Bloomberg",
@@ -1712,7 +1726,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 123,
+   "n": 124,
    "title": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty",
    "desc": "New US measures to further curb China’s access to AI chip technology may undermine the right of other nations to make decisions over export controls, Japan’s Trade Minister Ryosei Akazawa said.",
    "src": "Bloomberg",
@@ -1726,7 +1740,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "ASML to continue 30% DUV expansion plans despite new US MATCH Act chip curbs",
    "desc": "Dutch chipmaking equipment giant ASML said it is sticking with plans to expand deep-ultraviolet lithography output by 30% even as US lawmakers pass tighter restrictions on China sales.",
    "src": "Reuters",
@@ -1740,7 +1754,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
    "desc": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade…",
    "src": "EE Times",
@@ -1754,7 +1768,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 126,
+   "n": 127,
    "title": "Taiwan's CMMT, East Tender swap shares to chase AI chip packaging demand",
    "desc": "Taiwanese polarizer maker Cheng Mei Materials Technology (CMMT) and optical communications filter and materials supplier East Tender Optoelectronics have agreed to swap shares and form a long-term strategic alliance to…",
    "src": "DigiTimes",
@@ -1768,7 +1782,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 127,
+   "n": 128,
    "title": "China's Longsys launches removable LPDDR modules to cut PC memory costs",
    "desc": "Chinese memory module and storage supplier Longsys has launched its first LPDIMM, a removable low-power memory module for laptops, mini PCs and edge artificial intelligence (AI) devices, as rising memory prices put…",
    "src": "DigiTimes",
@@ -1782,7 +1796,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 128,
+   "n": 129,
    "title": "SK Hynix bets on AI storage despite NAND glut fears",
    "desc": "SK Hynix has reportedly stopped feeding new wafers into production of its 128-layer NAND flash, beginning the retirement of a chip generation it has made for about seven years.",
    "src": "DigiTimes",
@@ -1796,7 +1810,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 129,
+   "n": 130,
    "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
    "desc": "Beijing also wants to uphold the security and resilience of global industrial and supply chains.",
    "src": "The Straits Times",
