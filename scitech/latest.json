@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated_at": "2026-12-23T12:18:30-0500",
+ "updated_at": "2026-12-23T13:25:54-0500",
  "built_at": "2026-12-23T05:29:41-05:00",
  "stories": [
   {
@@ -1713,6 +1713,20 @@
   },
   {
    "n": 123,
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "desc": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "dt": "Dec 23",
+   "img": "95eab91e87.jpg",
+   "id": "u95eab91e87",
+   "added_at": "2026-12-23T13:25:54-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 124,
    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
    "desc": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
    "src": "CNBC",
@@ -1726,7 +1740,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
    "desc": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
    "src": "The New York Times",
@@ -1740,7 +1754,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
    "desc": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
    "src": "CNBC",
@@ -1754,7 +1768,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 126,
+   "n": 127,
    "title": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
    "desc": "Beijing is considering broad new rare earth export curbs in response to sweeping US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people familiar with the matter.",
    "src": "Bloomberg",
@@ -1768,7 +1782,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 127,
+   "n": 128,
    "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US chip bill",
    "desc": "China’s semiconductor industry group has urged Beijing to take “necessary and forceful” countermeasures against a US export control package that has incorporated the controversial Match Act and to protect Chinese…",
    "src": "South China Morning Post",
@@ -1782,7 +1796,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 128,
+   "n": 129,
    "title": "China Mobile places $3.9 billion order for 52,000 AI chips, all from Huawei's Ascend ecosystem",
    "desc": "China Mobile's procurement covers 52,160 AI accelerator cards worth about RMB 26.7 billion ($3.9 billion), and all seven shortlisted suppliers are partners in Huawei's Ascend ecosystem.",
    "src": "TechNode",
@@ -1796,7 +1810,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 129,
+   "n": 130,
    "title": "China fines units of two Japanese rare earth groups over unlicensed gallium exports",
    "desc": "China has fined the Chinese units of two Japanese rare earth materials groups more than half a billion yuan for exporting gallium without a license.",
    "src": "DigiTimes",
@@ -1810,7 +1824,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 130,
+   "n": 131,
    "title": "Japan moves to bring overseas cloud access to AI computing under export controls",
    "desc": "Data center operators in Japan could face government scrutiny over which overseas customers use their most powerful computers, and for what purpose, under a plan to extend export controls from hardware and technology to…",
    "src": "DigiTimes",
@@ -1824,7 +1838,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 131,
+   "n": 132,
    "title": "Why new US chip controls will be all but impossible to enforce",
    "desc": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
    "src": "BBC",
@@ -1838,7 +1852,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 132,
+   "n": 133,
    "title": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
    "desc": "Investors are anticipating Trump's final decision on a chip export bill, as a report emerges of possible retaliation measures from China.",
    "src": "CNBC",
