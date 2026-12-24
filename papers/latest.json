@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated_at": "2026-12-23T21:22:05-0500",
+ "updated_at": "2026-12-23T22:25:22-0500",
  "built_at": "2026-12-23T05:29:41-05:00",
  "stories": [
   {
@@ -821,6 +821,22 @@
   },
   {
    "n": 52,
+   "title": "Deep-Active-Subspace-Based Robust Optimization of Permanent Magnet Machines Under High-Dimensional Structured Uncertainty",
+   "desc": "Robust optimization of permanent magnet machines requires predicting how manufacturing deviations affect torque and loss at a fixed design. A surrogate can predict both quantities accurately across designs yet miss the smaller fluctuations within each design. ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.38140",
+   "dt": "Dec 22",
+   "img": "",
+   "id": "u2f327608be",
+   "added_at": "2026-12-23T22:25:22-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 53,
    "title": "Non-parametric diffusion models for proteins",
    "desc": "Most modern generative protein design methods rely on neural networks. Can new proteins instead be generated directly from data? Diffusion models offer a natural setting for non-parametric generation: recurring local geometry in proteins can guide denoising ac",
    "src": "arXiv",
@@ -836,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 54,
    "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
    "desc": "Learning from protein surfaces is a powerful paradigm comprising two stages: constructing a geometric representation and learning from it. Triangulated molecular surfaces have played a central role in the former, enabling strong predictive performance at the c",
    "src": "arXiv",
@@ -852,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 55,
    "title": "isoSeqQC: Improving Accuracy of Long Read Isoform Alignment",
    "desc": "Long read isoform sequencing promises to open doors to find new transcript structures with a complete account of exon usage. However, technical challenges in read alignment, transcript annotation, and data comparison currently obscure the complex relationships",
    "src": "arXiv",
@@ -868,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Probing the Representational Structure of Food and Social Craving in the Human Brain",
    "desc": "Fasting and social isolation can each induce state-specific cravings. Previous studies have investigated if food cues after fasting and social cues after isolation elicit similar neural activations in midbrain. How these states shape the relationships among ne",
    "src": "arXiv",
@@ -884,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "Exploring multicellular regulatory networks with a multi-agent AI system",
    "desc": "Identifying ligand--receptor interactions that drive pathogenic cell states can reveal targets for therapeutic intervention. Yet linking intercellular signals to downstream transcriptional programs remains challenging: it requires both single-cell spatial reso",
    "src": "arXiv",
@@ -900,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "CoFUSE-MIL: Consensus-Guided Multi-Foundation Model Fusion for Reliable Whole-Slide Classification",
    "desc": "Pathology foundation models (FMs) provide heterogeneous representations of whole-slide images (WSIs), offering complementary perspectives on diverse tissue morphologies. However, effectively integrating these representations remains challenging: slide-level en",
    "src": "arXiv",
@@ -916,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design",
    "desc": "Machine learning approaches to oligonucleotide design typically predict activity from predefined molecular representations, leaving much of the biological context of the RNA target outside the representation-learning problem. We introduce OligoBench, a framewo",
    "src": "arXiv",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "A systems-level perspective on C. elegans sensorium through entropy triangles and concept lattices",
    "desc": "Caenorhabditis elegans encodes diverse chemicals with eleven sensory neuron pairs through graded, distributed responses that vary with stimulus intensity. How this code is organized remains unclear. Analysis requires tracking each stimulus and neuron across re",
    "src": "arXiv",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Plasticity, dynamical stability, and criticality as distinct coordinates of change",
    "desc": "Whether a contextual input changes a system depends not only on its direction and magnitude but also on the system's capacity to respond. I argue that this capacity requires three distinct coordinates: plasticity, the inverse of the configurational constraint",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "From Semblions to Language in the Motivated Emotional Mind Model",
    "desc": "We extend the Motivated Emotional Mind (MEM) model to describe cognitive and communicative development in embodied agents. Semblions, hierarchical associative memory structures, link sign forms to sensory content, context, needs and possible actions. The model",
    "src": "arXiv",
