@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated_at": "2026-12-25T05:36:10-05:00",
+ "updated_at": "2026-12-25T07:17:39-0500",
  "built_at": "2026-12-25T05:36:10-05:00",
  "stories": [
   {
@@ -405,6 +405,86 @@
   },
   {
    "n": 26,
+   "title": "Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes",
+   "desc": "The metal-oxide-semiconductor capacitor (MOSCAP) is one of the most extensively studied and well-understood devices in semiconductor physics, especially for silicon (Si). However, practical MOSCAPs, especially non-silicon ones often exhibit non-ideal behaviors",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41289",
+   "dt": "Dec 24",
+   "img": "",
+   "id": "ud03f8d7b83",
+   "added_at": "2026-12-25T07:17:39-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 27,
+   "title": "Leading-order finite-volume effects in the QCD chiral limit",
+   "desc": "We present in this proceeding a systematic finite-volume analysis of improved chiral order parameter on $N_τ=8$ lattices in (2+1)-flavor QCD for smaller-than-physical and physical light quark masses, using highly improved staggered fermions. We show results of",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41134",
+   "dt": "Dec 24",
+   "img": "",
+   "id": "ud565d38635",
+   "added_at": "2026-12-25T07:17:39-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 28,
+   "title": "Reciprocity in space- and time-variant materials",
+   "desc": "In a stationary, space-variant material, the response between a source and receiver remains unchanged when the positions of the source and receiver are interchanged. This principle is known as source-receiver reciprocity. A similar principle applies to the int",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.40725",
+   "dt": "Dec 24",
+   "img": "",
+   "id": "u62bee0c79a",
+   "added_at": "2026-12-25T07:17:39-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 29,
+   "title": "Computationally Efficient Metal-Oxide Interface Modeling for Multiphysics Phase Field Analysis of Memristive Thin Films",
+   "desc": "Our multiphysics phase field method has been previously applied to the computational study of transition metal oxide thin-film memristive current-voltage behavior and conducting filament morphology. In these thin films, charge transport arises from both bulk i",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41058",
+   "dt": "Dec 24",
+   "img": "",
+   "id": "u63a41d530c",
+   "added_at": "2026-12-25T07:17:39-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 30,
+   "title": "A Three-Dimensional Level-Set Framework for Stress-Coupled Thermal Oxidation of Silicon",
+   "desc": "We present a model of stress-coupled thermal oxidation of silicon in the open-source process simulator ViennaPS. Oxidant diffusion and mechanics are solved in 2-D and 3-D on a Cartesian level-set grid without a volume mesh. The oxide is modelled as a Maxwell f",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.40772",
+   "dt": "Dec 24",
+   "img": "",
+   "id": "u4809ded4f0",
+   "added_at": "2026-12-25T07:17:39-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 31,
    "title": "Building fault-tolerant quantum computers: a systems roadmap",
    "desc": "Progress toward fault-tolerant quantum computing has largely been driven by improvements in physical qubit operations and demonstrations of quantum error suppression for a single logical encoding. As quantum processors advance from isolated logical operations",
    "src": "arXiv",
@@ -420,7 +500,7 @@
    "topic": ""
   },
   {
-   "n": 27,
+   "n": 32,
    "title": "Continuous loading of 1080 $^{171}\\mathrm{Yb}$ tweezer arrays in dual-wavelength magic-angle optical tweezers",
    "desc": "Neutral-atom quantum computing requires the construction and maintenance of large-scale, defect-free atomic arrays. $^{171}\\mathrm{Yb}$ is a promising candidate for quantum computing, but preparing large-scale tweezer arrays is difficult because of its relativ",
    "src": "arXiv",
@@ -436,7 +516,7 @@
    "topic": ""
   },
   {
-   "n": 28,
+   "n": 33,
    "title": "A broadband optical memory interconnect for reconfigurable neutral-atom processors",
    "desc": "We propose a free-space optical interconnect for neutral-atom quantum processors in which a Bose--Einstein condensate (BEC) acts as a broadband photonic memory and a mobile communication atom carries entanglement to a local register. Using Autler--Townes split",
    "src": "arXiv",
@@ -452,7 +532,7 @@
    "topic": ""
   },
   {
-   "n": 29,
+   "n": 34,
    "title": "Logical performance of erasure-aware quantum memories with a native three-qubit Rydberg gate",
    "desc": "Native multiqubit gates can compress quantum error-correction circuits, yet fewer gates need not lead to fewer logical errors. We investigate when such compression yields a logical advantage using a native three-qubit Rydberg CZZ gate and a matched CZ gate. Fo",
    "src": "arXiv",
@@ -468,7 +548,7 @@
    "topic": ""
   },
   {
-   "n": 30,
+   "n": 35,
    "title": "TimeLeap: Towards Real-Time Decoding of Atom Loss Using Revocable Belief Propagation",
    "desc": "Atom loss in neutral-atom quantum computers introduces correlated errors. Loss is detected only at readout, potentially after a significant delay and without revealing when it occurred, complicating real-time quantum error correction. We present TimeLeap, a st",
    "src": "arXiv",
@@ -484,7 +564,7 @@
    "topic": ""
   },
   {
-   "n": 31,
+   "n": 36,
    "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
    "desc": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnosti",
    "src": "arXiv",
@@ -500,7 +580,7 @@
    "topic": ""
   },
   {
-   "n": 32,
+   "n": 37,
    "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
    "desc": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring and",
    "src": "arXiv",
@@ -516,7 +596,7 @@
    "topic": ""
   },
   {
-   "n": 33,
+   "n": 38,
    "title": "Reducing the Cost of Formally Verified Quantum Phase Estimation for FeMoco",
    "desc": "We verify three quantum phase estimation circuits for a 76-orbital, 113-electron fixed-point FeMoco Hamiltonian. Lean 4 certifies a 1 mHa capped root-mean-square error bound for every eigenstate in the 113-electron sector. On 333-qubit P450, independent search",
    "src": "arXiv",
@@ -532,7 +612,7 @@
    "topic": ""
   },
   {
-   "n": 34,
+   "n": 39,
    "title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
    "desc": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement",
    "src": "arXiv",
@@ -548,7 +628,7 @@
    "topic": ""
   },
   {
-   "n": 35,
+   "n": 40,
    "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
    "desc": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. Its guiding principle is that a gate is determined by two pieces of data: the cohomology opera",
    "src": "arXiv",
@@ -564,7 +644,7 @@
    "topic": ""
   },
   {
-   "n": 36,
+   "n": 41,
    "title": "Complete photonic band gap in silica glass",
    "desc": "A complete photonic band gap forbids light propagation in all directions and for both polarizations. So far the lowest refractive index for which such a gap has been calculated is 1.55. For a photonic crystal of silica glass (index 1.444) and air we calculate",
    "src": "arXiv",
@@ -580,7 +660,7 @@
    "topic": ""
   },
   {
-   "n": 37,
+   "n": 42,
    "title": "Progress in Electrically Driven Quantum Dot Photon Sources",
    "desc": "Electrically driven semiconductor quantum dots are promising sources of nonclassical light, combining scalability, compactness, and on-chip integrability through carrier injection rather than optical excitation. However, electrical operation also introduces fu",
    "src": "arXiv",
@@ -596,7 +676,7 @@
    "topic": ""
   },
   {
-   "n": 38,
+   "n": 43,
    "title": "A fully autonomous ellipsometry AI scientist capable of scientific decision-making",
    "desc": "One of the hardest inverse problems in experimental science arises in spectroscopic ellipsometry, where analysis relies on time-consuming nonlinear regression guided by expert experience. Here we report a fully autonomous, closed-loop AI scientist that solves",
    "src": "arXiv",
@@ -612,7 +692,7 @@
    "topic": ""
   },
   {
-   "n": 39,
+   "n": 44,
    "title": "Room temperature exciton polaritons in monolayer WS2 with suspended SiNx photonic crystal",
    "desc": "Two-dimensional semiconductors microcavity polaritons, generated by the strong exciton-photon coupling, offer huge potential on observing quantum many-body physics phenomenon for the construction of novel polariton devices. Herein, we constructed a sub-wavelen",
    "src": "arXiv",
@@ -628,7 +708,7 @@
    "topic": ""
   },
   {
-   "n": 40,
+   "n": 45,
    "title": "Stacking- and twist-tunable electronic structure of transition metal dichalcogenide semiconductors",
    "desc": "Moiré superlattices formed by transition metal dichalcogenide (TMD) bilayers are promising systems for simulating many-body models. Angle-resolved photoemission spectroscopy (ARPES) directly measures the underlying excitation spectrum, however, accessing moiré",
    "src": "arXiv",
@@ -644,7 +724,7 @@
    "topic": ""
   },
   {
-   "n": 41,
+   "n": 46,
    "title": "Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell",
    "desc": "High resolution imaging of materials reactions in a gas environment is a powerful tool for understanding the atomic level details of processes ranging from catalysis and corrosion to semiconductor processing. Environmental scanning transmission electron micros",
    "src": "arXiv",
@@ -660,7 +740,7 @@
    "topic": ""
   },
   {
-   "n": 42,
+   "n": 47,
    "title": "Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition",
    "desc": "Stoichiometry control in pulsed laser deposition of complex oxides remains a persistent challenge. Even small cation deviations critically alter physical properties. Here, laser spot geometry is shown to act as a continuously tunable stoichiometry parameter. D",
    "src": "arXiv",
@@ -676,7 +756,7 @@
    "topic": ""
   },
   {
-   "n": 43,
+   "n": 48,
    "title": "The coherent layer breathing mode modulates exciton hybridization in a moiré heterobilayer",
    "desc": "Moiré superlattices in transition metal dichalcogenide (TMD) heterostructures provide a versatile platform for engineering correlated quantum phases and hybridized excitons. While twist-angle engineering and electrostatic gating enable static control of excito",
    "src": "arXiv",
@@ -692,7 +772,7 @@
    "topic": ""
   },
   {
-   "n": 44,
+   "n": 49,
    "title": "Ubiquitous domain-wall magnetization in altermagnets",
    "desc": "Altermagnets unite the vanishing net magnetization of antiferromagnets with the spin-split bands of ferromagnets. Their compensation is protected by a crystal symmetry that maps one magnetic sublattice onto the other. Domain walls break this symmetry locally,",
    "src": "arXiv",
@@ -708,7 +788,7 @@
    "topic": ""
   },
   {
-   "n": 45,
+   "n": 50,
    "title": "Continuous twist engineering of moiré photonic bilayers",
    "desc": "Moiré superlattices provide a powerful route to engineer photonic dispersions, but experiments have largely relied on static, fixed twist angles. Here, we introduce a platform for continuous twist control of moiré photonic crystals, in which two photonic cryst",
    "src": "arXiv",
@@ -724,7 +804,7 @@
    "topic": ""
   },
   {
-   "n": 46,
+   "n": 51,
    "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
    "desc": "Non-invasive communication brain-computer interfaces require EEG datasets that link internally generated communication with overt symbolic actions. We present a high-density EEG dataset from 30 healthy, right-handed, native Chinese-speaking adults who performe",
    "src": "arXiv",
@@ -740,7 +820,7 @@
    "topic": ""
   },
   {
-   "n": 47,
+   "n": 52,
    "title": "Endogenous negative controls resolve missing-control bias in human atlases",
    "desc": "Translating human single-cell atlases into clinical medicine faces a pervasive paradox: most patient biopsies lack matched local healthy controls. Ethical barriers to biopsy, post-mortem biobank divergence and field cancerization in tumour-adjacent normal tiss",
    "src": "arXiv",
@@ -756,7 +836,7 @@
    "topic": ""
   },
   {
-   "n": 48,
+   "n": 53,
    "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
    "desc": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dyna",
    "src": "arXiv",
@@ -772,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 49,
+   "n": 54,
    "title": "Task-dependent costs of eye-hand coordination after stroke: temporal variability and reaching accuracy",
    "desc": "Coordinated eye and hand movements require the temporal organization of distinct but interacting sensorimotor processes. We examined how stroke alters the costs and benefits of coordinating these effectors in eight controls and ten individuals with middle cere",
    "src": "arXiv",
@@ -788,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 50,
+   "n": 55,
    "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
    "desc": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds is often unclear. We give a formal acco",
    "src": "arXiv",
@@ -804,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 51,
+   "n": 56,
    "title": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
    "desc": "An AI system that carries out a full cycle of scientific discovery must configure its laboratory as well as choose its experiments. Successive experiments often need different equipment, so the system must decide which instruments are installed, how samples an",
    "src": "arXiv",
@@ -820,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 57,
    "title": "Are hornet-killing bee balls thermostats? A solvable heat-balance model fitted to field records",
    "desc": "Asian and European honeybees kill predatory hornets by engulfing them in a ball of workers and heating it to about 45 degrees C. Whether this plateau is a set point or the bees' maximal output is unknown. We model the ball as a heat-generating sphere losing he",
    "src": "arXiv",
@@ -836,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 58,
    "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
    "desc": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beat",
    "src": "arXiv",
@@ -845,6 +925,38 @@
    "img": "",
    "id": "uc1032c5c0a",
    "added_at": "2026-12-25T05:35:16-05:00",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 59,
+   "title": "Bringing Back State to State-Space Models",
+   "desc": "The state of linear diagonal state-space models (SSMs) is called an illusion because, with parallel training and a fixed depth, they cannot track the state of a non-solvable group. The Parallelized Hierarchical Connectome (PHC) framework gives any diagonal SSM",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41031",
+   "dt": "Dec 24",
+   "img": "",
+   "id": "u67700913fe",
+   "added_at": "2026-12-25T07:17:39-0500",
+   "new": true,
+   "cat": "Biology & Medicine",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 60,
+   "title": "The geometry of behavioural invariance in representational alignment and drift",
+   "desc": "Measures of representational alignment quantify how similarly two systems represent the same stimuli. Yet two representations can be perfectly aligned according to one of these measures and still give rise to different responses. To understand what alignment t",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.40896",
+   "dt": "Dec 24",
+   "img": "",
+   "id": "u5a85e6e96a",
+   "added_at": "2026-12-25T07:17:39-0500",
    "new": true,
    "cat": "Biology & Medicine",
    "sub": "",
