@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "updated_at": "2026-12-24T20:25:22-0500",
+ "updated_at": "2026-12-24T21:25:31-0500",
  "built_at": "2026-12-24T05:44:55-05:00",
  "stories": [
   {
@@ -821,6 +821,22 @@
   },
   {
    "n": 52,
+   "title": "Analog Dispersion Engineering in THz Links Using 3D-Printed Curved Serpentine Waveguides",
+   "desc": "Dispersion is a major limitation in broadband terahertz (THz) communication links, where frequency-dependent propagation delays can lead to pulse broadening and inter-symbol interference. Here, we investigate curvature as a geometric degree of freedom for engi",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.39871",
+   "dt": "Dec 23",
+   "img": "",
+   "id": "ud692171d4e",
+   "added_at": "2026-12-24T21:25:31-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 53,
    "title": "Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects",
    "desc": "Background: Sinus venosus atrial septal defects (SVASD) with partial anomalous pulmonary venous return (PAPVR) present complex anatomy that challenges repair strategy planning. A workflow introducing physics-informed modeling to medical image segmentation and",
    "src": "arXiv",
@@ -836,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 54,
    "title": "Local sheaf spectral analysis of protein-ligand binding energies",
    "desc": "Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. At a fixed distance threshold, distinct arrangements can yield the same contact graph. We develop the persistent local sheaf Laplacian (PLSL) to capture the",
    "src": "arXiv",
@@ -852,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 55,
    "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
    "desc": "Electroencephalography (EEG) is central to diagnosing epilepsy and other neurological diseases, yet laborious to read and only moderately reproducible between experts. Foundation models could ease this burden by learning one representation reusable across many",
    "src": "arXiv",
@@ -868,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Post-hoc detection of AI-generated proteins from sequence alone",
    "desc": "Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant.",
    "src": "arXiv",
@@ -884,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "Higher-order Lie group solvers for protein backbone generative models",
    "desc": "Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean diffusion and flow matching models, higher-order solvers are widely used to reduce the number",
    "src": "arXiv",
@@ -900,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
    "desc": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words. However, in the field of automatic speech recognition (ASR), many decoder",
    "src": "arXiv",
@@ -916,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "Curvature topological data analysis distinguishes morphological transitions in biology",
    "desc": "We propose curvature combined with topological data analysis to quantify morphological features on the surface of biological structures. Specifically, we deploy multiparameter persistence to analyze biological surfaces of two cellular structures, red blood cel",
    "src": "arXiv",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
    "desc": "In target and drug discovery, the vast combinatorial space of genetic and compound perturbations makes exhaustive screening intractable, positioning candidate retrieval -- the in silico prioritization of promising conditions for physical validation -- as a cen",
    "src": "arXiv",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics",
    "desc": "We present FlexIK, an inverse kinematics library that solves for joint states across the whole body to best match observed keypoint positions. FlexIK provides practical features such as favoring more natural poses and smooth movements, allowing variable weight",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "ProtoCIL: Class-Incremental Learning for Protein Representations with Adaptive Prototypes",
    "desc": "Protein function annotations continually expand as new enzyme classes are discovered, requiring models to incorporate new classes without retraining from scratch. Yet class-incremental learning for protein function prediction remains underexplored, especially",
    "src": "arXiv",

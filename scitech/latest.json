@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "updated_at": "2026-12-24T20:25:22-0500",
+ "updated_at": "2026-12-24T21:25:31-0500",
  "built_at": "2026-12-24T05:44:55-05:00",
  "stories": [
   {
@@ -957,6 +957,20 @@
   },
   {
    "n": 69,
+   "title": "4.3-magnitude earthquake hits central Tokyo on Christmas morning",
+   "desc": "The epicentre was in eastern Kanagawa prefecture, at a depth of approximately 100km.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/asia/east-asia/4-3-magnitude-earthquake-hits-central-tokyo-on-christmas-morning",
+   "dt": "Dec 24",
+   "img": "19f95b1024.jpg",
+   "id": "u19f95b1024",
+   "added_at": "2026-12-24T21:25:31-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Earth & Climate"
+  },
+  {
+   "n": 70,
    "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
    "desc": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum.",
    "src": "ScienceDaily",
@@ -970,7 +984,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 70,
+   "n": 71,
    "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
    "desc": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
    "src": "Tomshardware",
@@ -984,7 +998,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 71,
+   "n": 72,
    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
    "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "src": "BBC",
@@ -998,7 +1012,7 @@
    "sub": "Space"
   },
   {
-   "n": 72,
+   "n": 73,
    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
    "desc": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
    "src": "NASA",
@@ -1012,7 +1026,7 @@
    "sub": "Space"
   },
   {
-   "n": 73,
+   "n": 74,
    "title": "One of the most intricate planetary missions ever stung by its own complexity",
    "desc": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
    "src": "Ars Technica",
@@ -1026,7 +1040,7 @@
    "sub": "Space"
   },
   {
-   "n": 74,
+   "n": 75,
    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
    "desc": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
    "src": "NASA",
@@ -1040,7 +1054,7 @@
    "sub": "Space"
   },
   {
-   "n": 75,
+   "n": 76,
    "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
    "desc": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale.",
    "src": "Universetoday",
@@ -1054,7 +1068,7 @@
    "sub": "Space"
   },
   {
-   "n": 76,
+   "n": 77,
    "title": "The night sky is not your server farm",
    "desc": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having",
    "src": "The Verge",
@@ -1068,7 +1082,7 @@
    "sub": "Space"
   },
   {
-   "n": 77,
+   "n": 78,
    "title": "SpaceX says it imposed satellite speed restrictions in Ukraine over drone warfare use",
    "desc": "Musk’s company says Kyiv never had permission to use the crucial Starlink and military-grade Starshield services for drone warfare",
    "src": "The Globe and Mail",
@@ -1082,7 +1096,7 @@
    "sub": "Space"
   },
   {
-   "n": 78,
+   "n": 79,
    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere - NASA Science",
    "desc": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
    "src": "NASA",
@@ -1096,7 +1110,7 @@
    "sub": "Space"
   },
   {
-   "n": 79,
+   "n": 80,
    "title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
    "desc": "Japanese memory chip firm sets out to protect satellites from irradiation, a barely-understood problem no one wants to talk about",
    "src": "Data Center Dynamics",
@@ -1110,7 +1124,7 @@
    "sub": "Space"
   },
   {
-   "n": 80,
+   "n": 81,
    "title": "APOD: 2026 December 24 - A Christmas Tree Star Cluster in X-Rays - NASA Science",
    "desc": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
    "src": "NASA",
@@ -1124,7 +1138,7 @@
    "sub": "Space"
   },
   {
-   "n": 81,
+   "n": 82,
    "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
    "desc": "The firm will adopt tighter conditions after an employee removed safety monitoring; no outsiders affected.",
    "src": "The Straits Times",
@@ -1138,7 +1152,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 82,
+   "n": 83,
    "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
    "desc": "A Chinese audio platform has accused US artificial intelligence company Anthropic of aggressively scraping its podcast content and blocked its web crawlers, adding to a growing backlash against the Claude developer over…",
    "src": "South China Morning Post",
@@ -1152,7 +1166,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 83,
+   "n": 84,
    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
    "desc": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
    "src": "CNBC",
@@ -1166,7 +1180,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 84,
+   "n": 85,
    "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
    "desc": "Japanese chipmaker Renesas and humanoid robotics startup Atom signed a basic agreement to jointly develop semiconductors for humanoid robots and explore their use on chipmaking factory floors.",
    "src": "Atom (PR TIMES)",
@@ -1180,7 +1194,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 85,
+   "n": 86,
    "title": "Z.ai releases open weights for GLM-5.4, its first Loop Transformer flagship model",
    "desc": "Z.ai published open weights for its flagship GLM-5.4 model, built on a Loop Transformer architecture, with deployment support for SGLang, vLLM and Transformers.",
    "src": "Z.ai",
@@ -1194,7 +1208,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 86,
+   "n": 87,
    "title": "Tesla’s Optimus runs into physical AI’s factory problem",
    "desc": "While much of the competition surrounding generative AI has been defined by access to advanced computing infrastructure, a different form of industrial competition is beginning to take shape as AI increasingly extends…",
    "src": "DigiTimes",
@@ -1208,7 +1222,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 87,
+   "n": 88,
    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
    "desc": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
    "src": "WIRED",
@@ -1222,7 +1236,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 88,
+   "n": 89,
    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
    "desc": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
    "src": "WIRED",
@@ -1236,7 +1250,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 89,
+   "n": 90,
    "title": "Opinion: How to regulate AI? Climate litigation provides a valuable lesson",
    "desc": "Both problems carry existential risk that is difficult to predict, and much of the risk is created by profit-seeking companies",
    "src": "The Globe and Mail",
@@ -1250,7 +1264,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 90,
+   "n": 91,
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
    "desc": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope",
    "src": "The Verge",
@@ -1264,7 +1278,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
    "desc": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July",
    "src": "Data Center Dynamics",
@@ -1278,7 +1292,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
    "desc": "The head of the UN's nuclear watchdog said on Wednesday he was satisfied with the replenishment of diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear power station to guard against the facility losing its…",
    "src": "The Straits Times",
@@ -1292,7 +1306,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "Work on first Hualong One 2.0 demonstration unit progresses",
    "desc": "Excavation work for the nuclear island of unit 3 at the Jinqimen nuclear power plant - the first Hualong One 2.0 demonstration project - has begun, China National Nuclear Corporation announced.",
    "src": "World Nuclear News",
@@ -1306,7 +1320,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 94,
+   "n": 95,
    "title": "Taipower eyes Kuosheng restart",
    "desc": "The potential return of nuclear power to Taiwan continues to gain momentum as one of the country’s shuttered power plants may come back on line. According to multiple news outlets, on December 18, Taiwan Power Co.",
    "src": "Ans",
@@ -1320,7 +1334,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 95,
+   "n": 96,
    "title": "Doosan Enerbility to boost gas turbine production as AI power demand grows",
    "desc": "South Korea's Doosan Enerbility is set to receive EUR60 million (approx. US$64.1 million) in financing support to upgrade its gas turbine plant in Changwon, as rising electricity demand from artificial intelligence (AI)…",
    "src": "DigiTimes",
@@ -1334,7 +1348,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 96,
+   "n": 97,
    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
    "desc": "Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.",
    "src": "Tom's Hardware",
@@ -1348,7 +1362,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 97,
+   "n": 98,
    "title": "Mouser Highlights RF Design Resources for Next-Generation Connected Systems",
    "desc": "As wireless connectivity becomes part of more electronic products, engineers must consider the performance of the entire RF signal path. Mouser Electronics is highlighting its Communications Resource Center, which offers RF design resources alongside technical content on emerging wireless technologi",
    "src": "Eenewseurope",
@@ -1362,7 +1376,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 98,
+   "n": 99,
    "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
    "desc": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately for him, of the nineteen Chinese models tested, all nineteen aced the brutally demanding Euro NCAP safety tests. more…",
    "src": "Electrek",
@@ -1376,7 +1390,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 99,
+   "n": 100,
    "title": "Sweden has a clever way to get more solar power when the sun is low",
    "desc": "Sweden is about to put a solar tracking system to the test that’s designed to make the most of the sun when it’s low in the sky – and let the wind do the work when it gets blustery. more…",
    "src": "Electrek",
@@ -1390,7 +1404,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 100,
+   "n": 101,
    "title": "America's most affordable new EV is finally rolling off the assembly line [video]",
    "desc": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s electric trucks are finally rolling off the company’s new Indiana assembly line! more…",
    "src": "Electrek",
@@ -1404,7 +1418,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 101,
+   "n": 102,
    "title": "Marvell secures NIST certification for post-quantum cryptography",
    "desc": "Marvell Technology has announced that its LiquidSecurity 2 (LS2) hardware security module (HSM) has received certification from the US National Institute of Standards and Technology (NIST) for two post-quantum…",
    "src": "eeNews Europe",
@@ -1418,7 +1432,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 102,
+   "n": 103,
    "title": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and a",
    "desc": "Anthropic : A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale — A shared body of definitions, theorems, and proofs — Like many mathematicians, I've watched the recent surge …",
    "src": "Techmeme",
@@ -1432,7 +1446,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 103,
+   "n": 104,
    "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues “proved in Lean” la",
    "desc": "Symbolic Software : A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues “proved in Lean” labels mask major gaps — - 1. Note 000007: A quantum ML-DSA proof slower than just breaking ML-DSA — 2. Note 000005 …",
    "src": "Techmeme",
@@ -1446,7 +1460,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 104,
+   "n": 105,
    "title": "TQI's Top Quantum Research Stories of 2026",
    "desc": "Research is centered at the heart of the quantum industry. It’s not a complete exaggeration to suggest that the success of quantum companies is based — and will be based — on advances in science. But, this goes beyond that. Over the years, research stories have been among the most popular stories on",
    "src": "Thequantuminsider",
@@ -1460,7 +1474,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 105,
+   "n": 106,
    "title": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
    "desc": "By Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University For The Conversation In the last three decades, the internet has transformed daily life across the globe. Email and video calls have made it easy to connect with friends, family and work cont",
    "src": "Thequantuminsider",
@@ -1474,7 +1488,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 106,
+   "n": 107,
    "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
    "desc": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
    "src": "The New York Times",
@@ -1488,7 +1502,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 107,
+   "n": 108,
    "title": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
    "desc": "Singapore prosecutors will charge Megaspeed International, the firm at the centre of the Nvidia chip-smuggling scandal, over alleged criminal proceeds after the AGC found a legal basis for action.",
    "src": "CNA",
@@ -1502,7 +1516,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 108,
+   "n": 109,
    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "desc": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
    "src": "CNBC",
@@ -1516,7 +1530,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 109,
+   "n": 110,
    "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
    "desc": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
    "src": "NPR",
@@ -1530,7 +1544,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 110,
+   "n": 111,
    "title": "US chip blacklist widens to second-tier firms, testing Asia’s data centre hubs",
    "desc": "Asian chip ecosystem feels the heat as Washington pushes region's hubs to vet who rents AI computers.",
    "src": "The Straits Times",
@@ -1544,7 +1558,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 111,
+   "n": 112,
    "title": "ASML's next China fight is over the machines it has already sold",
    "desc": "ASML failed to stop Congress from passing the MATCH Act. Now it wants a say in how the legislation is carried out, with one priority above the rest: keeping its engineers inside Chinese chip plants.",
    "src": "DigiTimes",
@@ -1558,7 +1572,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 112,
+   "n": 113,
    "title": "Why Japan’s chip industry heavyweights are reeling from proposed US curbs",
    "desc": "Firms face heightened uncertainty over both new sales and lucrative maintenance contracts after Bill clears Congress.",
    "src": "The Straits Times",
@@ -1572,7 +1586,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 113,
+   "n": 114,
    "title": "Singapore to Bring Criminal Charges Against Megaspeed",
    "desc": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
    "src": "The New York Times",
@@ -1586,7 +1600,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 114,
+   "n": 115,
    "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "desc": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
    "src": "CNBC",
@@ -1600,7 +1614,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 115,
+   "n": 116,
    "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over",
    "desc": "Abigail Tobias / Financial Times : Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level — Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’.",
    "src": "Techmeme",
