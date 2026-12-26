@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updated_at": "2026-12-26T05:40:00-05:00",
+ "updated_at": "2026-12-26T07:17:37-0500",
  "built_at": "2026-12-26T05:40:00-05:00",
  "stories": [
   {
@@ -117,6 +117,34 @@
   },
   {
    "n": 9,
+   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+   "desc": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+   "src": "WIRED",
+   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+   "dt": "Dec 26",
+   "img": "0932c97655.jpg",
+   "id": "u0932c97655",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Big Tech"
+  },
+  {
+   "n": 10,
+   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "desc": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027",
+   "src": "The Verge",
+   "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "dt": "Dec 26",
+   "img": "588894669c.jpg",
+   "id": "u588894669c",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Big Tech"
+  },
+  {
+   "n": 11,
    "title": "HelloFresh says hackers used AI to access customer data",
    "desc": "Info compromised may include names, addresses and phone number, meal-kit company says",
    "src": "The Globe and Mail",
@@ -130,7 +158,7 @@
    "sub": "Enterprise & software"
   },
   {
-   "n": 10,
+   "n": 12,
    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
    "desc": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
    "src": "CNBC",
@@ -144,7 +172,7 @@
    "sub": "Enterprise & software"
   },
   {
-   "n": 11,
+   "n": 13,
    "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
    "desc": "Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold",
    "src": "Financial Times",
@@ -158,7 +186,7 @@
    "sub": "Enterprise & software"
   },
   {
-   "n": 12,
+   "n": 14,
    "title": "Small businesses fuel rise in AI slop on the high street",
    "desc": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
    "src": "Financial Times",
@@ -172,7 +200,7 @@
    "sub": "Enterprise & software"
   },
   {
-   "n": 13,
+   "n": 15,
    "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
    "desc": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
    "src": "Tomshardware",
@@ -186,7 +214,7 @@
    "sub": "Enterprise & software"
   },
   {
-   "n": 14,
+   "n": 16,
    "title": "If you must vibe code, here are some projects we'd like to see",
    "desc": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind",
    "src": "The Register",
@@ -200,7 +228,7 @@
    "sub": "Enterprise & software"
   },
   {
-   "n": 15,
+   "n": 17,
    "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
    "desc": "They contend it would threaten their well-being.",
    "src": "The Straits Times",
@@ -214,7 +242,21 @@
    "sub": "Enterprise & software"
   },
   {
-   "n": 16,
+   "n": 18,
+   "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no ne",
+   "desc": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+   "dt": "Dec 25",
+   "img": "3362d6e722.jpg",
+   "id": "u3362d6e722",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Enterprise & software"
+  },
+  {
+   "n": 19,
    "title": "Analysis: Power, not chips, may be America's next AI bottleneck",
    "desc": "Amid its accelerating push toward AI sovereignty, the US is increasingly exposing not only the magnitude of its technological ambitions but also the vulnerabilities underlying them, as its industrial expansion prospects…",
    "src": "DigiTimes",
@@ -228,7 +270,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 17,
+   "n": 20,
    "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
    "desc": "Samsung Electronics sharply narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as shipments of its HBM4 chips accelerated. Competition is shifting to HBM4E, with all three major memory…",
    "src": "DigiTimes",
@@ -242,7 +284,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 18,
+   "n": 21,
    "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
    "desc": "Samsung Electronics and SK Hynix are targeting Southeast Asia for additional back-end manufacturing capacity. The region's location and labor cost advantages make it an important investment destination for South Korea's…",
    "src": "DigiTimes",
@@ -256,7 +298,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 19,
+   "n": 22,
    "title": "Interview: Foxconn partners with SolidEdge Solution on semi-solid batteries and materials",
    "desc": "Battery demand is rising rapidly, but requirements differ by application; for example, electric vehicles (EVs) prioritize fast charging, while energy storage focuses on service life and cost.",
    "src": "DigiTimes",
@@ -270,7 +312,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 20,
+   "n": 23,
    "title": "Tsang Yow's Malaysia plant to begin shipments in 1Q27",
    "desc": "Taiwanese drivetrain parts maker Tsang Yow Industrial expects its new plant in Malaysia to begin formal production and shipments in the first quarter of 2027, expanding its semiconductor business as global car market…",
    "src": "DigiTimes",
@@ -284,7 +326,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 21,
+   "n": 24,
    "title": "2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027",
    "desc": "The listings of SpaceX, which absorbed xAI, and Anthropic in New York, and of Zhipu AI (Z.ai) and MiniMax in Hong Kong, made 2026 the year frontier AI developers moved from private funding rounds to public markets…",
    "src": "DigiTimes",
@@ -298,7 +340,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 22,
+   "n": 25,
    "title": "At Huawei EV partner Seres, AI is a selling point and a barrier to going global",
    "desc": "China wants to harness “new quality productive forces” to upgrade its vast industrial base. Last month, I saw this attempted upgrading close-up during a tour of a sprawling car factory in the southwestern Chinese city…",
    "src": "South China Morning Post",
@@ -312,7 +354,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 23,
+   "n": 26,
    "title": "Media maker Maxell cheers 47% boom in CD and DVD sales — iconic blank media maker is also on the lookout for good news about cassettes, Blu-",
    "desc": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity.",
    "src": "Tomshardware",
@@ -326,7 +368,21 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 24,
+   "n": 27,
+   "title": "Apparent factory blunder left plastic on Radeon VII’s thermal pads for seven years — film printed with ‘REMOVE’ was behind an intact AMD war",
+   "desc": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+   "dt": "Dec 25",
+   "img": "9b45bd5d87.jpg",
+   "id": "u9b45bd5d87",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Semis & hardware business"
+  },
+  {
+   "n": 28,
    "title": "Silicon Watch raises $15M angel round for AI safety tools",
    "desc": "Beijing-based Silicon Watch has raised nearly 100 million CNY (about $15 million) in an angel round, the company said in December 2026. Beijing Shunxi Fund and Fortune Capital co-led, with ENN Capital and Shuimu…",
    "src": "Dealroom News",
@@ -340,7 +396,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 25,
+   "n": 29,
    "title": "A look back at the European unicorns of 2026",
    "desc": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
    "src": "TechCrunch",
@@ -354,7 +410,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 26,
+   "n": 30,
    "title": "Only 7 of 300 sectors set for a better credit outlook in 2027 as AI, debt risks mount: Fitch- Moneycontrol.com",
    "desc": "Fitch expects nearly 70 percent of sector outlooks to remain neutral in 2027, while uncertainty over AI returns, elevated borrowing costs and geopolitical tensions weigh on credit conditions.",
    "src": "Moneycontrol",
@@ -368,7 +424,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 27,
+   "n": 31,
    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
    "desc": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
    "src": "CNBC",
@@ -382,7 +438,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 28,
+   "n": 32,
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
    "src": "Marketwatch",
@@ -396,7 +452,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 29,
+   "n": 33,
    "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
    "desc": "In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as…",
    "src": "DigiTimes",
@@ -410,7 +466,21 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 30,
+   "n": 34,
+   "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagno",
+   "desc": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+   "dt": "Dec 26",
+   "img": "e140a2f5f1.jpg",
+   "id": "ue140a2f5f1",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Investments and deals",
+   "sub": "Public markets & IPOs"
+  },
+  {
+   "n": 35,
    "title": "Japanese government to invest up to $176.5 million in domestic AI start-up Sakana AI",
    "desc": "The project aims to strengthen Japan’s AI skills for defence and critical infrastructure.",
    "src": "The Straits Times",
@@ -424,7 +494,21 @@
    "sub": "Government contracts"
   },
   {
-   "n": 31,
+   "n": 36,
+   "title": "Pentagon pressure campaign on Canada sows confusion and doubt",
+   "desc": "Openly criticizing an ally’s military could backfire, critics warn",
+   "src": "The Globe and Mail",
+   "url": "https://www.theglobeandmail.com/world/us-politics/article-pentagon-pressure-campaign-on-canada-sows-confusion-and-doubt/",
+   "dt": "Dec 26",
+   "img": "734ed1ed6c.jpg",
+   "id": "u734ed1ed6c",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Investments and deals",
+   "sub": "Government contracts"
+  },
+  {
+   "n": 37,
    "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
    "desc": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a…",
    "src": "Phys.org",
@@ -438,7 +522,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 32,
+   "n": 38,
    "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
    "desc": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be…",
    "src": "ScienceDaily",
@@ -452,7 +536,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 33,
+   "n": 39,
    "title": "When could aliens have first recognized life on Earth?",
    "desc": "Aliens would spot several signs of Earth's habitability throughout its lifetime, but the real smoking gun only came recently.",
    "src": "Live Science",
@@ -466,7 +550,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 34,
+   "n": 40,
    "title": "7 things the James Webb telescope taught us since its Christmas Day launch 5 years ago",
    "desc": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
    "src": "Live Science",
@@ -480,7 +564,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 35,
+   "n": 41,
    "title": "Behold! The top 10 space images of 2026",
    "desc": "From astronauts watching an eclipse behind the moon to a brand-new telescope’s first look at the Milky Way’s heart, here are some of our favorite views of the cosmos",
    "src": "Scientific American",
@@ -494,7 +578,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 36,
+   "n": 42,
    "title": "Science word of the day: Brownian motion",
    "desc": "What does \"Brownian motion\" mean?",
    "src": "Live Science",
@@ -508,7 +592,63 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 37,
+   "n": 43,
+   "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+   "desc": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
+   "src": "Live Science",
+   "url": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+   "dt": "Dec 26",
+   "img": "23e96f35df.jpg",
+   "id": "u23e96f35df",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 44,
+   "title": "Inside the troubled mind behind modern anthropology",
+   "desc": "Living among Kiriwinians in the 1910s, Bronislaw Malinowski abandoned his faith in “pure fact” while battling loneliness, anxiety and his own contradictions",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/",
+   "dt": "Dec 26",
+   "img": "fc3a221bb9.jpg",
+   "id": "ufc3a221bb9",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 45,
+   "title": "This power plant made electricity on an underwater volcano",
+   "desc": "For nearly nine seconds, a deep-sea geothermal plant yielded more power than it consumed—and a tantalizing glimpse of a new energy source",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+   "dt": "Dec 26",
+   "img": "68e55aa89a.jpg",
+   "id": "u68e55aa89a",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 46,
+   "title": "5 things you need to know before buying a smart telescope",
+   "desc": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+   "src": "Live Science",
+   "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+   "dt": "Dec 26",
+   "img": "6b5f8df066.jpg",
+   "id": "u6b5f8df066",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 47,
    "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
    "desc": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason…",
    "src": "Phys.org",
@@ -522,7 +662,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 38,
+   "n": 48,
    "title": "PP405, an experimental hair-loss treatment, has been hyped up online — here's what to know about the drug",
    "desc": "A new treatment promises to awaken dormant hair follicles and reverse hair loss. However, \"the publicity is substantially ahead of the clinical evidence,\" an expert told Live Science.",
    "src": "Live Science",
@@ -536,7 +676,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 39,
+   "n": 49,
    "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
    "desc": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the…",
    "src": "Phys.org",
@@ -550,7 +690,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 40,
+   "n": 50,
    "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
    "desc": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally…",
    "src": "Phys.org",
@@ -564,7 +704,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 41,
+   "n": 51,
    "title": "Which molecular properties allow us to detect smells? It depends on the smell",
    "desc": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate…",
    "src": "Phys.org",
@@ -578,7 +718,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 42,
+   "n": 52,
    "title": "Cells have mysterious, wiggling antennas, and scientists are unraveling their roles in health and disease",
    "desc": "The tiny thread-like structures do key jobs in kidneys, lungs, heart valves and more — and are implicated in a growing number of disorders.",
    "src": "Live Science",
@@ -592,7 +732,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 43,
+   "n": 53,
    "title": "Tiny trackers are unlocking the lives of insects",
    "desc": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in…",
    "src": "MIT Technology Review",
@@ -606,7 +746,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 44,
+   "n": 54,
    "title": "XPrize Healthspan – NextBigFuture.com",
    "desc": "XPRIZE Healthspan is a contest to try to revolutionizie healthy aging, challenging teams to create innovative therapies that restore muscle, cognitive, and immune function by a minimum of 10 years (with a goal of 20)…",
    "src": "Nextbigfuture",
@@ -620,7 +760,21 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 45,
+   "n": 55,
+   "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over",
+   "desc": "Fang Wu / @wufang40615703 : A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein re",
+   "src": "Techmeme",
+   "url": "https://www.techmeme.com/261225/p14#a261225p14",
+   "dt": "Dec 25",
+   "img": "2d89d9f790.jpg",
+   "id": "u2d89d9f790",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Biology & Medicine"
+  },
+  {
+   "n": 56,
    "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
    "desc": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance…",
    "src": "ScienceDaily",
@@ -634,7 +788,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 46,
+   "n": 57,
    "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
    "desc": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
    "src": "Phys.org",
@@ -648,7 +802,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 47,
+   "n": 58,
    "title": "This youthful amphibian never grows up!",
    "desc": "Meet the critically endangered salamander that scientists are studying to understand how its remarkable regenerative abilities work.",
    "src": "Live Science",
@@ -662,7 +816,35 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 48,
+   "n": 59,
+   "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+   "desc": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+   "src": "WIRED",
+   "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+   "dt": "Dec 26",
+   "img": "521c5681cc.jpg",
+   "id": "u521c5681cc",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Earth & Climate"
+  },
+  {
+   "n": 60,
+   "title": "Tel Aviv temperature hits 30 deg C, 100-year record for late December",
+   "desc": "Officials blamed climate change and the El Nino weather phenomenon.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/middle-east/tel-aviv-temperature-hits-30-deg-c-100-year-record-for-late-december",
+   "dt": "Dec 25",
+   "img": "48adf1fa42.jpg",
+   "id": "u48adf1fa42",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Earth & Climate"
+  },
+  {
+   "n": 61,
    "title": "Scientists make Dune sandworms a reality for underground exploration",
    "desc": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
    "src": "Space.com",
@@ -676,7 +858,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 49,
+   "n": 62,
    "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopter",
    "desc": "Tech Ingredients democratizes drone defense with a homemade drone killer that costs around $270 in total to put together.",
    "src": "Tomshardware",
@@ -690,7 +872,21 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 50,
+   "n": 63,
+   "title": "Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+   "desc": "BELGRADE, Dec 25 - Radomir Saicic, the Serbian chemistry professor widely favoured to be elected his country's president in two days, said on Friday the cause of a deadly blast at an explosives factory was still unknown and it was wrong to blame Russia too soon.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-to-blame-russia",
+   "dt": "Dec 25",
+   "img": "e08a42aee2.jpg",
+   "id": "ue08a42aee2",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Materials & Chemistry"
+  },
+  {
+   "n": 64,
    "title": "Amazon falls further behind Starlink in satellite internet race",
    "desc": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
    "src": "Financial Times",
@@ -704,7 +900,7 @@
    "sub": "Space"
   },
   {
-   "n": 51,
+   "n": 65,
    "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
    "desc": "A jammed connector delayed repairs, but the space station’s seven crew members remain safe on board.",
    "src": "The Straits Times",
@@ -718,7 +914,7 @@
    "sub": "Space"
   },
   {
-   "n": 52,
+   "n": 66,
    "title": "About 15,000 satellites cross Canadian city skies nightly—and astronomers say it’s getting worse | CBC News",
    "desc": "Edmonton astronomer Frank Florian says thousands of satellites are crowding the night sky and obscuring the stars. A recent analysis found 15,000 satellites cross the skies above 64 Canadian cities every night.",
    "src": "CBC",
@@ -732,7 +928,7 @@
    "sub": "Space"
   },
   {
-   "n": 53,
+   "n": 67,
    "title": "Top 5 of 2026: Lunar",
    "desc": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and videos to satisfy even the biggest space nerds. The post Top…",
    "src": "Payload",
@@ -746,7 +942,7 @@
    "sub": "Space"
   },
   {
-   "n": 54,
+   "n": 68,
    "title": "5 years of the James Webb Space Telescope! 5 gifts NASA space telescope has given astronomers",
    "desc": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
    "src": "Space.com",
@@ -760,7 +956,7 @@
    "sub": "Space"
   },
   {
-   "n": 55,
+   "n": 69,
    "title": "Astronauts on ISS beam Christmas cheer to Earth in holiday video treat",
    "desc": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
    "src": "Space.com",
@@ -774,7 +970,7 @@
    "sub": "Space"
   },
   {
-   "n": 56,
+   "n": 70,
    "title": "APOD: 2026 December 26 - Starry Night by Jean-François Millet - NASA Science",
    "desc": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
    "src": "NASA",
@@ -788,7 +984,49 @@
    "sub": "Space"
   },
   {
-   "n": 57,
+   "n": 71,
+   "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+   "desc": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
+   "src": "Space.com",
+   "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+   "dt": "Dec 26",
+   "img": "18ad8df60b.jpg",
+   "id": "u18ad8df60b",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 72,
+   "title": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ ac",
+   "desc": "Rafe Rosner-Uddin / Financial Times : Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites — Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos's Blue Origin — Amazon is lo",
+   "src": "Techmeme",
+   "url": "https://www.techmeme.com/261226/p1#a261226p1",
+   "dt": "Dec 26",
+   "img": "108aec4e83.jpg",
+   "id": "u108aec4e83",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 73,
+   "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+   "desc": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
+   "src": "Space.com",
+   "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+   "dt": "Dec 25",
+   "img": "e05dec10df.jpg",
+   "id": "ue05dec10df",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 74,
    "title": "Bloomberg - Are you a robot?",
    "desc": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference, state broadcaster China Central Television reported on Saturday.",
    "src": "Bloomberg",
@@ -802,7 +1040,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 58,
+   "n": 75,
    "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
    "desc": "A growing number of American AI data suppliers are pulling out of China under mounting political pressure, as the technological rivalry between Washington and Beijing spreads beyond advanced chips to the human expertise…",
    "src": "South China Morning Post",
@@ -816,7 +1054,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 59,
+   "n": 76,
    "title": "Column: What should the body of physical AI look like?",
    "desc": "Which robot form factor is attracting the most attention from the global robotics research community?",
    "src": "DigiTimes",
@@ -830,7 +1068,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 60,
+   "n": 77,
    "title": "Opinion: AI, automobiles and airplanes: my predictions for 2027",
    "desc": "Stellantis will do some selling off and the artificial-intelligence hype will die down",
    "src": "The Globe and Mail",
@@ -844,7 +1082,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 61,
+   "n": 78,
    "title": "Jensen Huang and the dark side of the founder myth",
    "desc": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
    "src": "The Verge",
@@ -858,7 +1096,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 62,
+   "n": 79,
    "title": "German voice actors who fear being dubbed out of existence by AI",
    "desc": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
    "src": "BBC",
@@ -872,7 +1110,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 63,
+   "n": 80,
    "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
    "desc": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
    "src": "The New York Times",
@@ -886,7 +1124,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 64,
+   "n": 81,
    "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download requ",
    "desc": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.",
    "src": "Tomshardware",
@@ -900,7 +1138,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 65,
+   "n": 82,
    "title": "Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026",
    "desc": "Catch up on SCMP’s Open Questions and Open Dialogue interviews, featuring leading thinkers, economists and strategists on the biggest geopolitical and economic shifts of 2026. If you would like to see more of our…",
    "src": "South China Morning Post",
@@ -914,7 +1152,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 66,
+   "n": 83,
    "title": "Uber Lower Empty Miles is Uber Eats – NextBigFuture.com",
    "desc": "An analysis comparing the economics of Tesla’s Robotaxi business with those of autonomous vehicles operating on Uber’s network. The central argument was that Tesla’s ability to manufacture an inexpensive Cybercab is…",
    "src": "Nextbigfuture",
@@ -928,7 +1166,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 67,
+   "n": 84,
    "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
    "desc": "South Korea decided to launch the submarine project to bolster its naval defence against North Korea.",
    "src": "The Straits Times",
@@ -942,7 +1180,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 68,
+   "n": 85,
    "title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
    "desc": "Here on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a wrap-up of the most popular stories…",
    "src": "Electrek",
@@ -956,7 +1194,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 69,
+   "n": 86,
    "title": "Common reasons your iPhone battery can drain while charging",
    "desc": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
    "src": "Engadget",
@@ -970,7 +1208,91 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 70,
+   "n": 87,
+   "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC — complete with a hidden Android easter egg and custom",
+   "desc": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning — complete with customized digital message",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
+   "dt": "Dec 26",
+   "img": "62b0dd369d.jpg",
+   "id": "u62b0dd369d",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 88,
+   "title": "Qnity expands Taiwan footprint to meet AI chip demand",
+   "desc": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan. The company has entered into an agreement to acquire an existing campus in Hsinchu Science Park to support growing demand for advanced chip",
+   "src": "Eenewseurope",
+   "url": "https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/",
+   "dt": "Dec 25",
+   "img": "d811a8d430.jpg",
+   "id": "ud811a8d430",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 89,
+   "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
+   "desc": "​How much do you really know about what happens inside a microcontroller when your code runs? High-level programming languages and libraries make embedded development easier, but they also hide many of the details of how software interacts with hardware. In his book, The Practical Guide to RISC-V As",
+   "src": "Eenewseurope",
+   "url": "https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/",
+   "dt": "Dec 25",
+   "img": "73122c6a18.jpg",
+   "id": "u73122c6a18",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 90,
+   "title": "VOYAH Targets Right-Hand-Drive Markets With Its New Electric MPV",
+   "desc": "Chinese automotive manufacturer VOYAH is expanding its presence in right-hand-drive markets with the launch of its new-generation electric MPV, the VOYAH DREAM. The premium electric vehicle brand of Dongfeng Motor introduced the model in Hong Kong on December 15. The launch forms part of the company",
+   "src": "Eenewseurope",
+   "url": "https://www.eenewseurope.com/en/voyah-electric-mpv-global-expansion/",
+   "dt": "Dec 25",
+   "img": "feede477e1.jpg",
+   "id": "ufeede477e1",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 91,
+   "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
+   "desc": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON. The investment aims to accelerate the transition of gallium nitride (GaN) and two-dimensional (2D) mater",
+   "src": "Eenewseurope",
+   "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
+   "dt": "Dec 25",
+   "img": "feb5f0b9bc.jpg",
+   "id": "ufeb5f0b9bc",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 92,
+   "title": "This Is What a Quantum Guitar Sounds Like",
+   "desc": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+   "src": "WIRED",
+   "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+   "dt": "Dec 25",
+   "img": "0879cee55f.jpg",
+   "id": "u0879cee55f",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 93,
    "title": "Mexico’s drive to build a chip sector on back of AI boom",
    "desc": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
    "src": "Financial Times",
@@ -984,7 +1306,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 71,
+   "n": 94,
    "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
    "desc": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
    "src": "Financial Times",
@@ -998,7 +1320,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 72,
+   "n": 95,
    "title": "China warns of global economic chaos over US chip law",
    "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "src": "BBC",
@@ -1012,7 +1334,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 73,
+   "n": 96,
    "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermea",
    "desc": "President Trump said that the bill would hurt the U.S. economy.",
    "src": "Tomshardware",
@@ -1026,7 +1348,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 74,
+   "n": 97,
    "title": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5",
    "desc": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.",
    "src": "Tomshardware",
@@ -1040,7 +1362,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 75,
+   "n": 98,
    "title": "Singapore files charges against Megaspeed, darkening firm’s cloud of controversy",
    "desc": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday…",
    "src": "South China Morning Post",
@@ -1049,6 +1371,48 @@
    "img": "cefdb0baf4.jpg",
    "id": "ucefdb0baf4",
    "added_at": "2026-12-26T05:35:00-05:00",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 99,
+   "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake ",
+   "desc": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s SoC and built-in screen.",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+   "dt": "Dec 26",
+   "img": "b046d7f2d4.jpg",
+   "id": "ub046d7f2d4",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 100,
+   "title": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Ta",
+   "desc": "Noah Smith / Noahpinion : New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion — You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new raft of export contr",
+   "src": "Techmeme",
+   "url": "https://www.techmeme.com/261225/p13#a261225p13",
+   "dt": "Dec 25",
+   "img": "5adc1f6b91.jpg",
+   "id": "u5adc1f6b91",
+   "added_at": "2026-12-26T07:17:37-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 101,
+   "title": "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have ",
+   "desc": "Reuters : China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship” — US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access …",
+   "src": "Techmeme",
+   "url": "https://www.techmeme.com/261225/p8#a261225p8",
+   "dt": "Dec 25",
+   "img": "bd0cbfd27a.jpg",
+   "id": "ubd0cbfd27a",
+   "added_at": "2026-12-26T07:17:37-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
