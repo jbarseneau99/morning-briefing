@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated_at": "2026-12-27T08:17:06-0500",
+ "updated_at": "2026-12-27T09:17:03-0500",
  "built_at": "2026-12-27T05:39:29-05:00",
  "stories": [
   {
@@ -1057,6 +1057,22 @@
    "region": "Asia-Pacific",
    "topic": "Climate & disasters",
    "cat": "Asia-Pacific",
+   "sub": ""
+  },
+  {
+   "n": 67,
+   "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+   "desc": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+   "src": "DW",
+   "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-africa-8291-rdf",
+   "dt": "Dec 26",
+   "img": "",
+   "id": "u450d95fe9c",
+   "added_at": "2026-12-27T09:17:03-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Society & justice",
+   "cat": "Africa",
    "sub": ""
   }
  ]
