@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated_at": "2026-12-27T07:24:03-0500",
+ "updated_at": "2026-12-27T08:17:06-0500",
  "built_at": "2026-12-27T05:39:29-05:00",
  "stories": [
   {
@@ -372,7 +372,7 @@
    "sub": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
    "desc": "UN migration agency says 5,000 people flee the town in a single day.",
    "src": "Al Jazeera",
@@ -388,7 +388,7 @@
    "sub": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "At least 21 people killed in crowd crush in northern Nigeria",
    "desc": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
    "src": "BBC",
@@ -404,7 +404,7 @@
    "sub": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
    "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
    "src": "BBC",
@@ -420,7 +420,7 @@
    "sub": ""
   },
   {
-   "n": 63,
+   "n": 64,
    "title": "Could Sudan-Ethiopia tensions spark a wider conflict?",
    "desc": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
    "src": "Al Jazeera",
@@ -1012,7 +1012,7 @@
    "sub": ""
   },
   {
-   "n": 64,
+   "n": 65,
    "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
    "desc": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
    "src": "Al Jazeera",
@@ -1028,7 +1028,7 @@
    "sub": ""
   },
   {
-   "n": 65,
+   "n": 66,
    "title": "One killed as two trains collide in northern Egypt",
    "desc": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
    "src": "Al Jazeera",
@@ -1041,6 +1041,22 @@
    "region": "Africa",
    "topic": "Society & justice",
    "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 60,
+   "title": "Thailand could face five months of PM2.5 haze from January 2027",
+   "desc": "The haze season comes as severe drought prolongs the period when farmers burn crop residues.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/asia/se-asia/thailand-could-face-five-months-of-pm2-5-haze-from-january-2027",
+   "dt": "Dec 27",
+   "img": "c470231c7b.jpg",
+   "id": "uc470231c7b",
+   "added_at": "2026-12-27T08:17:06-0500",
+   "new": true,
+   "region": "Asia-Pacific",
+   "topic": "Climate & disasters",
+   "cat": "Asia-Pacific",
    "sub": ""
   }
  ]
