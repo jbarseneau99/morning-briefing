@@ -1,0 +1,737 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Global News · Morning Briefing · Dec 26, 2026</title>
+<link rel="manifest" href="/morning-briefing/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/morning-briefing/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1b19" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pin-h:96px;
+  --bg:#f4f1eb;--paper:#fffcf7;--ink:#141311;--mut:#5c5a55;--line:#ddd8ce;--rule:#141311;
+  --acc:#9b2c1a;--wash:#eeeae2;--up:#1f6b3a;--dn:#9b2c1a;--ne:#6a6862;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:light;overscroll-behavior-y:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;padding-top:var(--pin-h);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--acc)}
+.frame{display:block}
+.stick{position:fixed;top:0;left:0;right:0;width:100%;z-index:80;background:var(--bg);border-top:2px solid var(--rule);border-bottom:1px solid var(--line);box-shadow:0 8px 18px -12px rgba(20,19,17,.2);padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+.pin{display:flex;align-items:center;min-height:48px;box-sizing:border-box;position:relative}
+header{max-width:none;margin:0;padding:0 12px;display:flex;align-items:center;min-height:48px;box-sizing:border-box}
+.mast{display:flex;align-items:center;gap:8px;min-width:0;flex:1;border-top:0;padding:0;min-height:48px;box-sizing:border-box}
+.nav-util{max-width:none;margin:0 0 0 auto;padding:0 8px 0 0;display:flex;align-items:center;gap:0;border-bottom:0;min-width:0;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-height:48px;box-sizing:border-box}
+.side{max-width:900px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1fr auto;grid-template-areas:"crumb crumb" "secs cut";align-items:end;column-gap:12px}
+.side:not(:has(.nav-cut:not([hidden]))){grid-template-areas:"crumb crumb" "secs secs"}
+.nav-util::-webkit-scrollbar{display:none}
+.nav-util a{font:600 11.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:0;margin-right:16px;color:var(--mut);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;display:inline-flex;align-items:center;min-height:44px;min-width:44px;flex:0 0 auto;white-space:nowrap;box-sizing:border-box}
+.nav-util a:hover{color:var(--ink)}
+.nav-util a.on,.nav-util a[aria-current=page]{color:var(--ink);border-bottom-color:var(--ink)}
+.nav-crumb{grid-area:crumb;font-size:12.5px;color:var(--mut);padding:7px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.nav-crumb a{color:var(--mut);text-decoration:none}
+.nav-crumb a:hover{color:var(--acc)}
+.nav-crumb .here{color:var(--ink)}
+.nav-crumb .sep{margin:0 .15em;color:var(--mut)}
+.nav-secs{grid-area:secs;display:flex;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;flex-wrap:nowrap;scrollbar-width:none;gap:0;-webkit-overflow-scrolling:touch;border-bottom:1px solid var(--line)}
+.nav-secs::-webkit-scrollbar{display:none}
+.nav-secs button{flex:0 0 auto;font:600 15px/1 var(--sans);padding:0 8px;margin-right:8px;border:0;background:none;cursor:pointer;color:var(--mut);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;border-radius:0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;box-sizing:border-box}
+.nav-secs button:hover{color:var(--ink)}
+.nav-secs button.on{color:var(--ink);border-bottom-color:var(--acc)}
+.nav-secs button.spy{color:var(--ink)}
+.nav-cut{grid-area:cut;display:flex;align-items:center;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.nav-crumb[hidden],.nav-cut[hidden]{display:none!important}
+.nav-cut button{font:600 11px/1 var(--sans);letter-spacing:.03em;padding:0 10px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;margin:0 0 0 -1px;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.nav-cut button:first-child{margin-left:0;border-radius:3px 0 0 3px}
+.nav-cut button:last-child{border-radius:0 3px 3px 0}
+.nav-cut button.on{background:var(--ink);color:var(--paper);border-color:var(--ink);position:relative;z-index:1}
+.nav-cut[hidden]{display:none}
+section,.row,.sub,.ch{scroll-margin-top:calc(var(--pin-h) + 12px)}
+.kicker{display:none}
+.logo-link{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;min-width:44px;min-height:44px;color:var(--ink);text-decoration:none}
+.logo-mark{width:24px;height:24px;display:block;flex:0 0 auto;color:var(--ink)}
+.logo-word{height:22px;width:auto;aspect-ratio:1000/258.41;display:block;flex:0 0 auto}
+.logo-dark{display:none}
+.byline{margin:0;color:var(--mut);font:500 10px/1.2 var(--sans);letter-spacing:.08em;font-variant-caps:all-small-caps;text-transform:lowercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.byline .sep{font-variant-caps:normal;letter-spacing:0;margin:0 .35em}
+.byline .ed{font-variant-caps:normal;letter-spacing:.01em;font-weight:400;text-transform:none;color:var(--mut)}
+header h1{margin:0;font:650 15px/1.1 var(--serif);letter-spacing:-.02em;white-space:nowrap;min-width:0}
+header h1 a{color:inherit;text-decoration:none}
+.ed{margin:0;color:var(--mut);font-size:10px;letter-spacing:.01em}
+#send{display:none;flex:0 0 auto;margin-left:auto;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;padding:0 8px;cursor:pointer;font:600 10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;min-height:32px;align-items:center;justify-content:center}
+#send:hover{background:var(--ink);color:var(--paper)}
+main{max-width:900px;margin:0 auto;padding:16px 20px max(72px,calc(72px + env(safe-area-inset-bottom,0px)))}
+section{background:transparent;border:0;border-radius:0;margin:1.8rem 0 0;overflow:visible}
+.view>section:first-child{margin-top:.4rem}
+.ch{display:flex;align-items:baseline;gap:10px;padding:0 0 10px;cursor:pointer;user-select:none;border-bottom:2px solid var(--rule)}
+.ch h2{margin:0;font:650 1.45rem/1.15 var(--serif);flex:1;letter-spacing:-.015em}
+.car{transition:transform .2s;color:var(--mut);font-size:13px;line-height:1}
+section.closed .car{transform:rotate(-90deg)}
+section.closed .body{display:none}
+section.closed .ch{border-bottom-width:1px;border-bottom-color:var(--line)}
+.top{padding:14px 0 4px}
+.top h4{margin:0 0 8px;font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.top ol{margin:0;padding-left:1.15rem;font-size:15px}
+.top li{min-height:44px;padding:8px 0;box-sizing:border-box}
+.top a{color:var(--ink);text-decoration:none;font-family:var(--serif);font-weight:550}
+.top a:hover{color:var(--acc)}
+.sh{display:flex;align-items:center;gap:8px;padding:18px 0 2px}
+.sh span.t{flex:1;font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.row{display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.sh+.row{border-top:0;padding-top:10px}
+.th,.ph{flex:0 0 120px;flex-shrink:0;align-self:flex-start;width:120px;aspect-ratio:3/2;height:auto;border-radius:2px;object-fit:cover;background:var(--wash)}
+.ph{display:flex;align-items:center;justify-content:center;color:#9a968e;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.tx{flex:1;min-width:0}
+.tx b{display:block;font:600 1.12rem/1.28 var(--serif);letter-spacing:-.01em}
+.tx .n{color:var(--mut);font-weight:500;margin-right:.4em;font-variant-numeric:tabular-nums;font-family:var(--sans);font-size:.86em}
+.tx p{margin:4px 0 0;color:#3a3834;font-size:15px;line-height:1.45}
+.tx a{color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.02em;text-decoration:none}
+.tx a:hover{text-decoration:underline}
+.dt{color:var(--mut);font-size:13px}
+.more{display:none}
+.sub.open .more{display:flex}
+.mt{margin:2px 0 8px;border:0;background:none;color:var(--mut);cursor:pointer;font:600 13px/1.4 var(--sans);padding:0;letter-spacing:.02em;min-height:44px;display:inline-flex;align-items:center}
+.mt:hover{color:var(--acc)}
+.v{display:flex;flex-direction:column;gap:0;align-items:center;flex:0 0 auto;margin-left:4px}
+.v button{border:0;background:transparent;border-radius:3px;cursor:pointer;font-size:14px;padding:0;opacity:.4;line-height:1;color:var(--ink);min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.v button:hover{opacity:1;background:var(--wash)}
+.v button.on{opacity:1}
+.v button.on.up{background:#e7f1ea;color:var(--up)}
+.v button.on.dn{background:#f6e8e4;color:var(--dn)}
+.v button.on.ne{background:var(--wash);color:var(--ne)}
+.ch .v,.sh .v{flex-direction:row;align-items:center}
+.ch .v button{font-size:14px}
+@media(max-width:599px){
+  .pin,.side{display:contents}
+  .stick{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"header util" "feeds feeds" "crumb crumb" "secs cut";column-gap:4px;align-items:center}
+  .stick:not(:has(.nav-cut:not([hidden]))){grid-template-areas:"header util" "feeds feeds" "crumb crumb" "secs secs"}
+  header{grid-area:header;max-width:none;padding:0 0 0 12px;min-height:48px}
+  .nav-util{grid-area:util;max-width:none;padding:0 12px 0 4px;min-height:48px}
+  .nav-cut{grid-area:cut;justify-content:flex-end;padding:0 12px 0 0;border-bottom:0}
+  .nav-crumb{padding-left:12px;padding-right:12px}
+  .nav-secs{padding:0 12px}
+  main{padding-left:14px;padding-right:14px}
+  header h1{font-size:14px}
+  .logo-word,.byline,#send{display:none!important}
+  .nav-util a{margin-right:8px}
+  .nav-secs button{margin-right:12px;font-size:14px}
+  .pin.scrolled .nav-crumb{padding-top:2px;font-size:12px}
+  .th,.ph{flex:0 0 76px;flex-shrink:0;align-self:flex-start;width:76px;aspect-ratio:3/2;height:auto;object-fit:cover}
+  .tx b{font-size:1.02rem}
+  .tx p{font-size:14px}
+  .row{gap:10px;padding:10px 0}
+}
+@media(max-width:430px){
+  header{padding-left:10px}
+  .nav-util{padding-right:10px}
+  .nav-cut{padding-right:10px}
+  .nav-crumb,.nav-secs,main{padding-left:12px;padding-right:12px}
+  header h1{font-size:13.5px}
+  .tx b{font-size:1rem}
+  .tx p{font-size:13.5px;line-height:1.4}
+  .row{gap:8px;padding:8px 0}
+  .th,.ph{flex:0 0 72px;width:72px}
+}
+@media(max-height:420px) and (min-aspect-ratio:5/4){
+  .byline,.logo-word,#send{display:none!important}
+  header h1{font-size:13.5px}
+}
+@media(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4){
+  body{padding-top:0}.frame{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);grid-template-rows:var(--pin-h) 1fr;grid-template-areas:"pin pin" "side main";align-items:start;width:100%;max-width:1400px;margin:0 auto}
+  .stick{display:contents;position:static;padding:0;border:0;box-shadow:none;background:transparent}
+  .pin{grid-area:pin;position:fixed;top:0;left:0;right:0;width:auto;z-index:80;min-height:0;background:var(--bg);border-top:2px solid var(--rule);border-bottom:1px solid var(--line);box-shadow:0 8px 18px -12px rgba(20,19,17,.2);padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+  .pin{display:flex;align-items:center;min-height:0;box-sizing:border-box}
+  header,.nav-util{max-width:none;margin:0}
+  header{flex:1;min-width:0;padding:0 12px 0 16px;min-height:52px}
+  .mast{min-height:52px}
+  .nav-util{flex:0 0 auto;padding:0 16px 0 8px;min-height:52px;border-bottom:0}
+  #send{display:inline-flex}
+  .side{grid-area:side;display:block;position:-webkit-sticky;position:sticky;top:var(--pin-h);z-index:40;align-self:start;box-sizing:border-box;width:100%;max-width:none;margin:0;height:calc(100dvh - var(--pin-h) - env(safe-area-inset-bottom,0px));overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:var(--bg);border-right:1px solid var(--line);padding:16px 16px max(24px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+  .nav-crumb{display:block;white-space:normal;overflow:visible;text-overflow:unset;padding:0 0 12px;line-height:1.4}
+  .nav-cut{display:flex;justify-content:flex-start;border-bottom:0;padding:0 0 14px;margin:0}
+  .nav-secs{display:flex;flex-direction:column;align-items:stretch;overflow:visible;flex-wrap:nowrap;border-bottom:0;margin:0;padding:0;gap:0}
+  .nav-secs button{width:100%;margin:0;padding:0 12px;justify-content:flex-start;text-align:left;white-space:normal;border-bottom:0;border-left:2px solid transparent;border-radius:0;min-height:44px;min-width:44px}
+  .nav-secs button.on,.nav-secs button.spy{border-left-color:var(--acc);background:var(--wash);color:var(--ink)}
+  main{grid-area:main;max-width:none;margin:0;padding:16px 20px max(72px,calc(32px + env(safe-area-inset-bottom,0px))) 24px;container-type:inline-size;container-name:stories}
+  .row{padding:12px 0}
+  .th,.ph{flex:0 0 100px;width:100px}
+}
+@container stories (min-width:520px){
+  .sub{display:grid;grid-template-columns:1fr 1fr;column-gap:20px;align-items:start}
+  .sub>.sh,.sub>.mt{grid-column:1/-1}
+  .th,.ph{flex:0 0 72px;width:72px}
+  .tx b{font-size:1.05rem}
+  .tx p{font-size:14px}
+}
+@media(horizontal-viewport-segments:2){
+  .frame{grid-template-columns:env(viewport-segment-width 0 0,1fr) env(viewport-segment-width 1 0,3fr)}
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#1c1b19;--paper:#24221f;--ink:#f3efe6;--mut:#a8a49a;--line:#3a3732;--rule:#f3efe6;--acc:#e06a4f;--wash:#2c2a26;--up:#7dcea0;--dn:#e06a4f;--ne:#b0aca3}
+  html{color-scheme:dark}
+  body{background:var(--bg);color:var(--ink)}
+  .stick,.pin,.side{box-shadow:none}
+  .stick,.pin{box-shadow:0 8px 18px -12px rgba(0,0,0,.55)}
+  .tx p{color:#d7d2c8}
+  .ph{color:#7a756c}
+  #send:hover{background:var(--ink);color:var(--bg)}
+  .nav-cut button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .v button.on.up{background:#1d3a2a;color:var(--up)}
+  .v button.on.dn{background:#3a221e;color:var(--dn)}
+  .v button.on.ne{background:var(--wash);color:var(--ne)}
+  .logo-word.logo-light{display:none}
+  .logo-word.logo-dark{display:block}
+  .logo-mark{color:var(--ink)}
+}
+@media (display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui){
+  .stick,.pin{padding-top:env(safe-area-inset-top,0px)}
+}
+
+#refresh{flex:0 0 auto;width:44px;height:44px;margin:0;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;border-radius:0}
+#refresh:hover{color:var(--acc)}
+#refresh svg{width:20px;height:20px;display:block}
+#refresh.busy svg{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.updated{flex:0 0 auto;color:var(--mut);font:500 10px/1 var(--sans);letter-spacing:.04em;white-space:nowrap;margin:0 4px 0 0}
+#refresh-bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--acc);transform-origin:left;transform:scaleX(0);pointer-events:none;z-index:90}
+#refresh-bar.on{display:block;animation:loadbar 1s ease-in-out infinite}
+@keyframes loadbar{0%{transform:scaleX(0);opacity:.3}50%{transform:scaleX(1);opacity:1}100%{transform:scaleX(0);opacity:.3}}
+.tag-new{display:inline-block;margin:0 6px 0 0;padding:1px 5px;border:1px solid var(--acc);color:var(--acc);font:650 9px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;vertical-align:middle}
+.row.fresh{animation:freshfade 2.8s ease}
+@keyframes freshfade{0%{background:color-mix(in srgb,var(--acc) 16%,transparent)}100%{background:transparent}}
+#toast{position:fixed;left:50%;bottom:max(24px,calc(16px + env(safe-area-inset-bottom,0px)));transform:translateX(-50%);background:var(--ink);color:var(--paper);font:600 13px/1.3 var(--sans);letter-spacing:.02em;padding:10px 16px;border-radius:2px;z-index:200;box-shadow:0 8px 24px rgba(20,19,17,.25);opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
+
+/* in-app reader */
+.row .th,.row .ph,.row .tx b,.row .rlink{cursor:pointer}
+a.rlink{display:flex;gap:inherit;align-items:flex-start;flex:1;min-width:0;color:inherit;text-decoration:none;-webkit-tap-highlight-color:rgba(155,44,26,.12)}
+a.rlink:hover b{color:var(--acc)}
+.row .rs{color:var(--acc);font:600 13px/1.4 var(--sans)}
+.buildstamp{margin:24px 0 8px;padding:0 4px;color:var(--mut);font:500 10px/1.2 var(--sans);letter-spacing:.06em;opacity:.7}
+#reader{display:none;background:var(--bg);min-width:0;box-sizing:border-box}
+body.reading{overflow:hidden;overscroll-behavior:none;height:100vh;height:-webkit-fill-available;height:100dvh}
+body.reading .buildstamp{display:none!important}
+body.reading #m{display:none!important}
+body.reading #reader{
+  display:flex;flex-direction:column;
+  position:fixed;z-index:50;
+  top:var(--pin-h);left:0;right:0;bottom:0;
+  width:auto;
+  height:calc(100vh - var(--pin-h));
+  height:calc(100dvh - var(--pin-h));
+  min-height:calc(100vh - var(--pin-h));
+  min-height:calc(100dvh - var(--pin-h));
+  padding:0 16px env(safe-area-inset-bottom,0px);
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  overflow:hidden;
+  background:var(--bg);
+}
+.rbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;position:relative;top:auto;z-index:5;flex:0 0 auto;background:var(--bg);border-bottom:1px solid var(--line);padding:4px 0 8px;margin:0 0 12px}
+#rback{flex:0 0 auto;width:44px;height:44px;margin:0;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+#rback:hover{color:var(--acc)}
+#rback svg{display:block}
+.rsrc{font:650 11.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);min-width:0}
+.rorig{margin-left:auto;font:600 12px/1 var(--sans);letter-spacing:.04em;color:var(--acc);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 4px;white-space:nowrap}
+.rorig:hover{text-decoration:underline}
+#rvotes{flex:0 0 auto}
+#rbody{max-width:720px;flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#rbody.loading{display:flex;align-items:center;justify-content:center;min-height:0;flex:1 1 auto;color:var(--mut)}
+#rbody .rspinner{width:28px;height:28px;border:2px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:spin .8s linear infinite}
+#rbody h1{font:600 1.7rem/1.25 var(--serif);margin:0 0 8px;color:var(--ink)}
+#rbody .rby{margin:0 0 16px;color:var(--mut);font:500 14px/1.4 var(--sans)}
+#rbody .rby .rdate{font-weight:400}
+#rbody .rhero{display:block;width:100%;max-height:360px;object-fit:cover;border-radius:2px;margin:0 0 20px;background:var(--wash)}
+#rbody .rhtml{font:400 1.05rem/1.65 var(--serif);color:var(--ink)}
+#rbody .rhtml p,#rbody .rhtml li{margin:0 0 1em}
+#rbody .rhtml h2,#rbody .rhtml h3,#rbody .rhtml h4{font-family:var(--serif);font-weight:600;line-height:1.3;margin:1.4em 0 .5em}
+#rbody .rhtml img{max-width:100%;height:auto;border-radius:2px;margin:.4em 0}
+#rbody .rhtml a{color:var(--acc)}
+#rbody .rhtml blockquote{margin:0 0 1em;padding:0 0 0 14px;border-left:2px solid var(--line);color:var(--mut)}
+#rbody .rhtml .trimmed{color:var(--mut);letter-spacing:.2em}
+#rbody .rnote{background:var(--wash);border:1px solid var(--line);padding:14px 16px;margin:0 0 16px;font:400 15px/1.5 var(--sans);color:var(--ink)}
+#rbody .rnote a{color:var(--acc)}
+#rbody .rsum{font:400 1.05rem/1.6 var(--serif);margin:0 0 1em}
+@media(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4){
+  body.reading .frame{height:100vh;height:100dvh;overflow:hidden;align-items:stretch}
+  #reader{grid-area:main;max-width:none;margin:0;display:none;flex-direction:column}
+  body.reading #reader{
+    display:flex;flex-direction:column;
+    position:relative;z-index:auto;
+    top:auto;left:auto;right:auto;bottom:auto;
+    width:auto;max-width:none;margin:0;
+    height:calc(100vh - var(--pin-h));
+    height:calc(100dvh - var(--pin-h));
+    min-height:calc(100vh - var(--pin-h));
+    min-height:calc(100dvh - var(--pin-h));
+    padding:0 20px env(safe-area-inset-bottom,0px) 24px;
+    overflow:hidden;
+    background:var(--bg);
+  }
+  .rbar{top:auto;flex:0 0 auto}
+  #rbody{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+}
+@media(max-width:599px){.updated,#send{display:none!important}}
+
+.nav-feeds{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch;gap:0}
+.nav-feeds::-webkit-scrollbar{display:none}
+.nav-feeds a{flex:0 0 auto;font:600 13.5px/1 var(--sans);padding:0 8px;margin-right:8px;color:var(--mut);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}
+.nav-feeds a:hover{color:var(--ink)}
+.nav-feeds a.on,.nav-feeds a[aria-current=page]{color:var(--ink);border-bottom-color:var(--ink)}
+@media(max-width:599px){
+  .nav-feeds{grid-area:feeds;padding:0 12px}
+}
+@media(max-height:420px) and (min-aspect-ratio:5/4){
+  .nav-feeds{display:none}
+}
+@media(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4){
+  .nav-feeds{display:flex;flex-direction:column;align-items:stretch;overflow:visible;flex-wrap:nowrap;border-bottom:1px solid var(--line);margin:0 0 12px;padding:0 0 8px}
+  .nav-feeds a{width:100%;margin:0;padding:0 12px;justify-content:flex-start;text-align:left;white-space:normal;border-bottom:0;border-left:2px solid transparent;min-height:40px}
+  .nav-feeds a.on,.nav-feeds a[aria-current=page]{border-bottom:0;border-left-color:var(--ink);background:var(--wash);color:var(--ink)}
+  .nav-feeds a:hover,.nav-feeds a:focus{color:var(--ink);background:var(--wash)}
+}
+</style></head><body>
+<div class="frame">
+<div class="stick" id="stick">
+<div class="pin" id="pin">
+<header><div class="mast"><a class="logo-link" href="https://www.33fg.com/" target="_blank" rel="noopener" aria-label="Mach33"><svg class="logo-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M500,68.71C261.8,68.71,68.71,261.81,68.71,500c0,238.2,193.09,431.29,431.29,431.29c238.19,0,431.29-193.09,431.29-431.29
+	C931.29,261.81,738.19,68.71,500,68.71z M246.22,740.08l-8.24-19.42c81.2-14.71,181.82-62.96,181.82-145.34
+	c0-69.43-73.55-90.03-113.56-90.03l-5.3-15.89c68.26-49.42,95.33-79.43,95.33-122.39c0-39.42-22.95-44.72-37.66-44.72
+	c-24.72,0-54.14,14.13-81.21,32.37l-11.76-17.07l81.79-57.66c38.83,0,135.92,13.53,135.92,90.03c0,62.96-60.61,97.67-89.44,104.15
+	c27.07,0,117.1,13.53,117.1,100.03C511.01,669.47,325.66,728.9,246.22,740.08z M487.47,740.08l-8.24-19.42
+	c81.21-14.71,181.82-62.96,181.82-145.34c0-69.43-73.55-90.03-113.56-90.03l-5.3-15.89c68.26-49.42,95.33-79.43,95.33-122.39
+	c0-39.42-22.95-44.72-37.66-44.72c-24.71,0-54.14,14.13-81.2,32.37l-11.77-17.07l81.79-57.66c38.83,0,135.92,13.53,135.92,90.03
+	c0,62.96-60.6,97.67-89.44,104.15c27.07,0,117.1,13.53,117.1,100.03C752.26,669.47,566.91,728.9,487.47,740.08z"/></svg><img class="logo-word logo-light" src="/morning-briefing/img/mach33-wordmark-black.svg?v=3" alt="" width="85" height="22"><img class="logo-word logo-dark" src="/morning-briefing/img/mach33-wordmark-white.svg?v=3" alt="" width="85" height="22"></a><h1><a href="../">Morning Briefing</a></h1><p class="byline">for J. Brant Arseneau<span class="sep"> · </span><span class="ed">Saturday, December 26, 2026</span></p><button type="button" id="refresh" aria-label="Refresh news" title="Refresh news"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg></button><span id="updated" class="updated" hidden></span><div id="refresh-bar" hidden></div><button id="send">Feedback</button></div></header>
+<nav class="nav-util" aria-label="Edition"><a href="../#today" class="on" aria-current="page">Today</a><a href="../#history">History</a><a href="../#likes">Likes</a></nav>
+</div>
+<aside class="side" id="side">
+  <nav class="nav-feeds" aria-label="Feeds"><a href="../news/" data-feed="news">Global News</a><a href="../scitech/" data-feed="scitech">Science &amp; Technology</a><a href="../papers/" data-feed="papers">Research Papers</a></nav>
+  <nav class="nav-crumb" id="crumb" aria-label="Breadcrumb" hidden></nav>
+  <div class="nav-cut" id="cutslot" hidden></div>
+  <nav class="nav-secs" id="secs" aria-label="Sections"></nav>
+</aside>
+</div>
+<main id="m"></main>
+<article id="reader" hidden>
+  <div class="rbar">
+    <button type="button" id="rback" aria-label="Back to stories" title="Back">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <span id="rsrc" class="rsrc"></span>
+    <a id="rorig" class="rorig" target="_blank" rel="noopener">Open original</a>
+    <span id="rvotes"></span>
+  </div>
+  <div id="rbody"></div>
+</article>
+</div>
+<p class="buildstamp">v20261226-2317</p>
+<script>
+const DATA={"views": [["region", "By region", [{"cat": "North America", "subs": [{"sub": "", "items": [[1, "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips", "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.", "NPR", "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips", "Dec 25", "550945b02c.jpg", "u550945b02c", "2026-12-26T05:35:00-05:00", true], [2, "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong", "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.", "The New York Times", "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html", "Dec 26", "", "u2b5870d576", "2026-12-26T05:35:00-05:00", true], [3, "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace | CBC News", "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face…", "CBC", "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss", "Dec 25", "3d100f5111.jpg", "u3d100f5111", "2026-12-26T05:35:00-05:00", true], [4, "Alternative lender CMI sees growing demand for second mortgages from strapped homeowners", "The lender recently secured $110-million specifically for second mortgages from a New York private equity firm as demand surges", "The Globe and Mail", "https://www.theglobeandmail.com/business/article-alternative-lender-cmi-sees-growing-demand-for-second-mortgages-from/", "Dec 26", "1dfac1f564.jpg", "u1dfac1f564", "2026-12-26T05:35:00-05:00", true], [5, "US storms leave thousands without power and travel disrupted on Christmas Day", "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.", "BBC", "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss", "Dec 25", "95a6ef9380.jpg", "u95a6ef9380", "2026-12-26T05:35:00-05:00", true], [6, "Storms continue to cause flight delays, cancellations for holiday travellers in U.S.", "Flight-tracking site FlightAware listed nearly 500 delays and about 80 cancellations during a single four-hour stretch", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-us-weather-storms-holiday-travel-delays-christmas-day/", "Dec 25", "5c6ca31051.jpg", "u5c6ca31051", "2026-12-26T05:35:00-05:00", true], [7, "Indigenous services minister reflects on tough year, vows to shift away from Indian Act | CBC News", "Indigenous Services Minister Mandy Gull-Masty is promising transformational reforms after a whirlwind year and a half in her role that has seen major challenges.", "CBC", "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982?cmp=rss", "Dec 26", "eddd69b9ce.jpg", "ueddd69b9ce", "2026-12-26T05:35:00-05:00", true], [8, "Toronto holiday food bank donations down from last year: Daily Bread CEO | CBC News", "The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.", "CBC", "https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879?cmp=rss", "Dec 25", "7c50cc1c22.jpg", "u7c50cc1c22", "2026-12-26T05:35:00-05:00", true], [9, "Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them | CBC", "The process for an internationally-trained physician can be lengthy, expensive, and difficult to navigate. That's why Health Education Language Pro (HELP) was created to help newcomer health-care workers understand…", "CBC", "https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss", "Dec 26", "904333eb0b.jpg", "u904333eb0b", "2026-12-26T05:35:00-05:00", true], [10, "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding", "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.", "The New York Times", "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html", "Dec 25", "", "ue2681e2ac4", "2026-12-26T05:35:00-05:00", true], [11, "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world", "The Bank of Canada governor looks back on a year of oil price shocks and rising interest rates", "The Globe and Mail", "https://www.theglobeandmail.com/business/article-tiff-macklem-bank-of-canada-2026-monetary-policy-interest-rates/", "Dec 26", "01ab4c5f35.jpg", "u01ab4c5f35", "2026-12-26T07:17:37-0500", true]]}]}, {"cat": "Latin America", "subs": [{"sub": "", "items": [[12, "US warship seen near Cuba after Trump’s latest threat: What we know so far", "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss", "Dec 26", "e0ef41da63.jpg", "ue0ef41da63", "2026-12-26T05:35:00-05:00", true], [13, "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow", "President Trump said ‘we’ll see what happens’ when asked about possible action in Cuba", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-trinidad-and-tobago-pulls-diplomats-from-cuba-fears-us-military/", "Dec 25", "a791ee27ed.jpg", "ua791ee27ed", "2026-12-26T05:35:00-05:00", true], [14, "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing", "Some 60 people remain missing, according to official reports.", "The Straits Times", "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing", "Dec 25", "bc25aafbc6.jpg", "ubc25aafbc6", "2026-12-26T05:35:00-05:00", true], [15, "Brazil sends humanitarian mission to Paraguay as floods kill more than 25", "President Lula ordered a humanitarian mission to Paraguay after El Niño-linked floods left more than 25 people dead.", "MercoPress", "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25", "Dec 26", "e7bf797676.jpg", "ue7bf797676", "2026-12-26T05:35:00-05:00", true], [16, "At least 17 dead in Ecuador after El Nino-linked floods and landslides", "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss", "Dec 25", "29f125940e.jpg", "u29f125940e", "2026-12-26T05:35:00-05:00", true], [17, "At least 14 elderly killed in retirement home fire in southern Brazil", "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.", "BBC", "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss", "Dec 26", "f8ff97e180.jpg", "uf8ff97e180", "2026-12-26T05:35:00-05:00", true], [18, "Why are tensions high between the US and Cuba right now?", "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.", "BBC", "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss", "Dec 22", "151b67d0e9.jpg", "u151b67d0e9", "2026-12-26T05:35:00-05:00", true], [19, "US lawmakers increasingly warn Trump against taking military action in Cuba", "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss", "Dec 26", "8a31a8313c.jpg", "u8a31a8313c", "2026-12-26T12:19:09-0500", true], [20, "Peruvians fight on Christmas Day to settle disputes", "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.", "Al Jazeera", "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss", "Dec 26", "d93d36fdfb.jpg", "ud93d36fdfb", "2026-12-26T13:15:44-0500", true], [21, "Paraguay announces evacuation of town before anticipated El Nino flooding", "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss", "Dec 26", "2afc317a85.jpg", "u2afc317a85", "2026-12-26T15:24:33-0500", true]]}]}, {"cat": "Europe", "subs": [{"sub": "", "items": [[22, "Russia resumes strikes across Ukraine after ceasefire ends", "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.", "BBC", "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss", "Dec 25", "c89fbb4aa1.jpg", "uc89fbb4aa1", "2026-12-26T05:35:00-05:00", true], [23, "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile", "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.", "The New York Times", "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html", "Dec 25", "", "u1f29498ab3", "2026-12-26T05:35:00-05:00", true], [24, "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow", "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.", "The New York Times", "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html", "Dec 26", "", "u2ae0ca1014", "2026-12-26T05:35:00-05:00", true], [25, "Suspected Russian plane near Porvoo", "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo…", "France 24", "https://www.france24.com/en/suspected-russian-plane-near-porvoo", "Dec 26", "", "ua8bd64d14c", "2026-12-26T05:35:00-05:00", true], [26, "Too soon to blame Russia for deadly explosives factory blast, Serbian presidential front-runner says", "Country’s authorities have not publicly identified the cause of the blast at one of Europe’s last remaining TNT plants", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-serbian-presidential-front-runner-says-too-soon-to-blame-russia/", "Dec 25", "2f558c89d6.jpg", "u2f558c89d6", "2026-12-26T05:35:00-05:00", true], [27, "Vucic's SNS boycotting presidential vote", "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the reformist…", "France 24", "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote", "Dec 26", "", "uf712161793", "2026-12-26T05:35:00-05:00", true], [28, "King Charles Warns of A.I. Dangers in Christmas Address", "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”", "The New York Times", "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html", "Dec 25", "", "u13963d2a50", "2026-12-26T05:35:00-05:00", true], [29, "Falling birth rates: Russia's controversial anti-abortion drive", "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?", "DW", "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf", "Dec 25", "bdf0b726bc.jpg", "ubdf0b726bc", "2026-12-26T05:35:00-05:00", true], [30, "Limited traffic resumes on Crimea bridge, Russia says", "MOSCOW, Dec 25 - Limited car traffic resumed on the bridge linking Russia to Crimea on Friday morning under a temporary traffic scheme, Russian authorities said.", "The Straits Times", "https://www.straitstimes.com/world/europe/limited-traffic-resumes-on-crimea-bridge-russia-says", "Dec 25", "bc3f60508f.jpg", "ubc3f60508f", "2026-12-26T05:35:00-05:00", true], [31, "Luxury yachts prove no safe harbour from cyber attack", "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail", "Financial Times", "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1", "Dec 26", "", "u6d3aabe697", "2026-12-26T05:35:00-05:00", true]]}]}, {"cat": "Middle East", "subs": [{"sub": "", "items": [[32, "Iran-backed Iraq militia says it attacked US base in Kuwait", "Dec 25 - Iran's most powerful militia ally in Iraq said on Friday it attacked a US base in Kuwait on Thursday, shortly after Kuwait's foreign ministry said drone attacks on the Gulf state had been launched from Iraqi…", "The Straits Times", "https://www.straitstimes.com/world/middle-east/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says", "Dec 25", "4ce517a9dd.jpg", "u4ce517a9dd", "2026-12-26T05:35:00-05:00", true], [33, "Kuwait drone attacks and Hormuz tensions: What UAE residents need to know today", "Stay updated on the latest Middle East tensions, from Kuwait drone attacks to Hormuz incidents, and their impact on UAE residents.", "Gulf News", "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502", "Dec 26", "de3314afdc.jpg", "ude3314afdc", "2026-12-26T05:35:00-05:00", true], [34, "Hezbollah supporters clash with security forces in Beirut after Christmas", "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.", "Al Jazeera", "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss", "Dec 26", "da48a7f046.jpg", "uda48a7f046", "2026-12-26T05:35:00-05:00", true], [35, "Iran designates Australian navy as ‘terrorist organisation’ in reciprocal move", "Australia listed the Islamic Revolutionary Guard Corps as a state sponsor of terrorism in November 2025.", "The Straits Times", "https://www.straitstimes.com/world/middle-east/iran-designates-australian-navy-as-terrorist-organisation-in-reciprocal-move", "Dec 25", "", "u5ba2eb03c6", "2026-12-26T05:35:00-05:00", true], [36, "Government versus Hezbollah: Can Lebanon’s political system change?", "The Lebanese political system could once again be in a period of transition, analysts say.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss", "Dec 26", "c9330db8c6.jpg", "uc9330db8c6", "2026-12-26T05:35:00-05:00", true], [37, "War and inflation define uncertain future prospects for Iranians", "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.", "Al Jazeera", "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss", "Dec 26", "e5304bebb6.jpg", "ue5304bebb6", "2026-12-26T05:35:00-05:00", true], [38, "Iran: Victims without justice one year after protests", "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.", "DW", "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf", "Dec 25", "677900b963.jpg", "u677900b963", "2026-12-26T05:35:00-05:00", true], [39, "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.", "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.", "The New York Times", "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html", "Dec 26", "", "u39a482c014", "2026-12-26T05:35:00-05:00", true], [40, "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing", "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.", "BBC", "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss", "Dec 25", "cb09c09c50.jpg", "ucb09c09c50", "2026-12-26T05:35:00-05:00", true], [41, "Humiliation is a pillar of Zionism", "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.", "Al Jazeera", "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss", "Dec 26", "0184db7e43.jpg", "u0184db7e43", "2026-12-26T07:17:37-0500", true]]}]}, {"cat": "Asia-Pacific", "subs": [{"sub": "", "items": [[42, "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear", "The Japanese Cabinet on Friday approved a record 151.66 trillion yen ($940 billion) budget for fiscal 2027, the third straight annual record, as the government boosts defense spending and investment in growth sectors…", "Kyodo News", "https://english.kyodonews.net/articles/-/95558", "Dec 24", "e971f606da.jpg", "ue971f606da", "2026-12-26T05:35:00-05:00", true], [43, "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile", "Some protesters are armed with machetes and Molotov cocktails.", "The Straits Times", "https://www.straitstimes.com/asia/south-asia/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile", "Dec 26", "216b0536c7.jpg", "u216b0536c7", "2026-12-26T05:35:00-05:00", true], [44, "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau", "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.", "The New York Times", "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html", "Dec 26", "", "u5bbaf48c9a", "2026-12-26T05:35:00-05:00", true], [45, "Myanmar’s military-backed leader Min Aung Hlaing to visit China ahead of peace conference", "He will visit China from Dec 27 to 29 for a regional summit and talks with Chinese officials.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference", "Dec 25", "6ef1fb202e.jpg", "u6ef1fb202e", "2026-12-26T05:35:00-05:00", true], [46, "Indonesia denies plans to buy Turkey’s Russian-made S-400 systems", "Jakarta says no transfer is under way, contradicting reports of a deal that could unlock F-35 sales.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey", "Dec 26", "e2c87e494e.jpg", "ue2c87e494e", "2026-12-26T05:35:00-05:00", true], [47, "Malaysian PM Anwar says he advised King to accept Ahmad Zahid’s resignation as DPM", "Anwar also acknowledged Sultan Ibrahim’s decree and urged all parties to respond positively.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-says-he-advised-king-to-accept-ahmad-zahids-resignation", "Dec 25", "b6fd477187.jpg", "ub6fd477187", "2026-12-26T05:35:00-05:00", true], [48, "GPS reaffirms support for government of Malaysia PM Anwar until parliament dissolved", "Abang Johari also said no meeting had taken place with BN chairman Ahmad Zahid.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/gps-reaffirms-support-for-government-of-malaysia-pm-anwar-until-parliament-dissolved", "Dec 26", "ada3f8ad94.jpg", "uada3f8ad94", "2026-12-26T05:35:00-05:00", true], [49, "Philippine govt accuses ousted V-P Sara Duterte of using fake news to revive reputation", "Duterte also slammed the door on reconciliation with President Marcos.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/philippine-govt-accuses-ousted-v-p-sara-duterte-of-using-fake-news-to-revive-reputation", "Dec 26", "d056f5dbec.jpg", "ud056f5dbec", "2026-12-26T05:35:00-05:00", true], [50, "China’s lab-grown diamond boom, fading demand squeeze global industry", "Prices may still fall further as Chinese manufacturers continue to expand production and improve technology.", "The Straits Times", "https://www.straitstimes.com/asia/east-asia/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry", "Dec 25", "4763b369aa.jpg", "u4763b369aa", "2026-12-26T05:35:00-05:00", true], [51, "Japan department stores’ tax-free sales in November fall 17%", "Japan changed its tax exemption procedure in November, with tourists required to pay upfront first.", "The Straits Times", "https://www.straitstimes.com/asia/east-asia/japan-department-stores-tax-free-sales-in-november-fall-17", "Dec 25", "3a5aef80e7.jpg", "u3a5aef80e7", "2026-12-26T05:35:00-05:00", true], [52, "New Zealand wildfire destroys 19 homes, hundreds evacuated on Christmas", "More than 600 people evacuated on Christmas Day as strong winds and dry land drove the blaze.", "The Straits Times", "https://www.straitstimes.com/asia/australianz/new-zealand-wildfire-destroys-19-homes-hundreds-evacuated-on-christmas", "Dec 26", "47c1e6c6e0.jpg", "u47c1e6c6e0", "2026-12-26T05:35:00-05:00", true], [53, "Heavy snow grounds more than 100 flights in Japan; Hokkaido hub suspends arrivals", "Blizzards and heavy snow disrupt holiday travel, with further snowfall forecast through the weekend.", "The Straits Times", "https://www.straitstimes.com/asia/east-asia/heavy-snow-grounds-more-than-100-flights-in-japan", "Dec 26", "4a6644e8b2.jpg", "u4a6644e8b2", "2026-12-26T05:35:00-05:00", true], [54, "Heavy snowfall, avalanche kill 7 in Indian Kashmir", "Those killed include a 4-year-old child.", "The Straits Times", "https://www.straitstimes.com/asia/south-asia/heavy-snowfall-avalanche-kill-7-in-indian-kashmir", "Dec 26", "f011f0793a.jpg", "uf011f0793a", "2026-12-26T05:35:00-05:00", true], [55, "5.5-magnitude earthquake strikes Minahasa, Sulawesi in Indonesia", "5.5-magnitude earthquake strikes Sulawesi, Indonesia, according to the European-Mediterranean Seismological Centre. Read more at straitstimes.com.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/5-5-magnitude-earthquake-strikes-minahasa-sulawesi-in-indonesia", "Dec 25", "90e5d0f4c0.jpg", "u90e5d0f4c0", "2026-12-26T05:35:00-05:00", true], [56, "Illegal coal mine blast kills 8 in India: Reports", "The blast occurred on Dec 24 at a so-called “rat-hole” mine in Meghalaya state’s East Jaintia district.", "The Straits Times", "https://www.straitstimes.com/asia/south-asia/illegal-coal-mine-blast-kills-eight-in-india-reports", "Dec 26", "75baa7bac2.jpg", "u75baa7bac2", "2026-12-26T05:35:00-05:00", true], [57, "Japan's defence minister Shinjiro Koizumi admits communication failures in soldier death", "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.", "BBC", "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss", "Dec 26", "22a9bda61c.jpg", "u22a9bda61c", "2026-12-26T05:35:00-05:00", true], [58, "PSL’s overseas spending spree driven by market reality, says Sultans owner", "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.", "Al Jazeera", "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss", "Dec 26", "77fa5896b2.jpg", "u77fa5896b2", "2026-12-26T07:17:37-0500", true]]}]}, {"cat": "Africa", "subs": [{"sub": "", "items": [[59, "Boko Haram kills 56 Chad soldiers near Niger border, army says", "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.", "BBC", "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss", "Dec 26", "4d4bb7c82c.jpg", "u4d4bb7c82c", "2026-12-26T05:35:00-05:00", true], [60, "‘Declaration of war’: Sudan alleges Ethiopian ‘aggression’ through RSF", "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss", "Dec 26", "dc260f6d60.jpg", "udc260f6d60", "2026-12-26T05:35:00-05:00", true], [61, "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory", "Addis Ababa, Dec 26 - Ethiopia said on Saturday that it was concerned by the escalating conflict along its western border between the Sudanese Armed Forces and the paramilitary Rapid Support Forces (RSF).", "The Straits Times", "https://www.straitstimes.com/world/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-from-its-territory", "Dec 26", "", "ue880de9cd8", "2026-12-26T05:35:00-05:00", true], [62, "DRC’s Ebola death toll tops 7,000 as outbreak outpaces containment efforts", "More than half of recorded patients have died, with most deaths occurring outside treatment centres.", "The Straits Times", "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000", "Dec 26", "62467e637e.jpg", "u62467e637e", "2026-12-26T05:35:00-05:00", true], [63, "Kinshasa floods leave at least 115 dead", "Roads were swept away and homes buried in mud.", "The Straits Times", "https://www.straitstimes.com/world/kinshasa-floods-leave-at-least-115-dead", "Dec 25", "69c2c04918.jpg", "u69c2c04918", "2026-12-26T05:35:00-05:00", true], [64, "Ghana looks to domestic funding after US healthcare aid cuts", "President Mahama is urging African countries to take greater responsibility for healthcare funding.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss", "Dec 25", "32eb052fab.jpg", "u32eb052fab", "2026-12-26T05:35:00-05:00", true], [65, "From desert skies to Gulf buyers, Libya’s falcons offer lifeline to hard-up workers", "Gulf buyers pay fortunes for falcons, helping Libyan workers bridge the gap between wages and bills.", "The Straits Times", "https://www.straitstimes.com/world/middle-east/from-desert-skies-to-gulf-buyers-libyas-falcons-offer-lifeline-to-hard-up-workers", "Dec 26", "60fb51bb8a.jpg", "u60fb51bb8a", "2026-12-26T05:35:00-05:00", true], [66, "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28", "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.", "Al Jazeera", "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss", "Dec 26", "fbe1831ed3.jpg", "ufbe1831ed3", "2026-12-26T05:35:00-05:00", true], [67, "What’s happening along the Sudan-Ethiopia border?", "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss", "Dec 26", "69de493be3.jpg", "u69de493be3", "2026-12-26T07:17:37-0500", true], [68, "Love Is Blind South Africa fuels debate over lobola expenses", "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.", "BBC", "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss", "Dec 25", "07d5cf41aa.jpg", "u07d5cf41aa", "2026-12-26T07:17:37-0500", true]]}]}]], ["topic", "By topic", [{"cat": "Geopolitics & conflict", "subs": [{"sub": "", "items": [[22, "Russia resumes strikes across Ukraine after ceasefire ends", "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.", "BBC", "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss", "Dec 25", "c89fbb4aa1.jpg", "uc89fbb4aa1", "2026-12-26T05:35:00-05:00", true], [23, "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile", "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.", "The New York Times", "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html", "Dec 25", "", "u1f29498ab3", "2026-12-26T05:35:00-05:00", true], [24, "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow", "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.", "The New York Times", "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html", "Dec 26", "", "u2ae0ca1014", "2026-12-26T05:35:00-05:00", true], [25, "Suspected Russian plane near Porvoo", "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo…", "France 24", "https://www.france24.com/en/suspected-russian-plane-near-porvoo", "Dec 26", "", "ua8bd64d14c", "2026-12-26T05:35:00-05:00", true], [26, "Too soon to blame Russia for deadly explosives factory blast, Serbian presidential front-runner says", "Country’s authorities have not publicly identified the cause of the blast at one of Europe’s last remaining TNT plants", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-serbian-presidential-front-runner-says-too-soon-to-blame-russia/", "Dec 25", "2f558c89d6.jpg", "u2f558c89d6", "2026-12-26T05:35:00-05:00", true], [30, "Limited traffic resumes on Crimea bridge, Russia says", "MOSCOW, Dec 25 - Limited car traffic resumed on the bridge linking Russia to Crimea on Friday morning under a temporary traffic scheme, Russian authorities said.", "The Straits Times", "https://www.straitstimes.com/world/europe/limited-traffic-resumes-on-crimea-bridge-russia-says", "Dec 25", "bc3f60508f.jpg", "ubc3f60508f", "2026-12-26T05:35:00-05:00", true], [3, "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace | CBC News", "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face…", "CBC", "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss", "Dec 25", "3d100f5111.jpg", "u3d100f5111", "2026-12-26T05:35:00-05:00", true], [10, "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding", "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.", "The New York Times", "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html", "Dec 25", "", "ue2681e2ac4", "2026-12-26T05:35:00-05:00", true], [12, "US warship seen near Cuba after Trump’s latest threat: What we know so far", "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss", "Dec 26", "e0ef41da63.jpg", "ue0ef41da63", "2026-12-26T05:35:00-05:00", true], [13, "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow", "President Trump said ‘we’ll see what happens’ when asked about possible action in Cuba", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-trinidad-and-tobago-pulls-diplomats-from-cuba-fears-us-military/", "Dec 25", "a791ee27ed.jpg", "ua791ee27ed", "2026-12-26T05:35:00-05:00", true], [18, "Why are tensions high between the US and Cuba right now?", "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.", "BBC", "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss", "Dec 22", "151b67d0e9.jpg", "u151b67d0e9", "2026-12-26T05:35:00-05:00", true], [32, "Iran-backed Iraq militia says it attacked US base in Kuwait", "Dec 25 - Iran's most powerful militia ally in Iraq said on Friday it attacked a US base in Kuwait on Thursday, shortly after Kuwait's foreign ministry said drone attacks on the Gulf state had been launched from Iraqi…", "The Straits Times", "https://www.straitstimes.com/world/middle-east/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says", "Dec 25", "4ce517a9dd.jpg", "u4ce517a9dd", "2026-12-26T05:35:00-05:00", true], [33, "Kuwait drone attacks and Hormuz tensions: What UAE residents need to know today", "Stay updated on the latest Middle East tensions, from Kuwait drone attacks to Hormuz incidents, and their impact on UAE residents.", "Gulf News", "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502", "Dec 26", "de3314afdc.jpg", "ude3314afdc", "2026-12-26T05:35:00-05:00", true], [34, "Hezbollah supporters clash with security forces in Beirut after Christmas", "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.", "Al Jazeera", "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss", "Dec 26", "da48a7f046.jpg", "uda48a7f046", "2026-12-26T05:35:00-05:00", true], [35, "Iran designates Australian navy as ‘terrorist organisation’ in reciprocal move", "Australia listed the Islamic Revolutionary Guard Corps as a state sponsor of terrorism in November 2025.", "The Straits Times", "https://www.straitstimes.com/world/middle-east/iran-designates-australian-navy-as-terrorist-organisation-in-reciprocal-move", "Dec 25", "", "u5ba2eb03c6", "2026-12-26T05:35:00-05:00", true], [45, "Myanmar’s military-backed leader Min Aung Hlaing to visit China ahead of peace conference", "He will visit China from Dec 27 to 29 for a regional summit and talks with Chinese officials.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference", "Dec 25", "6ef1fb202e.jpg", "u6ef1fb202e", "2026-12-26T05:35:00-05:00", true], [46, "Indonesia denies plans to buy Turkey’s Russian-made S-400 systems", "Jakarta says no transfer is under way, contradicting reports of a deal that could unlock F-35 sales.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey", "Dec 26", "e2c87e494e.jpg", "ue2c87e494e", "2026-12-26T05:35:00-05:00", true], [59, "Boko Haram kills 56 Chad soldiers near Niger border, army says", "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.", "BBC", "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss", "Dec 26", "4d4bb7c82c.jpg", "u4d4bb7c82c", "2026-12-26T05:35:00-05:00", true], [60, "‘Declaration of war’: Sudan alleges Ethiopian ‘aggression’ through RSF", "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss", "Dec 26", "dc260f6d60.jpg", "udc260f6d60", "2026-12-26T05:35:00-05:00", true], [61, "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory", "Addis Ababa, Dec 26 - Ethiopia said on Saturday that it was concerned by the escalating conflict along its western border between the Sudanese Armed Forces and the paramilitary Rapid Support Forces (RSF).", "The Straits Times", "https://www.straitstimes.com/world/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-from-its-territory", "Dec 26", "", "ue880de9cd8", "2026-12-26T05:35:00-05:00", true], [67, "What’s happening along the Sudan-Ethiopia border?", "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss", "Dec 26", "69de493be3.jpg", "u69de493be3", "2026-12-26T07:17:37-0500", true], [41, "Humiliation is a pillar of Zionism", "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.", "Al Jazeera", "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss", "Dec 26", "0184db7e43.jpg", "u0184db7e43", "2026-12-26T07:17:37-0500", true], [19, "US lawmakers increasingly warn Trump against taking military action in Cuba", "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss", "Dec 26", "8a31a8313c.jpg", "u8a31a8313c", "2026-12-26T12:19:09-0500", true]]}]}, {"cat": "Politics & elections", "subs": [{"sub": "", "items": [[27, "Vucic's SNS boycotting presidential vote", "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the reformist…", "France 24", "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote", "Dec 26", "", "uf712161793", "2026-12-26T05:35:00-05:00", true], [1, "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips", "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.", "NPR", "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips", "Dec 25", "550945b02c.jpg", "u550945b02c", "2026-12-26T05:35:00-05:00", true], [2, "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong", "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.", "The New York Times", "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html", "Dec 26", "", "u2b5870d576", "2026-12-26T05:35:00-05:00", true], [7, "Indigenous services minister reflects on tough year, vows to shift away from Indian Act | CBC News", "Indigenous Services Minister Mandy Gull-Masty is promising transformational reforms after a whirlwind year and a half in her role that has seen major challenges.", "CBC", "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982?cmp=rss", "Dec 26", "eddd69b9ce.jpg", "ueddd69b9ce", "2026-12-26T05:35:00-05:00", true], [36, "Government versus Hezbollah: Can Lebanon’s political system change?", "The Lebanese political system could once again be in a period of transition, analysts say.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss", "Dec 26", "c9330db8c6.jpg", "uc9330db8c6", "2026-12-26T05:35:00-05:00", true], [43, "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile", "Some protesters are armed with machetes and Molotov cocktails.", "The Straits Times", "https://www.straitstimes.com/asia/south-asia/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile", "Dec 26", "216b0536c7.jpg", "u216b0536c7", "2026-12-26T05:35:00-05:00", true], [47, "Malaysian PM Anwar says he advised King to accept Ahmad Zahid’s resignation as DPM", "Anwar also acknowledged Sultan Ibrahim’s decree and urged all parties to respond positively.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-says-he-advised-king-to-accept-ahmad-zahids-resignation", "Dec 25", "b6fd477187.jpg", "ub6fd477187", "2026-12-26T05:35:00-05:00", true], [48, "GPS reaffirms support for government of Malaysia PM Anwar until parliament dissolved", "Abang Johari also said no meeting had taken place with BN chairman Ahmad Zahid.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/gps-reaffirms-support-for-government-of-malaysia-pm-anwar-until-parliament-dissolved", "Dec 26", "ada3f8ad94.jpg", "uada3f8ad94", "2026-12-26T05:35:00-05:00", true], [49, "Philippine govt accuses ousted V-P Sara Duterte of using fake news to revive reputation", "Duterte also slammed the door on reconciliation with President Marcos.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/philippine-govt-accuses-ousted-v-p-sara-duterte-of-using-fake-news-to-revive-reputation", "Dec 26", "d056f5dbec.jpg", "ud056f5dbec", "2026-12-26T05:35:00-05:00", true], [57, "Japan's defence minister Shinjiro Koizumi admits communication failures in soldier death", "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.", "BBC", "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss", "Dec 26", "22a9bda61c.jpg", "u22a9bda61c", "2026-12-26T05:35:00-05:00", true], [64, "Ghana looks to domestic funding after US healthcare aid cuts", "President Mahama is urging African countries to take greater responsibility for healthcare funding.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss", "Dec 25", "32eb052fab.jpg", "u32eb052fab", "2026-12-26T05:35:00-05:00", true]]}]}, {"cat": "Economy & markets", "subs": [{"sub": "", "items": [[31, "Luxury yachts prove no safe harbour from cyber attack", "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail", "Financial Times", "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1", "Dec 26", "", "u6d3aabe697", "2026-12-26T05:35:00-05:00", true], [4, "Alternative lender CMI sees growing demand for second mortgages from strapped homeowners", "The lender recently secured $110-million specifically for second mortgages from a New York private equity firm as demand surges", "The Globe and Mail", "https://www.theglobeandmail.com/business/article-alternative-lender-cmi-sees-growing-demand-for-second-mortgages-from/", "Dec 26", "1dfac1f564.jpg", "u1dfac1f564", "2026-12-26T05:35:00-05:00", true], [8, "Toronto holiday food bank donations down from last year: Daily Bread CEO | CBC News", "The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.", "CBC", "https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879?cmp=rss", "Dec 25", "7c50cc1c22.jpg", "u7c50cc1c22", "2026-12-26T05:35:00-05:00", true], [37, "War and inflation define uncertain future prospects for Iranians", "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.", "Al Jazeera", "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss", "Dec 26", "e5304bebb6.jpg", "ue5304bebb6", "2026-12-26T05:35:00-05:00", true], [42, "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear", "The Japanese Cabinet on Friday approved a record 151.66 trillion yen ($940 billion) budget for fiscal 2027, the third straight annual record, as the government boosts defense spending and investment in growth sectors…", "Kyodo News", "https://english.kyodonews.net/articles/-/95558", "Dec 24", "e971f606da.jpg", "ue971f606da", "2026-12-26T05:35:00-05:00", true], [50, "China’s lab-grown diamond boom, fading demand squeeze global industry", "Prices may still fall further as Chinese manufacturers continue to expand production and improve technology.", "The Straits Times", "https://www.straitstimes.com/asia/east-asia/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry", "Dec 25", "4763b369aa.jpg", "u4763b369aa", "2026-12-26T05:35:00-05:00", true], [51, "Japan department stores’ tax-free sales in November fall 17%", "Japan changed its tax exemption procedure in November, with tourists required to pay upfront first.", "The Straits Times", "https://www.straitstimes.com/asia/east-asia/japan-department-stores-tax-free-sales-in-november-fall-17", "Dec 25", "3a5aef80e7.jpg", "u3a5aef80e7", "2026-12-26T05:35:00-05:00", true], [65, "From desert skies to Gulf buyers, Libya’s falcons offer lifeline to hard-up workers", "Gulf buyers pay fortunes for falcons, helping Libyan workers bridge the gap between wages and bills.", "The Straits Times", "https://www.straitstimes.com/world/middle-east/from-desert-skies-to-gulf-buyers-libyas-falcons-offer-lifeline-to-hard-up-workers", "Dec 26", "60fb51bb8a.jpg", "u60fb51bb8a", "2026-12-26T05:35:00-05:00", true], [11, "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world", "The Bank of Canada governor looks back on a year of oil price shocks and rising interest rates", "The Globe and Mail", "https://www.theglobeandmail.com/business/article-tiff-macklem-bank-of-canada-2026-monetary-policy-interest-rates/", "Dec 26", "01ab4c5f35.jpg", "u01ab4c5f35", "2026-12-26T07:17:37-0500", true], [58, "PSL’s overseas spending spree driven by market reality, says Sultans owner", "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.", "Al Jazeera", "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss", "Dec 26", "77fa5896b2.jpg", "u77fa5896b2", "2026-12-26T07:17:37-0500", true]]}]}, {"cat": "Climate & disasters", "subs": [{"sub": "", "items": [[5, "US storms leave thousands without power and travel disrupted on Christmas Day", "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.", "BBC", "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss", "Dec 25", "95a6ef9380.jpg", "u95a6ef9380", "2026-12-26T05:35:00-05:00", true], [6, "Storms continue to cause flight delays, cancellations for holiday travellers in U.S.", "Flight-tracking site FlightAware listed nearly 500 delays and about 80 cancellations during a single four-hour stretch", "The Globe and Mail", "https://www.theglobeandmail.com/world/article-us-weather-storms-holiday-travel-delays-christmas-day/", "Dec 25", "5c6ca31051.jpg", "u5c6ca31051", "2026-12-26T05:35:00-05:00", true], [14, "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing", "Some 60 people remain missing, according to official reports.", "The Straits Times", "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing", "Dec 25", "bc25aafbc6.jpg", "ubc25aafbc6", "2026-12-26T05:35:00-05:00", true], [15, "Brazil sends humanitarian mission to Paraguay as floods kill more than 25", "President Lula ordered a humanitarian mission to Paraguay after El Niño-linked floods left more than 25 people dead.", "MercoPress", "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25", "Dec 26", "e7bf797676.jpg", "ue7bf797676", "2026-12-26T05:35:00-05:00", true], [16, "At least 17 dead in Ecuador after El Nino-linked floods and landslides", "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss", "Dec 25", "29f125940e.jpg", "u29f125940e", "2026-12-26T05:35:00-05:00", true], [52, "New Zealand wildfire destroys 19 homes, hundreds evacuated on Christmas", "More than 600 people evacuated on Christmas Day as strong winds and dry land drove the blaze.", "The Straits Times", "https://www.straitstimes.com/asia/australianz/new-zealand-wildfire-destroys-19-homes-hundreds-evacuated-on-christmas", "Dec 26", "47c1e6c6e0.jpg", "u47c1e6c6e0", "2026-12-26T05:35:00-05:00", true], [53, "Heavy snow grounds more than 100 flights in Japan; Hokkaido hub suspends arrivals", "Blizzards and heavy snow disrupt holiday travel, with further snowfall forecast through the weekend.", "The Straits Times", "https://www.straitstimes.com/asia/east-asia/heavy-snow-grounds-more-than-100-flights-in-japan", "Dec 26", "4a6644e8b2.jpg", "u4a6644e8b2", "2026-12-26T05:35:00-05:00", true], [54, "Heavy snowfall, avalanche kill 7 in Indian Kashmir", "Those killed include a 4-year-old child.", "The Straits Times", "https://www.straitstimes.com/asia/south-asia/heavy-snowfall-avalanche-kill-7-in-indian-kashmir", "Dec 26", "f011f0793a.jpg", "uf011f0793a", "2026-12-26T05:35:00-05:00", true], [55, "5.5-magnitude earthquake strikes Minahasa, Sulawesi in Indonesia", "5.5-magnitude earthquake strikes Sulawesi, Indonesia, according to the European-Mediterranean Seismological Centre. Read more at straitstimes.com.", "The Straits Times", "https://www.straitstimes.com/asia/se-asia/5-5-magnitude-earthquake-strikes-minahasa-sulawesi-in-indonesia", "Dec 25", "90e5d0f4c0.jpg", "u90e5d0f4c0", "2026-12-26T05:35:00-05:00", true], [63, "Kinshasa floods leave at least 115 dead", "Roads were swept away and homes buried in mud.", "The Straits Times", "https://www.straitstimes.com/world/kinshasa-floods-leave-at-least-115-dead", "Dec 25", "69c2c04918.jpg", "u69c2c04918", "2026-12-26T05:35:00-05:00", true]]}]}, {"cat": "Society & justice", "subs": [{"sub": "", "items": [[28, "King Charles Warns of A.I. Dangers in Christmas Address", "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”", "The New York Times", "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html", "Dec 25", "", "u13963d2a50", "2026-12-26T05:35:00-05:00", true], [29, "Falling birth rates: Russia's controversial anti-abortion drive", "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?", "DW", "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf", "Dec 25", "bdf0b726bc.jpg", "ubdf0b726bc", "2026-12-26T05:35:00-05:00", true], [9, "Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them | CBC", "The process for an internationally-trained physician can be lengthy, expensive, and difficult to navigate. That's why Health Education Language Pro (HELP) was created to help newcomer health-care workers understand…", "CBC", "https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss", "Dec 26", "904333eb0b.jpg", "u904333eb0b", "2026-12-26T05:35:00-05:00", true], [17, "At least 14 elderly killed in retirement home fire in southern Brazil", "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.", "BBC", "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss", "Dec 26", "f8ff97e180.jpg", "uf8ff97e180", "2026-12-26T05:35:00-05:00", true], [38, "Iran: Victims without justice one year after protests", "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.", "DW", "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf", "Dec 25", "677900b963.jpg", "u677900b963", "2026-12-26T05:35:00-05:00", true], [39, "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.", "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.", "The New York Times", "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html", "Dec 26", "", "u39a482c014", "2026-12-26T05:35:00-05:00", true], [40, "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing", "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.", "BBC", "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss", "Dec 25", "cb09c09c50.jpg", "ucb09c09c50", "2026-12-26T05:35:00-05:00", true], [44, "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau", "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.", "The New York Times", "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html", "Dec 26", "", "u5bbaf48c9a", "2026-12-26T05:35:00-05:00", true], [56, "Illegal coal mine blast kills 8 in India: Reports", "The blast occurred on Dec 24 at a so-called “rat-hole” mine in Meghalaya state’s East Jaintia district.", "The Straits Times", "https://www.straitstimes.com/asia/south-asia/illegal-coal-mine-blast-kills-eight-in-india-reports", "Dec 26", "75baa7bac2.jpg", "u75baa7bac2", "2026-12-26T05:35:00-05:00", true], [62, "DRC’s Ebola death toll tops 7,000 as outbreak outpaces containment efforts", "More than half of recorded patients have died, with most deaths occurring outside treatment centres.", "The Straits Times", "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000", "Dec 26", "62467e637e.jpg", "u62467e637e", "2026-12-26T05:35:00-05:00", true], [66, "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28", "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.", "Al Jazeera", "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss", "Dec 26", "fbe1831ed3.jpg", "ufbe1831ed3", "2026-12-26T05:35:00-05:00", true], [68, "Love Is Blind South Africa fuels debate over lobola expenses", "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.", "BBC", "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss", "Dec 25", "07d5cf41aa.jpg", "u07d5cf41aa", "2026-12-26T07:17:37-0500", true], [20, "Peruvians fight on Christmas Day to settle disputes", "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.", "Al Jazeera", "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss", "Dec 26", "d93d36fdfb.jpg", "ud93d36fdfb", "2026-12-26T13:15:44-0500", true], [21, "Paraguay announces evacuation of town before anticipated El Nino flooding", "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.", "Al Jazeera", "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss", "Dec 26", "2afc317a85.jpg", "u2afc317a85", "2026-12-26T15:24:33-0500", true]]}]}]]]}, DATE='2026-12-26', REPO='jbarseneau99/morning-briefing', FEED='news', FEEDNAME='Global News', BUILD='20261226-2317';
+document.querySelectorAll('.nav-feeds a').forEach(a=>{if(a.getAttribute('data-feed')===FEED){a.setAttribute('aria-current','page');a.classList.add('on')}});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const SHORT={'Technology business news':'Tech business','Investments and deals':'Investments & deals'};
+const label=s=>SHORT[s]||s;
+const votes=(level,id,title,x='')=>`<span class="v" data-level="${level}" data-id="${id}" data-title="${esc(title)}"${x}><button class="up" data-d="up" title="More like this">👍</button><button class="ne" data-d="neutral" title="Neutral">●</button><button class="dn" data-d="down" title="Less like this">👎</button></span>`;
+const row=(it,cls='',V='all',cat='')=>{const [n,t,s,src,url,dt,img,id]=it;const isNew=!!it[9];
+ const x=` data-url="${esc(url)}" data-img="${esc(img?'../img/'+img:'')}" data-desc="${esc(s)}" data-src="${esc(src)}" data-dt="${esc(dt)}" data-cat="${esc(cat)}"`;
+ return `<div class="row ${cls}${isNew?' fresh':''}" id="${V}-s${id}" data-id="${id}"><a class="rlink" href="#read=${id}">${img?`<img class="th" src="../img/${img}" alt="" loading="lazy">`:`<div class="ph">no image</div>`}<div class="tx"><b>${isNew?'<span class="tag-new">New</span>':''}<span class="n">${n}.</span>${esc(t)}</b><p>${esc(s)}</p><span class="rs">${esc(src)}</span> <span class="dt">· ${dt}</span></div></a>${votes('story',id,t,x)}</div>`};
+function renderCats(DATA,V){let h='';
+for(const c of DATA){const cid=slug(c.cat);
+ const top=[];for(let r=0;top.length<5&&r<10;r++)for(const s of c.subs){if(s.items[r]&&top.length<5)top.push(s.items[r])}
+ h+=`<section id="${V}-${cid}"><div class="ch"><span class="car">▾</span><h2>${esc(c.cat)}</h2>${votes('category',cid,c.cat)}</div><div class="body">`;
+ if(!(c.subs.length===1&&!c.subs[0].sub))h+=`<div class="top"><h4>Top 5</h4><ol>${top.map(it=>`<li><a class="rlink" href="#read=${it[7]}">${esc(it[1])}</a></li>`).join('')}</ol></div>`;
+ for(const s of c.subs){if(!s.items.length)continue;const sid=cid+'/'+slug(s.sub);
+  h+=`<div class="sub"${s.sub?` id="${V}-${cid}-${slug(s.sub)}"`:''}>`+(s.sub?`<div class="sh"><span class="t">${esc(s.sub)}</span>${votes('subcategory',sid,c.cat+' › '+s.sub)}</div>`:'');
+  s.items.forEach((it,i)=>h+=row(it,i>=5?'more':'',V,c.cat+(s.sub?' › '+s.sub:'')));
+  if(s.items.length>5)h+=`<button class="mt">…more (${s.items.length-5})</button>`;
+  h+=`</div>`;}
+ h+=`</div></section>`;}
+return h}
+let VIEWS=Array.isArray(DATA)?[['all','',DATA]]:DATA.views;
+let html='';
+VIEWS.forEach((v,i)=>html+=`<div class="view" data-v="${v[0]}" ${i?'hidden':''}>${renderCats(v[2],v[0])}</div>`);
+document.getElementById('m').innerHTML=html;
+
+document.querySelectorAll('.ch').forEach(e=>{e.dataset.bound='1';e.addEventListener('click',ev=>{if(ev.target.closest('.v'))return;e.parentElement.classList.toggle('closed')})});
+document.querySelectorAll('.mt').forEach(b=>{b.dataset.bound='1';b.addEventListener('click',()=>{const s=b.parentElement;s.classList.toggle('open');b.textContent=s.classList.contains('open')?'less':`…more (${s.querySelectorAll('.more').length})`})});
+const key=(l,i)=>`fb:${FEED}:${DATE}:${l}:${i}`;
+const LK='likes:v1',UK='likes:unliked',lget=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return {}}},lset=(k,o)=>localStorage.setItem(k,JSON.stringify(o));
+function likeSync(v,on){if(v.dataset.level!=='story')return;const L=lget(LK),U=lget(UK),d=v.dataset,id=d.id;
+ if(on){if(!L[id])L[id]={id,title:d.title,url:d.url,img:d.img,desc:d.desc,source:d.src,date:DATE,dt:d.dt,feed:FEED,feedname:FEEDNAME,cat:d.cat,ts:Date.now()};delete U[id]}
+ else{delete L[id];U[id]=Date.now()}
+ lset(LK,L);lset(UK,U)}
+document.querySelectorAll('.v').forEach(v=>{if(v.dataset.bound)return;v.dataset.bound='1';const {level,id,title}=v.dataset;const st=localStorage.getItem(key(level,id));
+ if(st)v.querySelectorAll(`[data-d="${st}"]`).forEach(b=>b.classList.add('on'));
+ if(st==='up'&&level==='story'&&!lget(LK)[id])likeSync(v,true);
+ v.querySelectorAll('button').forEach(b=>b.addEventListener('click',async ev=>{ev.stopPropagation();
+  const was=b.classList.contains('on');const vote=was?'clear':b.dataset.d;
+  document.querySelectorAll(`.v[data-level="${level}"][data-id="${id}"]`).forEach(w=>w.querySelectorAll('button').forEach(x=>x.classList.toggle('on',!was&&x.dataset.d===vote)));
+  was?localStorage.removeItem(key(level,id)):localStorage.setItem(key(level,id),vote);
+  if(level==='story')likeSync(v,vote==='up');
+  try{await fetch('feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({feed:FEED,date:DATE,level,id,title,vote})})}catch(e){}
+ }))});
+const icon={up:'👍',neutral:'●',down:'👎'};
+document.getElementById('send').addEventListener('click',()=>{const lines=[],seen=new Set();
+ document.querySelectorAll('.v').forEach(v=>{const k=key(v.dataset.level,v.dataset.id);if(seen.has(k))return;seen.add(k);const s=localStorage.getItem(k);if(s)lines.push(`${icon[s]} ${s} | ${v.dataset.level} ${v.dataset.id}: ${v.dataset.title}`)});
+ if(!lines.length){alert('No votes yet.');return}
+ const body=`feed: ${FEEDNAME}\ndate: ${DATE}\n\n`+lines.join('\n');
+ if(!REPO||REPO.startsWith('__')){navigator.clipboard&&navigator.clipboard.writeText(body);alert('Feedback copied to clipboard:\n\n'+body);return}
+ window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent((FEED==='news'?'Global News':FEED==='papers'?'Research Papers':'SciTech')+' feedback '+DATE)}&body=${encodeURIComponent(body)}`,'_blank');});
+
+/* ---- two-level pinned nav ---- */
+const defaultCut=VIEWS[0][0];
+let cut=defaultCut,sec='',sub='';
+let lastSpy='';
+const cats=()=>(VIEWS.find(v=>v[0]===cut)||VIEWS[0])[2];
+const catBySlug=s=>cats().find(c=>slug(c.cat)===s);
+const namedSubs=c=>(c?c.subs:[]).filter(s=>s.sub&&s.items.length);
+const UNFOLD='(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4)';
+function setPinH(){const unfolded=window.matchMedia(UNFOLD).matches;const el=document.getElementById(unfolded?'pin':'stick')||document.getElementById('pin');if(!el)return;const h=Math.round((el.getBoundingClientRect().height||el.offsetHeight||0));document.documentElement.style.setProperty('--pin-h',h+'px')}
+if(window.ResizeObserver){const _pinRO=new ResizeObserver(()=>setPinH());const _p=document.getElementById('pin'),_s=document.getElementById('stick');if(_p)_pinRO.observe(_p);if(_s)_pinRO.observe(_s)}
+function parseHash(){
+  const h=location.hash.slice(1);
+  if(!h)return {cut:null,sec:'',sub:'',el:'',read:''};
+  if(/^(cut|sec|sub|view|read)=/.test(h)){const p=new URLSearchParams(h);return {cut:p.get('cut')||p.get('view')||null,sec:p.get('sec')||'',sub:p.get('sub')||'',el:'',read:p.get('read')||''}}
+  return {cut:null,sec:'',sub:'',el:h,read:''};
+}
+function writeHash(push){
+  const p=new URLSearchParams();
+  if(cut!==defaultCut)p.set('cut',cut);
+  if(sec)p.set('sec',sec);
+  if(sub)p.set('sub',sub);
+  const next=p.toString()?('#'+p.toString()):(location.pathname+location.search);
+  const cur=location.hash|| (location.pathname+location.search);
+  if(cur===next)return;
+  (push?history.pushState:history.replaceState).call(history,null,'',next);
+}
+function revealRow(el){if(!el)return;if(el.classList.contains('more')){const s=el.closest('.sub');if(s){s.classList.add('open');const b=s.querySelector('.mt');if(b)b.textContent='less'}}}
+function scrollToId(id,smooth){const el=document.getElementById(id);if(!el)return false;revealRow(el);el.scrollIntoView({block:'start',behavior:smooth?'smooth':'auto'});return true}
+function inSubMode(){return !!(sec&&namedSubs(catBySlug(sec)).length)}
+function renderNav(){
+  const cutslot=document.getElementById('cutslot');
+  if(VIEWS.length>1){
+    cutslot.hidden=false;
+    cutslot.innerHTML=VIEWS.map(v=>`<button type="button" data-cut="${esc(v[0])}" class="${v[0]===cut?'on':''}">${esc(v[1])}</button>`).join('');
+    cutslot.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.cut===cut)return;cut=b.dataset.cut;sec='';sub='';apply(true,true);scrollTo(0,0)});
+  }else cutslot.hidden=true;
+  const crumb=document.getElementById('crumb');
+  const parts=[`<a href="../">Morning Briefing</a>`];
+  parts.push(sec?`<a href="#" data-back="feed">${esc(FEEDNAME)}</a>`:`<span class="here">${esc(FEEDNAME)}</span>`);
+  if(sec){const c=catBySlug(sec);parts.push(`<span class="here">${esc(c?c.cat:sec)}</span>`)}
+  crumb.innerHTML=parts.join('<span class="sep"> › </span>');
+  crumb.hidden=!sec;
+  const back=crumb.querySelector('[data-back=feed]');
+  if(back)back.onclick=e=>{e.preventDefault();sec='';sub='';apply(true,true);scrollTo(0,0)};
+  const secs=document.getElementById('secs');
+  const mode=inSubMode()?'sub':'sec';
+  const tabs=mode==='sub'
+    ?[{id:'',name:'All'},...namedSubs(catBySlug(sec)).map(s=>({id:slug(s.sub),name:s.sub}))]
+    :[{id:'',name:'All'},...cats().map(x=>({id:slug(x.cat),name:label(x.cat)}))];
+  const cur=mode==='sub'?sub:sec;
+  secs.innerHTML=tabs.map(t=>`<button type="button" data-mode="${mode}" data-id="${esc(t.id)}" class="${t.id===cur?'on':''}">${esc(t.name)}</button>`).join('');
+  secs.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    const id=b.dataset.id;
+    if(mode==='sub'){
+      sub=id;writeHash(true);renderNav();
+      id?scrollToId(cut+'-'+sec+'-'+id,true):document.querySelector(`.view[data-v="${cut}"] section:not([hidden])`)?.scrollIntoView({block:'start',behavior:'smooth'});
+    }else{
+      sec=id;sub='';apply(true,true);scrollTo(0,0);
+    }
+  });
+  lastSpy=cur;
+  setPinH();
+  requestAnimationFrame(scrollActiveTab);
+}
+function scrollActiveTab(){
+  const el=document.querySelector('#secs .on')||document.querySelector('#secs .spy');
+  if(el)el.scrollIntoView({inline:'center',block:'nearest'});
+}
+function apply(doHash,push){
+  document.querySelectorAll('.view').forEach(v=>v.hidden=v.dataset.v!==cut);
+  const root=document.querySelector(`.view[data-v="${cut}"]`);
+  if(root)root.querySelectorAll(':scope > section').forEach(s=>{
+    const cid=s.id.slice(cut.length+1);
+    const on=!sec||cid===sec;
+    s.hidden=!on;
+    if(on)s.classList.remove('closed');
+  });
+  try{localStorage.setItem('view:'+FEED,cut)}catch(e){}
+  renderNav();
+  if(doHash!==false)writeHash(!!push);
+  setPinH();
+}
+function applyFromHash(){
+  const st=parseHash();
+  if(st.cut&&VIEWS.some(v=>v[0]===st.cut))cut=st.cut;
+  else{try{const pv=localStorage.getItem('view:'+FEED);if(pv&&VIEWS.some(v=>v[0]===pv))cut=pv}catch(e){}}
+  sec=st.sec&&catBySlug(st.sec)?st.sec:'';
+  sub=sec&&st.sub&&namedSubs(catBySlug(sec)).some(s=>slug(s.sub)===st.sub)?st.sub:'';
+  apply(false);
+  if(st.read){openReader(st.read,false);return}
+  if(document.body.classList.contains('reading'))closeReader(true);
+  if(st.el)requestAnimationFrame(()=>scrollToId(st.el,false));
+  else if(sub)requestAnimationFrame(()=>scrollToId(cut+'-'+sec+'-'+sub,false));
+}
+document.querySelectorAll('.top a').forEach(a=>a.addEventListener('click',e=>{
+  const href=a.getAttribute('href')||'';
+  if(/read=/.test(href))return;
+  const id=href.slice(1);const el=document.getElementById(id);if(!el)return;
+  e.preventDefault();
+  const section=el.closest('section');
+  if(sec&&section&&section.hidden){sec='';sub='';apply(true,true)}
+  scrollToId(id,true);
+}));
+function spy(){
+  if(sec&&!inSubMode())return;
+  const mode=inSubMode()?'sub':'sec';
+  const pinH=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pin-h'))||0;
+  const y=pinH+20;
+  let nodes;
+  if(mode==='sec'){
+    const root=document.querySelector(`.view[data-v="${cut}"]`);if(!root)return;
+    nodes=[...root.querySelectorAll(':scope > section')].filter(s=>!s.hidden).map(s=>({id:s.id.slice(cut.length+1),el:s}));
+  }else{
+    nodes=namedSubs(catBySlug(sec)).map(s=>({id:slug(s.sub),el:document.getElementById(cut+'-'+sec+'-'+slug(s.sub))}));
+  }
+  let active='';
+  for(const n of nodes){if(!n.el)continue;if(n.el.getBoundingClientRect().top<=y)active=n.id}
+  document.querySelectorAll('#secs button').forEach(b=>{
+    if(b.dataset.mode!==mode)return;
+    b.classList.toggle('on',b.dataset.id===active);
+  });
+  if(active!==lastSpy){lastSpy=active;scrollActiveTab()}
+}
+const pin=document.getElementById('pin');
+const onScroll=()=>{if(pin)pin.classList.toggle('scrolled',scrollY>16);setPinH();spy()};
+addEventListener('scroll',onScroll,{passive:true});
+addEventListener('resize',()=>{setPinH();scrollActiveTab()});
+addEventListener('hashchange',applyFromHash);
+addEventListener('popstate',applyFromHash);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{setPinH();spy()});
+
+/* ---- intraday refresh ---- */
+function fmtHM(iso){if(!iso)return '';try{const d=new Date(iso);return d.toLocaleTimeString('en-CA',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'America/Toronto'})}catch(e){return ''}}
+function setUpdated(iso){const el=document.getElementById('updated');if(!el||!iso)return;el.textContent='Updated '+fmtHM(iso);el.hidden=false;el.dateTime=iso}
+function toast(msg){let el=document.getElementById('toast');if(!el){el=document.createElement('div');el.id='toast';document.body.appendChild(el)}el.textContent=msg;el.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.remove('show'),2800)}
+function allStoryIds(){const s=new Set();(function walk(x){if(Array.isArray(x)&&typeof x[4]==='string'&&x[4].startsWith('http')&&x[7])s.add(x[7]);else if(Array.isArray(x))x.forEach(walk);else if(x&&typeof x==='object')Object.values(x).forEach(walk)})(typeof DATA!=='undefined'?DATA:[]);return s}
+function bindVotes(root){(root||document).querySelectorAll('.v').forEach(v=>{if(v.dataset.bound)return;v.dataset.bound='1';
+  const {level,id,title}=v.dataset;const st=localStorage.getItem(key(level,id));
+  if(st)v.querySelectorAll(`[data-d="${st}"]`).forEach(b=>b.classList.add('on'));
+  if(st==='up'&&level==='story'&&!lget(LK)[id])likeSync(v,true);
+  v.querySelectorAll('button').forEach(b=>b.addEventListener('click',async ev=>{ev.stopPropagation();
+    const was=b.classList.contains('on');const vote=was?'clear':b.dataset.d;
+    document.querySelectorAll(`.v[data-level="${level}"][data-id="${id}"]`).forEach(w=>w.querySelectorAll('button').forEach(x=>x.classList.toggle('on',!was&&x.dataset.d===vote)));
+    was?localStorage.removeItem(key(level,id)):localStorage.setItem(key(level,id),vote);
+    if(level==='story')likeSync(v,vote==='up');
+    try{await fetch('feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({feed:FEED,date:DATE,level,id,title,vote})})}catch(e){}
+  }));
+});}
+function appendItem(story){
+  const item=[story.n||0,story.title,story.desc||'',story.src||'',story.url,story.dt||'',story.img||'',story.id,story.added_at||'',true];
+  if(item[7])STORY[item[7]]=item;
+  const catName=story.cat||story.region||'';
+  const subName=story.sub||'';
+  const topicName=story.topic||'';
+  function into(list,cName,sName){
+    if(!Array.isArray(list))return false;
+    let c=list.find(x=>x.cat===cName);
+    if(!c){c={cat:cName,subs:[]};list.push(c)}
+    let s=c.subs.find(z=> (z.sub||'')===(sName||''));
+    if(!s){s={sub:sName||'',items:[]};c.subs.push(s)}
+    if(s.items.some(it=>it[7]===item[7]))return false;
+    // next display number
+    const maxN=Math.max(0,...(function collect(o,a){if(Array.isArray(o)&&typeof o[7]==='string')a.push(+o[0]||0);else if(Array.isArray(o))o.forEach(x=>collect(x,a));else if(o&&typeof o==='object')Object.values(o).forEach(x=>collect(x,a));return a})(DATA,[]));
+    item[0]=maxN+1;
+    s.items.push(item);
+    return {c,s,item};
+  }
+  const views=Array.isArray(DATA)?[['all','',DATA]]:DATA.views;
+  const placed=[];
+  if(!Array.isArray(DATA)){
+    const rv=views.find(v=>v[0]==='region'); if(rv) placed.push(['region',into(rv[2],story.region||catName,'')]);
+    const tv=views.find(v=>v[0]==='topic'); if(tv) placed.push(['topic',into(tv[2],topicName||catName,'')]);
+  }else{
+    placed.push(['all',into(DATA,catName,subName)]);
+  }
+  // paint into any already-rendered matching sub
+  placed.forEach(([V,info])=>{
+    if(!info)return;
+    const {c,s,item}=info;
+    const root=document.querySelector(`.view[data-v="${V}"]`)||document.querySelector('.view');
+    if(!root)return;
+    const sec=root.querySelector(`:scope > section[id="${CSS.escape(V+'-'+slug(c.cat))}"]`);
+    if(!sec){ // new section — rebuild this view
+      const view=VIEWS.find(v=>v[0]===V); if(!view)return;
+      const wrap=document.querySelector(`.view[data-v="${V}"]`);
+      if(wrap){wrap.innerHTML=renderCats(view[2],V);bindCh(wrap);bindVotes(wrap)}
+      return;
+    }
+    const body=sec.querySelector('.body');
+    let subEl=[...sec.querySelectorAll('.sub')].find(el=>{
+      if(!s.sub)return !el.querySelector('.sh');
+      return el.id===`${V}-${slug(c.cat)}-${slug(s.sub)}`;
+    });
+    if(!subEl){
+      subEl=document.createElement('div'); subEl.className='sub';
+      if(s.sub)subEl.id=`${V}-${slug(c.cat)}-${slug(s.sub)}`;
+      subEl.innerHTML=(s.sub?`<div class="sh"><span class="t">${esc(s.sub)}</span>${votes('subcategory',slug(c.cat)+'/'+slug(s.sub),c.cat+' › '+s.sub)}</div>`:'');
+      body.appendChild(subEl);
+    }
+    const html=row(item,s.items.length>5?'more fresh':'fresh',V,c.cat+(s.sub?' › '+s.sub:''));
+    const mt=subEl.querySelector('.mt');
+    if(mt){mt.insertAdjacentHTML('beforebegin',html);const extra=subEl.querySelectorAll('.more').length;mt.textContent=subEl.classList.contains('open')?'less':`…more (${extra})`}
+    else{
+      subEl.insertAdjacentHTML('beforeend',html);
+      if(s.items.length>5){const b=document.createElement('button');b.className='mt';b.textContent=`…more (${s.items.length-5})`;b.addEventListener('click',()=>{subEl.classList.toggle('open');b.textContent=subEl.classList.contains('open')?'less':`…more (${subEl.querySelectorAll('.more').length})`});subEl.appendChild(b)}
+    }
+    bindVotes(subEl);
+  });
+}
+function bindCh(root){(root||document).querySelectorAll('.ch').forEach(e=>{if(e.dataset.bound)return;e.dataset.bound='1';e.addEventListener('click',ev=>{if(ev.target.closest('.v'))return;e.parentElement.classList.toggle('closed')})});
+ (root||document).querySelectorAll('.mt').forEach(b=>{if(b.dataset.bound)return;b.dataset.bound='1';b.addEventListener('click',()=>{const s=b.parentElement;s.classList.toggle('open');b.textContent=s.classList.contains('open')?'less':`…more (${s.querySelectorAll('.more').length})`})})}
+let refreshing=false;
+async function refreshNews(opts){const quiet=opts&&opts.quiet;if(refreshing)return;refreshing=true;
+  const btn=document.getElementById('refresh'), bar=document.getElementById('refresh-bar');
+  if(btn)btn.classList.add('busy'); if(bar){bar.hidden=false;bar.classList.add('on')}
+  try{
+    const j=await fetch('latest.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
+    if(j.date&&j.date>DATE){toast('New edition available');location.reload();return}
+    const have=allStoryIds();
+    const fresh=(j.stories||[]).filter(s=>s&&s.id&&!have.has(s.id));
+    fresh.forEach(appendItem);
+    if(fresh.length){renderNav();setPinH()}
+    setUpdated(j.updated_at);
+    if(!quiet||fresh.length)toast(fresh.length?(fresh.length+' new '+(fresh.length===1?'story':'stories')):('Up to date · updated '+fmtHM(j.updated_at)));
+  }catch(e){if(!quiet)toast('Could not refresh')}
+  finally{refreshing=false;if(btn)btn.classList.remove('busy');if(bar){bar.classList.remove('on');bar.hidden=true}}
+}
+const _rb=document.getElementById('refresh'); if(_rb)_rb.addEventListener('click',()=>refreshNews());
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refreshNews({quiet:true})});
+// pull-to-refresh (standalone PWA has no Safari reload)
+let ptrY=0, ptring=false;
+addEventListener('touchstart',e=>{if(scrollY>2||refreshing)return;const t=e.target;if(t&&t.closest&&t.closest('#pin,#stick,#refresh'))return;ptrY=e.touches[0].clientY;ptring=true},{passive:true});
+addEventListener('touchmove',e=>{if(!ptring)return;const dy=e.touches[0].clientY-ptrY;if(dy>72&&scrollY<2){ptring=false;refreshNews()}},{passive:true});
+addEventListener('touchend',()=>{ptring=false},{passive:true});
+bindCh();
+bindVotes(document);
+// ----- in-app reader -----
+const STORY={};
+(function indexStories(){
+  const views=Array.isArray(DATA)?[['all','',DATA]]:DATA.views;
+  for(const v of views)for(const c of (v[2]||[]))for(const s of (c.subs||[]))for(const it of (s.items||[]))if(it&&it[7])STORY[it[7]]=it;
+})();
+let readerPushed=false, listScroll=0, readerId='';
+function readerHash(id){
+  const h=location.hash.slice(1);
+  if(h&&/^(cut|sec|sub|view|read)=/.test(h)){const p=new URLSearchParams(h);p.set('read',id);return '#'+p.toString()}
+  return '#read='+encodeURIComponent(id);
+}
+function stripReadHash(){
+  const st=parseHash();
+  if(!st.read)return location.pathname+location.search+(location.hash||'');
+  const h=location.hash.slice(1);
+  if(/^(cut|sec|sub|view|read)=/.test(h)){const p=new URLSearchParams(h);p.delete('read');const q=p.toString();return q?('#'+q):(location.pathname+location.search)}
+  return location.pathname+location.search;
+}
+function closeReader(fromPop){
+  if(!document.body.classList.contains('reading')&&!readerId)return;
+  if(!fromPop && readerPushed){history.back();return}
+  document.body.classList.remove('reading');
+  const panel=document.getElementById('reader'); if(panel)panel.hidden=true;
+  readerId=''; readerPushed=false;
+  requestAnimationFrame(()=>{scrollTo(0,listScroll||0)});
+}
+function renderReader(rec, item){
+  const title=rec.title||(item&&item[1])||'';
+  const src=rec.source||(item&&item[3])||'';
+  const url=rec.url||(item&&item[4])||'#';
+  const by=rec.byline||'';
+  const date=rec.date||(item&&item[5])||'';
+  const sum=rec.summary||(item&&item[2])||'';
+  const img=rec.image||(rec.thumb?('../img/'+rec.thumb):'')||(item&&item[6]?('../img/'+item[6]):'');
+  const id=rec.id||(item&&item[7])||'';
+  document.getElementById('rsrc').textContent=src;
+  const orig=document.getElementById('rorig'); orig.href=url; orig.hidden=!url||url==='#';
+  document.getElementById('rvotes').innerHTML=votes('story',id,title,` data-url="${esc(url)}"`);
+  bindVotes(document.getElementById('rvotes'));
+  let body='';
+  if(title)body+=`<h1>${esc(title)}</h1>`;
+  if(by||date)body+=`<p class="rby">${by?esc(by):''}${by&&date?' · ':''}${date?`<span class="rdate">${esc(date)}</span>`:''}</p>`;
+  if(img)body+=`<img class="rhero" src="${esc(img)}" alt="">`;
+  if(rec.status==='full'&&rec.html){
+    body+=`<div class="rhtml">${rec.html}</div>`;
+  }else{
+    const why=rec.reason==='paywall'?'This article looks paywalled or limited at the source.':
+              rec.reason==='blocked'?'The publisher blocked a full-text copy.':
+              'A full-text version was not available.';
+    body+=`<div class="rnote">${why} <a href="${esc(url)}" target="_blank" rel="noopener">Open the original at ${esc(src||'the source')}</a>.</div>`;
+    if(sum)body+=`<p class="rsum">${esc(sum)}</p>`;
+  }
+  const box=document.getElementById('rbody');
+  box.classList.remove('loading');
+  box.innerHTML=body;
+}
+async function openReader(id,push){
+  if(!id)return;
+  if(document.body.classList.contains('reading')&&readerId===id&&!push)return;
+  if(!document.body.classList.contains('reading'))listScroll=scrollY;
+  readerId=id;
+  document.body.classList.add('reading');
+  const panel=document.getElementById('reader'); if(panel)panel.hidden=false;
+  const box=document.getElementById('rbody');
+  box.classList.add('loading'); box.innerHTML='<div class="rspinner" role="status" aria-label="Loading article"></div>';
+  document.getElementById('rsrc').textContent='';
+  document.getElementById('rvotes').innerHTML='';
+  const item=STORY[id];
+  if(item){
+    document.getElementById('rsrc').textContent=item[3]||'';
+    const orig=document.getElementById('rorig'); orig.href=item[4]||'#'; orig.hidden=!item[4];
+    document.getElementById('rvotes').innerHTML=votes('story',id,item[1]||'',` data-url="${esc(item[4]||'')}"`);
+    bindVotes(document.getElementById('rvotes'));
+  }
+  if(push){readerPushed=true;history.pushState({read:id},'',readerHash(id))}
+  else readerPushed=false;
+  try{
+    const rec=await fetch('../articles/'+DATE+'/'+id+'.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
+    if(readerId!==id)return;
+    renderReader(rec,item);
+  }catch(e){
+    if(readerId!==id)return;
+    renderReader({id,status:'fallback',reason:'blocked',title:item?item[1]:'',source:item?item[3]:'',url:item?item[4]:'',summary:item?item[2]:'',date:item?item[5]:'',html:'',thumb:item?item[6]:''},item);
+  }
+  const scrollBox=document.getElementById('rbody');
+  if(scrollBox)scrollBox.scrollTop=0;
+  if(!window.matchMedia('(min-width:600px) and (min-height:520px) and (min-aspect-ratio:3/4)').matches)scrollTo(0,0);
+}
+document.getElementById('rback').addEventListener('click',()=>closeReader(false));
+function storyIdFromEvent(e){
+  if(e.target.closest('.v,.mt,.ch,.unl,#rback,#rorig,.rorig'))return '';
+  const a=e.target.closest('a.rlink');
+  const row=e.target.closest('.row');
+  if(a){
+    const href=a.getAttribute('href')||'';
+    const m=/read=([^&]+)/.exec(href);
+    if(m)return decodeURIComponent(m[1]);
+  }
+  if(row)return row.getAttribute('data-id')||((row.id||'').split('-s')[1]||'');
+  return '';
+}
+function onStoryActivate(e){
+  const id=storyIdFromEvent(e); if(!id)return;
+  e.preventDefault();
+  if(e.stopPropagation)e.stopPropagation();
+  openReader(id,true);
+}
+const _main=document.getElementById('m');
+_main.addEventListener('click',onStoryActivate);
+
+applyFromHash();
+onScroll();
+</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/morning-briefing/sw.js?v=20261226-2317',{scope:'/morning-briefing/'}).then(function(r){r.update();if(r.waiting)r.waiting.postMessage('skipWaiting')}).catch(function(){});navigator.serviceWorker.addEventListener('controllerchange',function(){if(sessionStorage.getItem('sw-rel')===BUILD)return;sessionStorage.setItem('sw-rel',BUILD);location.reload()});}</script></body></html>
