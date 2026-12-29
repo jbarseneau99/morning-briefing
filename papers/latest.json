@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_at": "2026-12-29T05:35:24-05:00",
+ "updated_at": "2026-12-29T07:20:44-0500",
  "built_at": "2026-12-29T05:35:24-05:00",
  "stories": [
   {
@@ -453,6 +453,38 @@
   },
   {
    "n": 29,
+   "title": "Resummed Power Corrections in Deeply Virtual Compton Scattering with Nuclei",
+   "desc": "In this paper, we develop a theoretical framework for exploring the spatial partonic structure of nuclei in Deeply Virtual Compton Scattering (DVCS). We demonstrate that nuclear-enhanced power corrections enter through field-strength insertions and resum these",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45394",
+   "dt": "Dec 28",
+   "img": "",
+   "id": "u2964d8e849",
+   "added_at": "2026-12-29T07:20:44-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 30,
+   "title": "Radiation reaction in locally-constant, locally-monochromatic, locally-local and locally-general fields",
+   "desc": "We study quantum radiation reaction experienced by high-energy electrons passing through a pulsed plane wave background field $F_{μν}(t+z)$. Most existing methods are based on a locally-constant-field (LCF) approximation, where the plane wave is approximated a",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45324",
+   "dt": "Dec 28",
+   "img": "",
+   "id": "u12577e0f86",
+   "added_at": "2026-12-29T07:20:44-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 31,
    "title": "Decoding high-rate quantum LDPC codes by Pauli-frame adjudication",
    "desc": "Here we introduce Pauli-frame adjudication, a general spacetime scheme for boosting decoding accuracy under circuit-level noise.",
    "src": "arXiv",
@@ -468,7 +500,7 @@
    "topic": ""
   },
   {
-   "n": 30,
+   "n": 32,
    "title": "Classical shadows from untrusted devices",
    "desc": "The paper examines whether classical-shadow measurements can be trusted when they come from untrusted quantum devices.",
    "src": "arXiv",
@@ -484,7 +516,7 @@
    "topic": ""
   },
   {
-   "n": 31,
+   "n": 33,
    "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
    "desc": "The authors construct higher-dimensional quantum error-correcting codes from graph states.",
    "src": "arXiv",
@@ -500,7 +532,7 @@
    "topic": ""
   },
   {
-   "n": 32,
+   "n": 34,
    "title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
    "desc": "We show how kinetic transport emerges naturally in a superconducting qubit, with the hardware itself supplying the required dissipation.",
    "src": "arXiv",
@@ -516,7 +548,7 @@
    "topic": ""
   },
   {
-   "n": 33,
+   "n": 35,
    "title": "Arbitrated quantum digital signature based on a secret sharing protocol",
    "desc": "In this work we propose a new quantum digital signature protocol based on the quantum secret sharing protocol and Grover's search.",
    "src": "arXiv",
@@ -532,7 +564,7 @@
    "topic": ""
   },
   {
-   "n": 34,
+   "n": 36,
    "title": "Quantum thermometry, geometric quantum speed limits, and nonlinear qubits",
    "desc": "We investigate the interplay between thermometric precision and geometric quantum speed limits (QSLs) in single-qubit and two-qubit systems governed by Gross-Pitaevskii-type nonlinear dynamics.",
    "src": "arXiv",
@@ -548,7 +580,7 @@
    "topic": ""
   },
   {
-   "n": 35,
+   "n": 37,
    "title": "Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning",
    "desc": "The paper establishes memory requirements for fast parity learning, including for quantum learners.",
    "src": "arXiv",
@@ -564,7 +596,7 @@
    "topic": ""
   },
   {
-   "n": 36,
+   "n": 38,
    "title": "MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware",
    "desc": "We present MonSobel, a quantum-assisted approach to edge detection that implements the Sobel operator with angle-encoded quantum circuits.",
    "src": "arXiv",
@@ -580,7 +612,7 @@
    "topic": ""
   },
   {
-   "n": 37,
+   "n": 39,
    "title": "Every pair of non-classical systems is entangleable: Barker's conjecture in infinite dimensions",
    "desc": "We show that, within the framework of general probabilistic theories, any pair of non-classical systems admits entanglement, even in infinite dimensions.",
    "src": "arXiv",
@@ -596,7 +628,7 @@
    "topic": ""
   },
   {
-   "n": 38,
+   "n": 40,
    "title": "Partial Accessibility and Nonlocal Magic in Long-Range Spin Systems",
    "desc": "The study examines how properties of small parts of a quantum system reflect the behavior of long-range interacting spin systems.",
    "src": "arXiv",
@@ -612,7 +644,7 @@
    "topic": ""
   },
   {
-   "n": 39,
+   "n": 41,
    "title": "Multiscale First-Principles Framework for Superconductivity at Finite Temperature",
    "desc": "The authors develop a multiscale framework for calculating superconductivity from first principles at finite temperature.",
    "src": "arXiv",
@@ -628,7 +660,7 @@
    "topic": ""
   },
   {
-   "n": 40,
+   "n": 42,
    "title": "Orbital-selective Scanning Tunneling Spectroscopy of Bilayer Nickelate Superconductors",
    "desc": "The paper investigates orbital-dependent superconducting gaps in bilayer nickelate films using scanning tunneling spectroscopy.",
    "src": "arXiv",
@@ -644,7 +676,7 @@
    "topic": ""
   },
   {
-   "n": 41,
+   "n": 43,
    "title": "Resolving ferroelectric domains in epitaxial hafnia",
    "desc": "The researchers resolve the original ferroelectric domain structure of epitaxial hafnium oxide thin films.",
    "src": "arXiv",
@@ -660,7 +692,7 @@
    "topic": ""
   },
   {
-   "n": 42,
+   "n": 44,
    "title": "Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent",
    "desc": "An AI agent wrote a fast GPU code for hybrid density functional theory calculations on metal-containing devices.",
    "src": "arXiv",
@@ -676,7 +708,7 @@
    "topic": ""
   },
   {
-   "n": 43,
+   "n": 45,
    "title": "Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator",
    "desc": "FERNO is a machine-learning model that predicts electron density in the presence of external fields.",
    "src": "arXiv",
@@ -692,7 +724,7 @@
    "topic": ""
   },
   {
-   "n": 44,
+   "n": 46,
    "title": "Phonon-enhanced dynamic electro-optic response in ferroelectric membranes",
    "desc": "The authors develop an analytical model of the electro-optic response and dielectric losses of ferroelectric membranes.",
    "src": "arXiv",
@@ -708,7 +740,7 @@
    "topic": ""
   },
   {
-   "n": 45,
+   "n": 47,
    "title": "Why Do Diffusion Language Models Reuse Occupied Positions? Controlled Interventions on Crystal Generation",
    "desc": "Controlled experiments investigate why diffusion language models reuse occupied positions when generating crystal structures.",
    "src": "arXiv",
@@ -724,7 +756,7 @@
    "topic": ""
   },
   {
-   "n": 46,
+   "n": 48,
    "title": "Deep neural network and perturbational-PSO for fast and rigorous training of an on-chip diffractive XOR logic gate",
    "desc": "The authors combine neural-network training and particle swarm optimization to train an on-chip diffractive optical logic gate.",
    "src": "arXiv",
@@ -740,7 +772,7 @@
    "topic": ""
   },
   {
-   "n": 47,
+   "n": 49,
    "title": "Topology and Curvature in Carbon Lattices: From Two-Dimensional Allotropes to Nanotubes",
    "desc": "The paper reviews topology and curvature in carbon lattices, from two-dimensional structures to nanotubes.",
    "src": "arXiv",
@@ -756,7 +788,23 @@
    "topic": ""
   },
   {
-   "n": 48,
+   "n": 50,
+   "title": "Engineering rank and conditioning in programmable photonic spectrometers",
+   "desc": "Increasing the number of measurement configurations in a programmable photonic spectrometer does not necessarily increase the number of independently recoverable spectral channels or improve reconstruction stability. Here, we introduce an analytical framework ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45382",
+   "dt": "Dec 28",
+   "img": "",
+   "id": "u59251ddb28",
+   "added_at": "2026-12-29T07:20:44-0500",
+   "new": true,
+   "cat": "Semiconductors & Materials",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 51,
    "title": "Collaborative Human-Robot Manipulation for Composite Layup Applications",
    "desc": "Simulation and physical experiments demonstrate successful collaborative layup on a curved mandrel surface with limited wrinkles while reducing the need for additional manual sheet support.",
    "src": "arXiv",
@@ -772,7 +820,7 @@
    "topic": ""
   },
   {
-   "n": 49,
+   "n": 52,
    "title": "Feedback Controller Design for Camera-Guided Precision Insertion Task for an Industrial Robot Arm for Robust Performance",
    "desc": "A camera-feedback controller corrects calibration drift in an industrial robot performing precision insertion.",
    "src": "arXiv",
@@ -788,7 +836,7 @@
    "topic": ""
   },
   {
-   "n": 50,
+   "n": 53,
    "title": "Adhesion-Guided Coordination Growth and High-Resolution Patterning of Wafer-Scale Conductive Metal-Organic Framework Films",
    "desc": "Here, we report a mussel-inspired, adhesion-guided coordination growth strategy of wafer-scale continuous MOF films.",
    "src": "arXiv",
@@ -804,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 51,
+   "n": 54,
    "title": "Inverse Identification of the Deborah Number in Non-Isothermal Rolie-Poly Melt Spinning Using Physics-informed neural networks",
    "desc": "A physics-informed neural network estimates polymer manufacturing parameters from measurements taken during melt spinning.",
    "src": "arXiv",
@@ -820,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 55,
    "title": "Residual-Stress Shielding in Brittle Fracture: A Configurational Phase-Field Framework with Diffuse Virtual Crack Extension",
    "desc": "The paper models how residual manufacturing stresses can shield brittle materials from fracture.",
    "src": "arXiv",
@@ -836,7 +884,71 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 56,
+   "title": "Wink: An Open-Source Reconfigurable Modular Wearable Platform for Multisite Health Monitoring",
+   "desc": "Wearable healthcare systems are emerging as promising tools for the future of healthcare, enabling the monitoring of health parameters beyond episodic measurements in healthcare facilities. However, available solutions for customers and researchers face severa",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.44804",
+   "dt": "Dec 28",
+   "img": "",
+   "id": "udced46b0f9",
+   "added_at": "2026-12-29T07:20:44-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 57,
+   "title": "Which observables reveal implementation errors in computational solid mechanics? Five reference problems and a fault-injection study",
+   "desc": "Code verification often rests on agreement of one final quantity with a reference. We ask which observables reveal implementation errors in history-dependent solid mechanics by applying competing checks to deliberately perturbed solvers. Five reference problem",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.43995",
+   "dt": "Dec 27",
+   "img": "",
+   "id": "ufbd01f36d6",
+   "added_at": "2026-12-29T07:20:44-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 58,
+   "title": "Rapid Prediction of Stiffness, Strength, and Failure Modes for Stretch-Dominated Mechanical Metamaterials",
+   "desc": "Mechanical metamaterials based on lattice architectures offer excellent stiffness-to-weight and strength-to-weight performance, but predicting their mechanical response using conventional solid-element finite element analysis (FEA) can be computationally expen",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.43677",
+   "dt": "Dec 27",
+   "img": "",
+   "id": "u4654ad64af",
+   "added_at": "2026-12-29T07:20:44-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 59,
+   "title": "Quantitative Kinetics of Six Simultaneous Plastic Strain-Induced Phase Transformations between Ge-I, II, and III under High Pressures",
+   "desc": "Surprising results were obtained for plastic strain-induced PTs in Ge under compression and torsion of Ge-I at 1 RPH in a Rotational Diamond Anvil Cell. Ge-II appeared at applied pressure of 1.5 GPa, instead of 10.6 GPa under hydrostatic loading. Pressure in G",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.43220",
+   "dt": "Dec 26",
+   "img": "",
+   "id": "ub00fa7fb2f",
+   "added_at": "2026-12-29T07:20:44-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 60,
    "title": "CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures",
    "desc": "We develop CryoEmu to model a broader range of conformations directly from particle images, without first reconstructing a density map for each state.",
    "src": "arXiv",
@@ -852,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 61,
    "title": "Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design",
    "desc": "Sequence-based foundation models represent and generate full-length single-domain antibodies without a predefined antibody framework.",
    "src": "arXiv",
@@ -868,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 62,
    "title": "Equilibrium Transfer Entropy and Calibrated Simplicial Hodge Diagnostics for Protein Allostery",
    "desc": "The authors introduce methods to distinguish genuine allosteric signaling in proteins from noise in molecular simulations.",
    "src": "arXiv",
@@ -884,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 63,
    "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
    "desc": "The paper examines how distributing encoder and decoder capacity, including sparse layers, affects protein language models.",
    "src": "arXiv",
@@ -900,7 +1012,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 64,
    "title": "Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT",
    "desc": "The authors adapt a blood-vessel imaging foundation model to map the brain's blood vessels in photon-counting micro-CT scans.",
    "src": "arXiv",
@@ -916,7 +1028,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 65,
    "title": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders",
    "desc": "EIDOS decodes speech and video from fMRI brain scans by linking them through shared representations.",
    "src": "arXiv",
@@ -932,7 +1044,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 66,
    "title": "Decoding image categories with low-density EEG and fNIRS",
    "desc": "The study decodes categories of viewed images using low-density EEG and functional near-infrared brain recordings.",
    "src": "arXiv",
@@ -948,7 +1060,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 67,
    "title": "Session Identity Is Not Longitudinal Identity: Auditing and Calibrating EEG Foundation Models Across Years",
    "desc": "We test four foundation models (UBM, LaBraM, CBraMod, and REVE) on 307 adults from three public datasets who were recorded again one month to five years later.",
    "src": "arXiv",
@@ -964,7 +1076,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 68,
    "title": "Optimal excitatory fractions in bio-inspired neural network models respecting Dale's principle",
    "desc": "The paper studies the optimal balance of excitatory neurons in biologically inspired neural networks used for image classification.",
    "src": "arXiv",
@@ -980,7 +1092,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 69,
    "title": "Heritability Under Environmental Heterogeneity: A Correction to Falconer's Formula",
    "desc": "We show how Falconer's formula is regime specific (hence necessarily biased in a dynamic environment) and how the population-level twin correlation must be a mixture over regimes.",
    "src": "arXiv",
