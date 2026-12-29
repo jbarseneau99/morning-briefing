@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_at": "2026-12-29T09:21:02-0500",
+ "updated_at": "2026-12-29T10:24:36-0500",
  "built_at": "2026-12-29T05:35:24-05:00",
  "stories": [
   {
@@ -945,6 +945,38 @@
    "region": "Latin America",
    "topic": "Society & justice",
    "cat": "Latin America",
+   "sub": ""
+  },
+  {
+   "n": 60,
+   "title": "South Africa beat England by 191 runs in second Test to level the series",
+   "desc": "South Africa's fast-bowling duo of Anrich Nortje and Kagiso Rabada led South Africa to victory in Centurion.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
+   "dt": "Dec 29",
+   "img": "075d5709e3.jpg",
+   "id": "u075d5709e3",
+   "added_at": "2026-12-29T10:24:36-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Society & justice",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 61,
+   "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+   "desc": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
+   "dt": "Dec 29",
+   "img": "5d5ca44ce1.jpg",
+   "id": "u5d5ca44ce1",
+   "added_at": "2026-12-29T10:24:36-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Geopolitics & conflict",
+   "cat": "Africa",
    "sub": ""
   }
  ]
