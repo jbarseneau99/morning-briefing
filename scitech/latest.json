@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_at": "2026-12-29T12:17:28-0500",
+ "updated_at": "2026-12-29T13:20:18-0500",
  "built_at": "2026-12-29T05:35:24-05:00",
  "stories": [
   {
@@ -257,6 +257,20 @@
   },
   {
    "n": 19,
+   "title": "Quebec's 1st big snow storm of the season causes power outages, traffic disruptions | CBC News",
+   "desc": "The severe weather left many people across the province without power early Tuesday morning.",
+   "src": "CBC",
+   "url": "https://www.cbc.ca/news/canada/montreal/quebec-snow-storm-power-outage-traffic-9.7476169?cmp=rss",
+   "dt": "Dec 29",
+   "img": "19524def38.jpg",
+   "id": "u19524def38",
+   "added_at": "2026-12-29T13:20:18-0500",
+   "new": true,
+   "cat": "Technology business news",
+   "sub": "Enterprise & software"
+  },
+  {
+   "n": 20,
    "title": "Moore Threads estimates US-China AI compute gap at 7x, unveils new GPUs",
    "desc": "At his company’s developer conference, Moore Threads’ CEO estimated the US-China AI computing gap at sevenfold as the firm unveiled new GPUs.",
    "src": "DigiTimes",
@@ -270,7 +284,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 20,
+   "n": 21,
    "title": "Japan’s Resonac expands flagship Singapore plant to ride AI data centre boom",
    "desc": "Japan’s Resonac is expanding its flagship Singapore plant as its CEO expects persistent long-term AI data centre demand.",
    "src": "The Straits Times",
@@ -284,7 +298,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 21,
+   "n": 22,
    "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
    "desc": "AI demand is pushing lead times for motion-control components such as encoders and bearings to as long as 12 months.",
    "src": "EE Times",
@@ -298,7 +312,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 22,
+   "n": 23,
    "title": "Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China",
    "desc": "Census data show how the AI buildout has reshaped trade, with America’s AI supply chain increasingly running through Taiwan, Mexico and Southeast Asia.",
    "src": "DigiTimes",
@@ -312,7 +326,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 23,
+   "n": 24,
    "title": "South Korea's RTX 5090 smuggling raises US export-control risks",
    "desc": "Smuggling of Nvidia’s RTX 5090 graphics cards through South Korea is raising US export-control risks.",
    "src": "DigiTimes",
@@ -326,7 +340,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 24,
+   "n": 25,
    "title": "Samsung reportedly set to outsource microLED glass, boosting BOE's supply share",
    "desc": "Samsung is reportedly set to outsource microLED glass, increasing BOE’s share of the supply.",
    "src": "DigiTimes",
@@ -340,7 +354,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 25,
+   "n": 26,
    "title": "Delta Electronics Thailand wins approval for US$400 million expansion",
    "desc": "Thailand approved Delta Electronics Thailand’s $400 million expansion project.",
    "src": "DigiTimes",
@@ -354,7 +368,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 26,
+   "n": 27,
    "title": "Goertek tightens its AR and VR grip with in-house microOLED, microLED displays",
    "desc": "Goertek has expanded mass production of its own microOLED and microLED displays for augmented and virtual reality devices.",
    "src": "DigiTimes",
@@ -368,7 +382,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 27,
+   "n": 28,
    "title": "Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks",
    "desc": "US President Donald Trump recently indicated his willingness to sign the Export Control Modernization Act of 2026 but reversed his position on December 27, saying he would neither sign nor veto the legislation. As a result, the bill is expected to automatically become law in early January 2027.",
    "src": "DigiTimes",
@@ -382,7 +396,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 28,
+   "n": 29,
    "title": "OpenAI, Anthropic ex-staff allege AI safety failures in sworn statements",
    "desc": "Attorneys general from four US states have filed civil lawsuits against AI companies, accusing them of disrupting public order and engaging in extremely dangerous activities. They are seeking to block the release of advanced models until their investigations are complete, and have obtained sworn sta",
    "src": "DigiTimes",
@@ -396,7 +410,7 @@
    "sub": "Semis & hardware business"
   },
   {
-   "n": 29,
+   "n": 30,
    "title": "Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding",
    "desc": "Ant Group-backed Robbyant announced an $896 million Series A round for its embodied AI and humanoid robotics work.",
    "src": "TechNode",
@@ -410,7 +424,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 30,
+   "n": 31,
    "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
    "desc": "Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a new funding round after being barred by Apple.",
    "src": "Bloomberg Law",
@@ -424,7 +438,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 31,
+   "n": 32,
    "title": "Aniai raises $15M Series A to scale robot grills for foodservice kitchens",
    "desc": "Foodservice robotics manufacturer Aniai raised $15 million in Series A funding from South Korean manufacturer DI Dongil.",
    "src": "PR Newswire",
@@ -438,7 +452,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 32,
+   "n": 33,
    "title": "Slovakia says EU statement on Cuba not strong enough",
    "desc": "Dec 29 - Slovakia said on Tuesday it did not sign an EU statement backed by all 26 other members of the bloc as it failed to specifically call out the US for breaching international law.",
    "src": "The Straits Times",
@@ -452,7 +466,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 33,
+   "n": 34,
    "title": "The year Canada bet on tech (and AI) | BetaKit",
    "desc": "From equity stakes to poaching tech talent, the Carney government doubled down on its commitment to tech in 2026. The post The year Canada bet on tech (and AI) first appeared on BetaKit .",
    "src": "BetaKit",
@@ -466,7 +480,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 34,
+   "n": 35,
    "title": "The year that AI began to break cybersecurity | BetaKit",
    "desc": "Harder, better, faster, stronger: digital threats rose in 2026 thanks to powerful AI. The post The year that AI began to break cybersecurity first appeared on BetaKit .",
    "src": "BetaKit",
@@ -480,7 +494,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 35,
+   "n": 36,
    "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
    "desc": "Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.",
    "src": "News",
@@ -494,7 +508,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 36,
+   "n": 37,
    "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
    "desc": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
    "src": "CNBC",
@@ -508,7 +522,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 37,
+   "n": 38,
    "title": "Sherritt AGM could give more clarity on fate of suspended Cuban mine",
    "desc": "Moa joint venture could resume operations, pending a U.S. Treasury licence",
    "src": "The Globe and Mail",
@@ -522,7 +536,7 @@
    "sub": "Venture rounds"
   },
   {
-   "n": 38,
+   "n": 39,
    "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
    "desc": "Prospective investors are reportedly reconsidering OpenAI’s planned IPO amid reports of stalled growth and rising costs.",
    "src": "SiliconANGLE",
@@ -536,7 +550,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 39,
+   "n": 40,
    "title": "Chip designer Alkaidsemi jumps 94% on Hong Kong debut as Kunlun New Energy slips",
    "desc": "Chip designer Alkaidsemi jumped 94% on its Hong Kong debut as Kunlun New Energy faltered.",
    "src": "South China Morning Post",
@@ -550,7 +564,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 40,
+   "n": 41,
    "title": "Canada’s biggest data-centre investors look to dodge risks of an AI slowdown",
    "desc": "Canadian data-centre investors with tens of billions of dollars at stake are looking for ways to reduce risks from an AI slowdown.",
    "src": "The Globe and Mail",
@@ -564,7 +578,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 41,
+   "n": 42,
    "title": "Nextdc Rejects Goodman, Digital Realty Bid to Take Board Seats",
    "desc": "Australian data centre operator Nextdc rejected a proposal by Goodman Group and Digital Realty Trust to reshape its board.",
    "src": "Bloomberg",
@@ -578,7 +592,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 42,
+   "n": 43,
    "title": "Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
    "desc": "Japanese investors seeking gains from AI are increasingly turning to smaller technology companies.",
    "src": "Bloomberg",
@@ -592,7 +606,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 43,
+   "n": 44,
    "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
    "desc": "A Marquette Associates strategist warns that markets underestimate AI financing risks.",
    "src": "Bloomberg",
@@ -606,7 +620,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 44,
+   "n": 45,
    "title": "Cyient DLM profit warning hits Indian EMS stocks as material shortages slow output",
    "desc": "Material shortages forced Cyient DLM to cut its full-year outlook, pulling down shares of some Indian electronics manufacturers.",
    "src": "DigiTimes",
@@ -620,7 +634,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 45,
+   "n": 46,
    "title": "Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled",
    "desc": "Hong Kong finished 2026 in second place in global initial public offering (IPO) rankings despite posting its largest fundraising haul since 2010, underscoring how a flood of mainland “A+H” deals was overshadowed by jumbo Wall Street listings. A total of 132 companies raised US$51.8 billion on the Ho",
    "src": "South China Morning Post",
@@ -634,7 +648,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 46,
+   "n": 47,
    "title": "ST Headstart: Decoding stock market jargon",
    "desc": "Test yourself on your investing knowledge.",
    "src": "The Straits Times",
@@ -648,7 +662,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 47,
+   "n": 48,
    "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
    "desc": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
    "src": "CNBC",
@@ -662,7 +676,7 @@
    "sub": "Public markets & IPOs"
   },
   {
-   "n": 48,
+   "n": 49,
    "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
    "desc": "The Pentagon is offering a $300,000 prize for interceptors capable of destroying jet-powered drones of the kind used by Russia and Iran.",
    "src": "Defense News",
@@ -676,7 +690,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 49,
+   "n": 50,
    "title": "Finland buys $85 million anti-drone radar system after airspace incursions",
    "desc": "Finland is buying an $85 million anti-drone radar system from Dutch supplier Robin Radar after airspace incursions.",
    "src": "The Straits Times",
@@ -690,7 +704,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 50,
+   "n": 51,
    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration - NASA",
    "desc": "NASA enters 2027 with 40% of the world’s nations participating in the Artemis Accords for civil lunar exploration.",
    "src": "NASA",
@@ -704,7 +718,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 51,
+   "n": 52,
    "title": "Seatrium secures $3b contract for Mexico’s Amigo LNG project",
    "desc": "The floating production facility for LNG Alliance is its first large-capacity LNG newbuild project.",
    "src": "The Straits Times",
@@ -718,7 +732,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 52,
+   "n": 53,
    "title": "Porter pilots deal may strain airline’s finances",
    "desc": "Pilots to vote on first-ever tentative contract as the carrier looks to lock in growth",
    "src": "The Globe and Mail",
@@ -732,7 +746,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 53,
+   "n": 54,
    "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
    "desc": "Universe Today reports the discovery of exomoons around a hot Jupiter in the Orion Nebula.",
    "src": "Universe Today",
@@ -746,7 +760,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 54,
+   "n": 55,
    "title": "Strange distortions in cosmic light could unmask dark matter",
    "desc": "New simulations show how wave-like dark matter could leave subtle distortions in cosmic light.",
    "src": "ScienceDaily",
@@ -760,7 +774,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
    "desc": "Astronomers doubled the number of known systems in which comets have been observed transiting their stars.",
    "src": "Universe Today",
@@ -774,7 +788,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
    "desc": "Physicists found that a weak magnetic field can reverse the magnetic response of an atomically thin moiré quantum material.",
    "src": "Phys.org",
@@ -788,7 +802,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "The Double Cluster in Perseus isn't a true binary after all",
    "desc": "Researchers found that the Double Cluster in Perseus is not a true binary pair after all.",
    "src": "Phys.org",
@@ -802,7 +816,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "New study reveals masses of both stars in HD 70510",
    "desc": "A new study determined the masses of both stars in the HD 70510 binary system.",
    "src": "Phys.org",
@@ -816,7 +830,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "Shillingstone wildlife shelter to honour conservation-minded farmer",
    "desc": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
    "src": "BBC",
@@ -830,7 +844,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Cushendun teenager joins project to save hometown coastline",
    "desc": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
    "src": "BBC",
@@ -844,7 +858,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "Being around other people makes your body more efficient",
    "desc": "Blood sugar, temperature and stress are all better regulated when you’re around a partner",
    "src": "Scientific American",
@@ -858,7 +872,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "A telescope that films the sky just kick-started a new era of astronomy",
    "desc": "The Vera C. Rubin Observatory began a 10-year science survey this year that will shape our view of the cosmos",
    "src": "Scientific American",
@@ -872,7 +886,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 63,
+   "n": 64,
    "title": "A common eye health supplement could supercharge cancer treatments",
    "desc": "Early experiments indicate that a natural nutrient commonly taken for eye health may help the immune system fight cancer.",
    "src": "ScienceDaily",
@@ -886,7 +900,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 64,
+   "n": 65,
    "title": "New technology enables gut bacteria to record environmental changes in their DNA",
    "desc": "A KAIST-led team developed a way for gut bacteria to record their responses to diet and environmental changes in their DNA.",
    "src": "Phys.org",
@@ -900,7 +914,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 65,
+   "n": 66,
    "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
    "desc": "A new cell-level map links changes in mitochondrial shape to gene expression.",
    "src": "Phys.org",
@@ -914,7 +928,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 66,
+   "n": 67,
    "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
    "desc": "Research indicates vitamin D could reduce cancer deaths for some people, depending on their existing vitamin D levels.",
    "src": "ScienceDaily",
@@ -928,7 +942,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 67,
+   "n": 68,
    "title": "A common mineral may hold the key to shutting down gut inflammation",
    "desc": "Researchers found that selenium activates a biological switch that helps the immune system resolve gut inflammation.",
    "src": "ScienceDaily",
@@ -942,7 +956,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 68,
+   "n": 69,
    "title": "Researchers visualize for the first time how essential cellular machinery recovers after stalling",
    "desc": "Researchers visualized step by step how essential cellular machinery recovers after stalling.",
    "src": "Phys.org",
@@ -956,7 +970,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 69,
+   "n": 70,
    "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
    "desc": "Scientists discovered the first known Denisovan forearm bone, along with four other fossils, in a cave in Southwest China.",
    "src": "ScienceDaily",
@@ -970,7 +984,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 70,
+   "n": 71,
    "title": "New study reveals how reoviruses hijack host autophagy to dismantle antiviral stress granules",
    "desc": "A new study examines how reoviruses hijack host autophagy to dismantle antiviral stress granules.",
    "src": "Phys.org",
@@ -984,7 +998,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 71,
+   "n": 72,
    "title": "As health AI exploded in 2026, here's how researchers met the moment with evidence",
    "desc": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
    "src": "STAT",
@@ -998,7 +1012,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 72,
+   "n": 73,
    "title": "Rapper, streamers among 71 caught in Seoul nightlife drug bust",
    "desc": "The arrests follow a January 2025 investigation, when South Korea's police set up a drug crime task force.",
    "src": "The Straits Times",
@@ -1012,7 +1026,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 73,
+   "n": 74,
    "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
    "desc": "A new climate report links climate change to 19 of 24 extreme weather events in 2026.",
    "src": "Al Jazeera",
@@ -1026,7 +1040,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 74,
+   "n": 75,
    "title": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
    "desc": "Climate change and rapid urban growth could expose city residents to far more extreme heat and rainfall by 2100.",
    "src": "Phys.org",
@@ -1040,7 +1054,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 75,
+   "n": 76,
    "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
    "desc": "Air bubbles trapped in Antarctic ice show that CO₂ peaks lagged temperature peaks by about 500 years during past deglaciations.",
    "src": "Phys.org",
@@ -1054,7 +1068,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 76,
+   "n": 77,
    "title": "Giant 'serrated' ice tongue protrudes from Antarctica’s largest volcano",
    "desc": "A large ice tongue protruding from Antarctica’s largest active volcano may soon break away.",
    "src": "Live Science",
@@ -1068,7 +1082,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 77,
+   "n": 78,
    "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
    "desc": "Researchers are combining storm-motion data and deep learning to improve short-term rainfall forecasts for flood-prone areas.",
    "src": "Phys.org",
@@ -1082,7 +1096,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 78,
+   "n": 79,
    "title": "El Niño had a massive impact on the Atlantic hurricane season this year — but in a good way",
    "desc": "Researchers explain why the Atlantic hurricane season was unusually inactive this year, with El Niño playing a role.",
    "src": "Live Science",
@@ -1096,7 +1110,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 79,
+   "n": 80,
    "title": "Some house paints can release airborne 'forever chemicals,' small study finds",
    "desc": "A small study found that some house paints can release airborne forever chemicals, even when labelled low-VOC.",
    "src": "Phys.org",
@@ -1110,7 +1124,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 80,
+   "n": 81,
    "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
    "desc": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
    "src": "The New York Times",
@@ -1124,7 +1138,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 81,
+   "n": 82,
    "title": "Court ruling deals setback to climate groups aiming to challenge pension funds’ investments",
    "desc": "Advocates are turning to the law in attempt to dissuade institutional investments in fossil fuels",
    "src": "The Globe and Mail",
@@ -1138,7 +1152,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 82,
+   "n": 83,
    "title": "From wildfires to floods: The growing cost of the climate crisis",
    "desc": "From wildfires and floods to droughts, 2026 has been marked by extreme weather events around the world. Beyond their devastating environmental impact, these disasters have also caused enormous economic losses. A new report by British NGO Christian Aid ranks the year's costliest climate disasters acc",
    "src": "France 24",
@@ -1152,7 +1166,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 83,
+   "n": 84,
    "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
    "desc": "Ordered ultrasmall gold nanoparticles spread optical enhancement across a larger, more uniform area.",
    "src": "Phys.org",
@@ -1166,7 +1180,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 84,
+   "n": 85,
    "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
    "desc": "Kyushu University researchers synthesized a nickel-based Prussian blue analogue that was once thought impossible.",
    "src": "Phys.org",
@@ -1180,7 +1194,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 85,
+   "n": 86,
    "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
    "desc": "Researchers uncovered host–guest structures that help explain how molecules enter disordered polymers.",
    "src": "Phys.org",
@@ -1194,7 +1208,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 86,
+   "n": 87,
    "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
    "desc": "Three-dimensional electron diffraction revealed how flexible zeolites adsorb gas over time.",
    "src": "Phys.org",
@@ -1208,7 +1222,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 87,
+   "n": 88,
    "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
    "desc": "A microscope tip focused infrared light to excite carbon monoxide one vibrational step at a time.",
    "src": "Phys.org",
@@ -1222,7 +1236,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 88,
+   "n": 89,
    "title": "Color by numbers: A simple formula predicts how dyes absorb light",
    "desc": "Researchers developed a simple formula that predicts how dyes absorb light.",
    "src": "Phys.org",
@@ -1236,7 +1250,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 89,
+   "n": 90,
    "title": "From Luxembourg, this Canadian company is watching for threats in space",
    "desc": "Canadian company NorthStar analyzes sensor data for government and commercial spacecraft operators to monitor threats in space.",
    "src": "The Globe and Mail",
@@ -1250,7 +1264,7 @@
    "sub": "Space"
   },
   {
-   "n": 90,
+   "n": 91,
    "title": "Avio’s Vega C launches all-Italian radar constellation - NASASpaceFlight.com",
    "desc": "Italian rocket maker Avio launched six Italian-made radar satellites on its Vega C rocket.",
    "src": "NASASpaceflight",
@@ -1264,7 +1278,7 @@
    "sub": "Space"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
    "desc": "NASA selected the Hybrid Observatory for Earthlike Exoplanets, a starshade designed to work with ground-based telescopes, for Phase II development.",
    "src": "Universe Today",
@@ -1278,7 +1292,7 @@
    "sub": "Space"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "Rapidtek moves into core satellite systems with multibeam communications payload development",
    "desc": "Taiwan’s Industrial Development Administration is supporting Rapidtek’s development of a multibeam satellite communications payload.",
    "src": "DigiTimes",
@@ -1292,7 +1306,7 @@
    "sub": "Space"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
    "desc": "The buildings appear to be warehouses, offices or possibly maintenance facilities.",
    "src": "The New York Times",
@@ -1306,7 +1320,7 @@
    "sub": "Space"
   },
   {
-   "n": 94,
+   "n": 95,
    "title": "Watch live as 2 astronauts finish coolant pump fix on ISS spacewalk today",
    "desc": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
    "src": "Space.com",
@@ -1320,7 +1334,7 @@
    "sub": "Space"
   },
   {
-   "n": 95,
+   "n": 96,
    "title": "The top 10 astronomical discoveries of 2026",
    "desc": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
    "src": "Space.com",
@@ -1334,7 +1348,7 @@
    "sub": "Space"
   },
   {
-   "n": 96,
+   "n": 97,
    "title": "VR glasses, Xbox's Project Helix and 116-inch TVs - five gadgets to look out for in 2027",
    "desc": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
    "src": "BBC",
@@ -1348,7 +1362,7 @@
    "sub": "Space"
   },
   {
-   "n": 97,
+   "n": 98,
    "title": "APOD: 2026 December 29 - The Rings and Moons of Uranus - NASA Science",
    "desc": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wr",
    "src": "NASA",
@@ -1362,7 +1376,7 @@
    "sub": "Space"
   },
   {
-   "n": 98,
+   "n": 99,
    "title": "Counting Down to 2027: Three - NASA Science",
    "desc": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
    "src": "NASA",
@@ -1376,7 +1390,7 @@
    "sub": "Space"
   },
   {
-   "n": 99,
+   "n": 100,
    "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
    "desc": "Sworn declarations in a state lawsuit allege that major AI companies waived safety reviews and failed to establish safeguards; OpenAI and Anthropic disputed the claims.",
    "src": "Reuters",
@@ -1390,7 +1404,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 100,
+   "n": 101,
    "title": "Are Brain Inspired Chips the Secret to Long Lasting Wearables?",
    "desc": "IEEE Spectrum examines the arrival of brain-inspired neuromorphic computing in consumer devices in 2027.",
    "src": "IEEE Spectrum",
@@ -1404,7 +1418,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 101,
+   "n": 102,
    "title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
    "desc": "Donut Robotics plans to demonstrate a humanoid robot that users can control with brain waves.",
    "src": "SiliconANGLE",
@@ -1418,7 +1432,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 102,
+   "n": 103,
    "title": "China dominates CES 2027 robotics lineup, but South Korea is betting on the factory floor",
    "desc": "China dominates the robotics lineup for CES 2027, while South Korea is focusing on factory-floor robots.",
    "src": "DigiTimes",
@@ -1432,7 +1446,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 103,
+   "n": 104,
    "title": "AI agents helped researchers beat human competitors in top cosmology contest",
    "desc": "With human help, AI agents built a model for analyzing deep-space images that won a cosmology contest.",
    "src": "Space.com",
@@ -1446,7 +1460,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 104,
+   "n": 105,
    "title": "AI models boost early warning of grasshopper plagues",
    "desc": "Two new machine-learning frameworks combine grasshopper development models to improve warnings of grasshopper plagues.",
    "src": "Phys.org",
@@ -1460,7 +1474,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 105,
+   "n": 106,
    "title": "Can Africa build its own humanoid robots?",
    "desc": "Humanoid robots are gaining ground in Africa, but the continent’s ability to build its own remains an open question.",
    "src": "DW",
@@ -1474,7 +1488,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 106,
+   "n": 107,
    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
    "desc": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
    "src": "The New York Times",
@@ -1488,7 +1502,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 107,
+   "n": 108,
    "title": "Anthropic removes Claude feature that silently scanned your devices",
    "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, w",
    "src": "The Verge",
@@ -1502,7 +1516,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 108,
+   "n": 109,
    "title": "How the AI training gap is creating a new divide in the workplace",
    "desc": "Executives receive training on the technology at nearly twice the rate of non-executive professionals",
    "src": "The Globe and Mail",
@@ -1516,7 +1530,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 109,
+   "n": 110,
    "title": "The UK’s largest offshore wind turbines just came online",
    "desc": "The UK’s largest and most powerful offshore wind turbines are now supplying electricity off Scotland’s east coast.",
    "src": "Electrek",
@@ -1530,7 +1544,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 110,
+   "n": 111,
    "title": "Ireland just broke its wind power record – but there’s a catch",
    "desc": "Ireland’s wind farms set a generation record on December 18, although the milestone came with limitations.",
    "src": "Electrek",
@@ -1544,7 +1558,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 111,
+   "n": 112,
    "title": "Taiwan seeks microgrid and power research to support AI data centers",
    "desc": "Taiwan’s National Science and Technology Council is seeking research on microgrids and power systems for AI data centres.",
    "src": "DigiTimes",
@@ -1558,7 +1572,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 112,
+   "n": 113,
    "title": "AI ESS demand drives LFP opportunities for South Korean supply chain",
    "desc": "South Korea’s battery industry is accelerating efforts to build a domestic lithium iron phosphate supply chain as demand for AI energy storage grows.",
    "src": "DigiTimes",
@@ -1572,7 +1586,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 113,
+   "n": 114,
    "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
    "desc": "Researchers used a single calcium ion to measure the stability of a superconducting magnet that operates without liquid helium.",
    "src": "Phys.org",
@@ -1586,7 +1600,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 114,
+   "n": 115,
    "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
    "desc": "Cybastion signed a memorandum with Endeavor Energy to support dedicated power solutions for planned data centres in Africa.",
    "src": "Data Center Dynamics",
@@ -1600,7 +1614,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 115,
+   "n": 116,
    "title": "Trump's attempts to prop up coal aren't working",
    "desc": "US coal use is down over 6% from a year ago while wind and solar continue to expand, despite Trump’s efforts to support coal.",
    "src": "Ars Technica",
@@ -1614,7 +1628,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 116,
+   "n": 117,
    "title": "South Korea’s nuclear submarine plan: Build now, fuel later",
    "desc": "Government officials on Dec 29 outlined plans to sign a submarine construction contract in 2027.",
    "src": "The Straits Times",
@@ -1628,7 +1642,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 117,
+   "n": 118,
    "title": "Tianqi Lithium boosts Albemarle supply ceiling as Beijing reins in battery glut",
    "desc": "China’s Tianqi Lithium has raised its annual sales volume cap for Albemarle Germany for the next three years as Beijing prepares to tighten capacity controls in the domestic battery industry. The world’s largest producer of mined hard-rock lithium set the projected transaction volume with Albemarle ",
    "src": "South China Morning Post",
@@ -1642,7 +1656,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "Autonomous Robotics: From Sensors to Embedded AI",
    "desc": "​How does a robot know when to change direction, slow down, or avoid an obstacle? Detecting objects is only part of the challenge. The robot must also interpret sensor data, make decisions, and control its motors, all within a limited amount of processing time. In his book, Autonomous Robotics from ",
    "src": "Eenewseurope",
@@ -1656,7 +1670,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
    "desc": "Researchers developed an error-correction method that reduced logical error rates by up to 78 times in quantum computing simulations affected by atom loss.",
    "src": "The Quantum Insider",
@@ -1670,7 +1684,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "Taiwan networking suppliers target 2027 upgrade opportunities as PQC reshapes cybersecurity",
    "desc": "Taiwanese networking suppliers see opportunities in upgrades to post-quantum cryptography as AI changes cybersecurity risks.",
    "src": "DigiTimes",
@@ -1684,7 +1698,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
    "desc": "Insider Brief The Israel Innovation Authority and the Bank of Israel launched a joint regulatory sandbox to help Israeli companies test quantum computing and quantum security technologies in a controlled financial environment. Pilot projects will focus on testing post-quantum cryptography and quantu",
    "src": "Thequantuminsider",
@@ -1698,7 +1712,21 @@
    "sub": "Quantum"
   },
   {
-   "n": 122,
+   "n": 123,
+   "title": "Quantum computer errors: can they ever reach zero?",
+   "desc": "Insider brief In October, Quantinuum reported about five errors per million on its Helios quantum computer. For the long calculations companies are planning, that’s still far too many. Some errors come from outside the machine: cosmic rays hit one set of test qubits about every ten minutes. Better e",
+   "src": "Thequantuminsider",
+   "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+   "dt": "Dec 29",
+   "img": "2d70d86872.jpg",
+   "id": "u2d70d86872",
+   "added_at": "2026-12-29T13:20:18-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 124,
    "title": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
    "desc": "SK Hynix is reportedly targeting 2027 for a prototype that stacks DRAM directly on AI chips.",
    "src": "DigiTimes",
@@ -1712,7 +1740,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 123,
+   "n": 125,
    "title": "Samsung Electro-Mechanics reportedly passes Broadcom's glass substrate test",
    "desc": "Samsung Electro-Mechanics’ glass-core package substrate reportedly passed an initial reliability test by Broadcom.",
    "src": "DigiTimes",
@@ -1726,7 +1754,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 124,
+   "n": 126,
    "title": "SiPh nears electric-to-optical milestone, ASE eyes 2027 supply chain",
    "desc": "As silicon photonics approaches mass production, ASE is looking to build out its supply chain by 2027.",
    "src": "DigiTimes",
@@ -1740,7 +1768,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 125,
+   "n": 127,
    "title": "China's answer to HBM shortage—chip that stacks its own memory",
    "desc": "Tsinghua Unigroup says its Tiansheng No.1 chip integrates its own memory and works without high-bandwidth memory.",
    "src": "DigiTimes",
@@ -1754,7 +1782,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 126,
+   "n": 128,
    "title": "Samsung takes on Sony with new 200MP image sensor",
    "desc": "Samsung began mass production of its largest mobile image sensor, a 200-megapixel model competing with Sony.",
    "src": "DigiTimes",
@@ -1768,7 +1796,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 127,
+   "n": 129,
    "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
    "desc": "MacDermid Alpha is bringing silicon carbide and gallium nitride packaging materials to India through a Bengaluru applications lab.",
    "src": "EE Times",
@@ -1782,7 +1810,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 128,
+   "n": 130,
    "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
    "desc": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in a move that could intensify Beijing’s push to develop domestic alternatives to Nvidia hardware. Speaking at",
    "src": "South China Morning Post",
@@ -1796,7 +1824,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 129,
+   "n": 131,
    "title": "A look back on 2026: milestones that defined China’s chip self-sufficiency drive",
    "desc": "As 2026 nears its end, China’s semiconductor industry can look back on a year spent pivoting from survival to aggressive scaling, and from home-grown artificial intelligence accelerators to breakthroughs in memory and foundational manufacturing tools. Despite tightened Washington export controls, th",
    "src": "South China Morning Post",
@@ -1810,7 +1838,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 130,
+   "n": 132,
    "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market",
    "desc": "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea could become a major GPU diversion route.",
    "src": "Tomshardware",
@@ -1824,7 +1852,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 131,
+   "n": 133,
    "title": "Can the US chip bill curb the global rise of China’s open-weight AI?",
    "desc": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s reach can extend. US President Donald Trump said on Sunday he",
    "src": "South China Morning Post",
