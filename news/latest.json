@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_at": "2026-12-30T08:17:45-0500",
+ "updated_at": "2026-12-30T09:24:43-0500",
  "built_at": "2026-12-30T05:31:39-0500",
  "stories": [
   {
@@ -960,6 +960,22 @@
    "new": true,
    "region": "Africa",
    "topic": "Society & justice",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 61,
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "desc": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 29",
+   "img": "2ed07183df.jpg",
+   "id": "u2ed07183df",
+   "added_at": "2026-12-30T09:24:43-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Geopolitics & conflict",
    "cat": "Africa",
    "sub": ""
   }
