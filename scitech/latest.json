@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_at": "2026-12-30T10:28:27-0500",
+ "updated_at": "2026-12-30T11:26:45-0500",
  "built_at": "2026-12-30T05:31:39-0500",
  "stories": [
   {
@@ -1503,6 +1503,20 @@
   },
   {
    "n": 108,
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "desc": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "dt": "Dec 30",
+   "img": "b994a2d4b3.jpg",
+   "id": "ub994a2d4b3",
+   "added_at": "2026-12-30T11:26:45-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 109,
    "title": "China's NovaFusionX achieves first plasma in Nova-1 FRC device",
    "desc": "China's NovaFusionX achieved first plasma in its Nova-1 fusion device, moving from commissioning to physics experiments.",
    "src": "Fusion Industry Association",
@@ -1516,7 +1530,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 109,
+   "n": 110,
    "title": "Candu exports would be worth billions for Canada, study finds",
    "desc": "A study estimates that exporting a twin-unit Enhanced Candu 6 would generate C$33.8 billion in Canadian GDP.",
    "src": "World Nuclear News",
@@ -1530,7 +1544,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 110,
+   "n": 111,
    "title": "China is using 7,300 tons of molten salt to make room for wind and solar",
    "desc": "A Chinese coal plant is using 7,300 tons of molten salt to store heat, freeing grid capacity for wind and solar power.",
    "src": "Electrek",
@@ -1544,7 +1558,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 111,
+   "n": 112,
    "title": "German electricity grid faces hostile attacks ‘every day’",
    "desc": "The head of Germany's largest power network says the grid faces hostile attacks every day and that state actors are probably responsible.",
    "src": "Financial Times",
@@ -1558,7 +1572,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 112,
+   "n": 113,
    "title": "Taiwan turns to on-site power, storage and energy savings as AI lifts demand",
    "desc": "Taiwan's Energy Administration will promote efficiency, distributed generation and energy storage to keep up with AI-driven industrial demand.",
    "src": "DigiTimes",
@@ -1572,7 +1586,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 113,
+   "n": 114,
    "title": "Ukraine moving ahead with deep geological repository planning",
    "desc": "Ukraine, which has identified three possible sites for burying radioactive waste, signed a cooperation agreement on deep geological repositories with Switzerland.",
    "src": "World Nuclear News",
@@ -1586,7 +1600,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 114,
+   "n": 115,
    "title": "SK On puts EV battery expansion on hold as energy storage reshapes investment priorities",
    "desc": "SK On is pausing expansion of electric vehicle battery production as energy storage changes its investment priorities.",
    "src": "DigiTimes",
@@ -1600,7 +1614,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 115,
+   "n": 116,
    "title": "Stellantis to sell stake in U.S. battery JV to Samsung SDI",
    "desc": "Deal worth US$812-million follows automaker’s sale of Canadian battery venture NextStar Energy earlier this year",
    "src": "The Globe and Mail",
@@ -1614,7 +1628,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 116,
+   "n": 117,
    "title": "Here are the climate highs and lows of 2026",
    "desc": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable ",
    "src": "MIT Technology Review",
@@ -1628,7 +1642,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 117,
+   "n": 118,
    "title": "Nuclear regulator threatens action over radioactive contamination in New Brunswick",
    "desc": "Canadian Nuclear Safety Commission orders NB Power to address its tritium levels by February",
    "src": "The Globe and Mail",
@@ -1642,7 +1656,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "Rigetti installs 108-qubit quantum computer in India",
    "desc": "Rigetti installed a 108-qubit quantum computer at C-DAC in Bengaluru, described as India's largest operational quantum computer.",
    "src": "Quantum Zeitgeist",
@@ -1656,7 +1670,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "Qarakal Quantum to co-build Israel’s national quantum centre",
    "desc": "Qarakal Quantum will help build Israel's national quantum computing center with other partners.",
    "src": "Quantum Zeitgeist",
@@ -1670,7 +1684,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "Researchers test feed-forward measurement on 72 superconducting qubits",
    "desc": "Researchers tested feed-forward control on 72 superconducting qubits and found that a single round can improve single-qubit measurement accuracy.",
    "src": "Quantum Zeitgeist",
@@ -1684,7 +1698,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "Tsing Hua team simulates surface code cutting error to 1 in 37,000",
    "desc": "Simulations by a Tsing Hua team project a logical error rate of 2.7 × 10⁻⁵ per cycle for a surface code using integer-fluxonium qubits.",
    "src": "Quantum Zeitgeist",
@@ -1698,7 +1712,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "High-fidelity optical qubit gates work with off-the-shelf lasers",
    "desc": "Researchers demonstrated high-fidelity single-qubit gates on optical qubits using readily available lasers.",
    "src": "Quantum Zeitgeist",
@@ -1712,7 +1726,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 123,
+   "n": 124,
    "title": "Zyxel affiliate Zyell ships data diodes with post-quantum cryptography",
    "desc": "Taiwan's Zyell Solutions began shipping mass-produced one-way data gateways with built-in post-quantum cryptography.",
    "src": "DigiTimes",
@@ -1726,7 +1740,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
    "desc": "Insider Brief The European Commission awarded a €25 million contract to a Thales Alenia Space-led consortium to test quantum key distribution (QKD) technology aboard a microsatellite. The 42-month pilot mission is part of the EU’s IRIS² secure connectivity program and aims to lay the groundwork for ",
    "src": "Thequantuminsider",
@@ -1740,7 +1754,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 125,
+   "n": 126,
    "title": "The Quantum Insider’s Seven Predictions for 2027",
    "desc": "Uncertainty is at the very heart of quantum mechanics. The more precisely we know a particle’s position, the less precisely we can know its momentum. And vice versa. It’s a pretty good analogy for trying to predict future trends in the quantum industry. We can see trends — the momentum of the indust",
    "src": "Thequantuminsider",
@@ -1754,7 +1768,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 126,
+   "n": 127,
    "title": "Researchers propose standing 48 DRAM dies on edge to put memory directly atop a GPU",
    "desc": "Japanese researchers proposed vertically arranged DRAM memory cubes offering 84 GB per stack and 3.1 TB/s bandwidth.",
    "src": "Tom's Hardware",
@@ -1768,7 +1782,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 127,
+   "n": 128,
    "title": "Hanmi Semiconductor readies hybrid bonder for next-gen HBM",
    "desc": "Hanmi Semiconductor completed its second-generation hybrid bonder for high-bandwidth memory and is preparing to supply it for testing.",
    "src": "DigiTimes",
@@ -1782,7 +1796,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 128,
+   "n": 129,
    "title": "Tokyo Electron, Tokyo Seimitsu ramp up wafer prober capacity as AI drives testing demand",
    "desc": "Tokyo Electron and Tokyo Seimitsu are expanding wafer prober capacity as AI chips increase testing requirements.",
    "src": "DigiTimes",
@@ -1796,7 +1810,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 129,
+   "n": 130,
    "title": "65nm chip reconfigures Keccak hash for post-quantum workloads",
    "desc": "Researchers presented a reconfigurable Keccak hash circuit in 65-nanometer technology for post-quantum cryptography.",
    "src": "Quantum Zeitgeist",
@@ -1810,7 +1824,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 130,
+   "n": 131,
    "title": "India's northeastern state approves INR16.18 billion SiC wafer plant by newly formed Silwerk",
    "desc": "Assam approved a roughly $173 million silicon carbide wafer plant to be built by newly formed Silwerk.",
    "src": "DigiTimes",
@@ -1824,7 +1838,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 131,
+   "n": 132,
    "title": "China blames Taiwan for betraying its own interests over US chip Bill",
    "desc": "Trump has also warned that the Bill could lead to an “inevitable” Chinese invasion of Taiwan.",
    "src": "The Straits Times",
