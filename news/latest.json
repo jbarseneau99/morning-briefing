@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_at": "2026-12-30T09:24:43-0500",
+ "updated_at": "2026-12-30T10:28:27-0500",
  "built_at": "2026-12-30T05:31:39-0500",
  "stories": [
   {
@@ -260,7 +260,7 @@
    "sub": ""
   },
   {
-   "n": 52,
+   "n": 53,
    "title": "Ebola: Africa CDC reports 14,032 cases and 7,070 deaths",
    "desc": "Africa CDC reported 14,032 Ebola cases and 7,070 deaths in its latest situation report.",
    "src": "AllAfrica",
@@ -292,7 +292,7 @@
    "sub": ""
   },
   {
-   "n": 53,
+   "n": 54,
    "title": "Trump administration plans to ban money transfers from US to Somalia",
    "desc": "Somalia urged the Trump administration to abandon plans to stop Somalis in the United States from sending money home.",
    "src": "France 24",
@@ -356,7 +356,7 @@
    "sub": ""
   },
   {
-   "n": 54,
+   "n": 55,
    "title": "12 Cameroon Soldiers Killed at Lake Chad",
    "desc": "Cameroon's army says 12 soldiers were killed on Lake Chad on December 26, two days after Chad lost 56 soldiers to Boko Haram.",
    "src": "The Rio Times",
@@ -452,7 +452,7 @@
    "sub": ""
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Congo Republic's Sassou pardons two former challengers accused of amassing weapons",
    "desc": "Republic of Congo President Denis Sassou Nguesso pardoned two former political challengers accused of amassing weapons.",
    "src": "The Straits Times",
@@ -532,7 +532,7 @@
    "sub": ""
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "Libya: Saddam Haftar takes over eastern army command",
    "desc": "Saddam Haftar took over command of eastern Libya's army after his father announced the transfer of military command.",
    "src": "Africanews",
@@ -580,7 +580,7 @@
    "sub": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Saltwater intrusion destroying crops in The Gambia",
    "desc": "Salt left behind by river flooding is destroying crops in The Gambia and forcing some rice farmers to rely on the rainy season.",
    "src": "Africanews",
@@ -916,7 +916,7 @@
    "sub": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "South Africa vs England: Kagiso Rabada and Anrich Nortje destroy tourists in second Test",
    "desc": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
    "src": "BBC",
@@ -932,7 +932,7 @@
    "sub": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "Colin Gie: How a South African teenager ended up playing with England's 1966 winners",
    "desc": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
    "src": "BBC",
@@ -948,7 +948,7 @@
    "sub": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Who decides which African stories gain global visibility?",
    "desc": "As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?",
    "src": "DW",
@@ -964,7 +964,7 @@
    "sub": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
    "desc": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
    "src": "BBC",
@@ -977,6 +977,22 @@
    "region": "Africa",
    "topic": "Geopolitics & conflict",
    "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 52,
+   "title": "Massive storm lands in California as US state braces for flooding and blizzard conditions",
+   "desc": "Rain, wind, high surf and snow in mountainous areas are expected.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/united-states/massive-storm-lands-in-california-as-state-braces-for-flooding-and-blizzard-conditions",
+   "dt": "Dec 30",
+   "img": "bef1251d67.jpg",
+   "id": "ubef1251d67",
+   "added_at": "2026-12-30T10:28:27-0500",
+   "new": true,
+   "region": "Asia-Pacific",
+   "topic": "Climate & disasters",
+   "cat": "Asia-Pacific",
    "sub": ""
   }
  ]
