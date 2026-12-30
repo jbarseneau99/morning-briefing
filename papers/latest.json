@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_at": "2026-12-29T20:23:03-0500",
+ "updated_at": "2026-12-29T22:19:16-0500",
  "built_at": "2026-12-29T05:35:24-05:00",
  "stories": [
   {
@@ -949,6 +949,22 @@
   },
   {
    "n": 60,
+   "title": "Print-ready by design: concurrent optimization of topology and continuous-fiber toolpaths with a neural field",
+   "desc": "Continuous fiber-reinforced composites combine high stiffness with low weight, and topology optimization can make such structures even more efficient. However, in most studies, the topology is optimized first, and the fibers, which carry most of the load, are ",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45871",
+   "dt": "Dec 28",
+   "img": "",
+   "id": "u49fa223660",
+   "added_at": "2026-12-29T22:19:16-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 61,
    "title": "CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures",
    "desc": "We develop CryoEmu to model a broader range of conformations directly from particle images, without first reconstructing a density map for each state.",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design",
    "desc": "Sequence-based foundation models represent and generate full-length single-domain antibodies without a predefined antibody framework.",
    "src": "arXiv",
@@ -980,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "Equilibrium Transfer Entropy and Calibrated Simplicial Hodge Diagnostics for Protein Allostery",
    "desc": "The authors introduce methods to distinguish genuine allosteric signaling in proteins from noise in molecular simulations.",
    "src": "arXiv",
@@ -996,7 +1012,7 @@
    "topic": ""
   },
   {
-   "n": 63,
+   "n": 64,
    "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
    "desc": "The paper examines how distributing encoder and decoder capacity, including sparse layers, affects protein language models.",
    "src": "arXiv",
@@ -1012,7 +1028,7 @@
    "topic": ""
   },
   {
-   "n": 64,
+   "n": 65,
    "title": "Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT",
    "desc": "The authors adapt a blood-vessel imaging foundation model to map the brain's blood vessels in photon-counting micro-CT scans.",
    "src": "arXiv",
@@ -1028,7 +1044,7 @@
    "topic": ""
   },
   {
-   "n": 65,
+   "n": 66,
    "title": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders",
    "desc": "EIDOS decodes speech and video from fMRI brain scans by linking them through shared representations.",
    "src": "arXiv",
@@ -1044,7 +1060,7 @@
    "topic": ""
   },
   {
-   "n": 66,
+   "n": 67,
    "title": "Decoding image categories with low-density EEG and fNIRS",
    "desc": "The study decodes categories of viewed images using low-density EEG and functional near-infrared brain recordings.",
    "src": "arXiv",
@@ -1060,7 +1076,7 @@
    "topic": ""
   },
   {
-   "n": 67,
+   "n": 68,
    "title": "Session Identity Is Not Longitudinal Identity: Auditing and Calibrating EEG Foundation Models Across Years",
    "desc": "We test four foundation models (UBM, LaBraM, CBraMod, and REVE) on 307 adults from three public datasets who were recorded again one month to five years later.",
    "src": "arXiv",
@@ -1076,7 +1092,7 @@
    "topic": ""
   },
   {
-   "n": 68,
+   "n": 69,
    "title": "Optimal excitatory fractions in bio-inspired neural network models respecting Dale's principle",
    "desc": "The paper studies the optimal balance of excitatory neurons in biologically inspired neural networks used for image classification.",
    "src": "arXiv",
@@ -1092,7 +1108,7 @@
    "topic": ""
   },
   {
-   "n": 69,
+   "n": 70,
    "title": "Heritability Under Environmental Heterogeneity: A Correction to Falconer's Formula",
    "desc": "We show how Falconer's formula is regime specific (hence necessarily biased in a dynamic environment) and how the population-level twin correlation must be a mixture over regimes.",
    "src": "arXiv",
