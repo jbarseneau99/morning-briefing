@@ -5,8 +5,8 @@
  "stories": [
   {
    "n": 1,
-   "title": "JWST reveals a superluminous supernova associated with merger-candidate GRB 241105A at $z=2.681$",
-   "desc": "We report photometric evidence for an associated superluminous supernova (SN).",
+   "title": "JWST reveals a superluminous supernova associated with merger-candidate GRB 241105A at z=2.681",
+   "desc": "James Webb Space Telescope images provide evidence of a superluminous supernova associated with gamma-ray burst GRB 241105A.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46647",
    "dt": "Dec 29",
@@ -70,7 +70,7 @@
   {
    "n": 5,
    "title": "Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\\mathrm{spec} \\sim 7.5-14.5$ from full-depth JWST/MIRI imaging",
-   "desc": "At these redshifts MIRI probes the rest-frame optical, which constrains the stellar mass.",
+   "desc": "JWST infrared imaging of 185 galaxies constrains how galaxies accumulated stellar mass during the universe's first 700 million years.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47134",
    "dt": "Dec 29",
@@ -86,7 +86,7 @@
   {
    "n": 6,
    "title": "Euclid DR1 Legacy Science on Ultracool Dwarfs: A Photometric Study of the Wide Survey",
-   "desc": "We present the first photometric catalogue of ultracool dwarf (UCD) candidates from the Euclid Wide Survey (EWS), covering about 1900 deg$^2$ in \\textit{Euclid} Data Release 1 (DR1).",
+   "desc": "The authors present Euclid's first photometric catalogue of ultracool dwarf candidates, covering about 1,900 square degrees.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47151",
    "dt": "Dec 29",
@@ -102,7 +102,7 @@
   {
    "n": 7,
    "title": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
-   "desc": "We report the discovery of two super-Earths orbiting the Sun-like star TOI-4647 (TIC 303204165), which form the first planet pair near the 5:4 mean motion resonance (MMR) identified by the Transiting Exoplanet Survey…",
+   "desc": "TESS discovered two inflated super-Earths orbiting TOI-4647, the first such pair near a 5:4 mean motion resonance found by the mission.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46212",
    "dt": "Dec 29",
@@ -166,7 +166,7 @@
   {
    "n": 11,
    "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
-   "desc": "Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill.",
+   "desc": "SoftSkill combines a soft robotic hand with learning from demonstrations and reinforcement learning, requiring 72% fewer grasping demonstrations than joint-by-joint control.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47051",
    "dt": "Dec 29",
@@ -182,7 +182,7 @@
   {
    "n": 12,
    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-   "desc": "We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act.",
+   "desc": "WoRV-0 is a compact 9-billion-parameter vision-language model trained in simulation to remember, reason and control robots.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47164",
    "dt": "Dec 29",
@@ -214,7 +214,7 @@
   {
    "n": 14,
    "title": "Self-improving AI successfully performs spine interventions",
-   "desc": "We achieve 91% success rate across 23 roll-outs with no expert demonstrations and no real-world training data.",
+   "desc": "Researchers report a self-improving AI system for spine interventions that succeeded in 91% of 23 trials without expert demonstrations.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46970",
    "dt": "Dec 29",
@@ -246,7 +246,7 @@
   {
    "n": 16,
    "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-   "desc": "We release the code, the human reference, and a report-card script at https://github.com/dongdongbh/selection-regret.",
+   "desc": "The authors propose an audit that measures whether an automated evaluator selects the best robot policy and what a wrong choice costs.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47170",
    "dt": "Dec 29",
@@ -262,7 +262,7 @@
   {
    "n": 17,
    "title": "Trojan Workers in Decentralized LLM Inference",
-   "desc": "We test whether a Trojan worker can evade those monitors and still achieve defensive disruption.",
+   "desc": "The study tests whether a defensive worker can evade monitoring and disrupt decentralized malicious AI systems that split a language model across compromised devices.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47153",
    "dt": "Dec 29",
@@ -278,7 +278,7 @@
   {
    "n": 18,
    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
-   "desc": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates.",
+   "desc": "MemResidue tests whether AI agents retain risks in persistent memory after the original source is removed and memories are updated.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47006",
    "dt": "Dec 29",
@@ -326,7 +326,7 @@
   {
    "n": 21,
    "title": "Gaussian process surrogates with predictive uncertainty for MHD flows in liquid metal fusion blankets: assessment in rectangular ducts with expansion",
-   "desc": "We show that in regular flow regimes, the GPs trained from only 41 samples achieve reasonable accuracy for the full pressure and velocity fields (below 10% and 20% relative L2 errors, respectively), as well as for scalar…",
+   "desc": "Gaussian process models predict pressure and velocity in liquid-metal fusion blankets using only 41 training samples in regular flow regimes.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.45873",
    "dt": "Dec 28",
@@ -374,7 +374,7 @@
   {
    "n": 24,
    "title": "Geometry-based model for thresholds, growth rates, and heat flux of localized ITG modes in tokamaks",
-   "desc": "The model nonlinear threshold is composed of terms inferred from linear and nonlinear simulations, for which the terms are products of field-line averages of well-known metrics that appear in the gyrokinetic equation.",
+   "desc": "The authors model thresholds, growth rates and heat flux of localized turbulence modes in tokamaks using geometry and simulations.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.45662",
    "dt": "Dec 28",
@@ -390,7 +390,7 @@
   {
    "n": 25,
    "title": "Physics-Informed AI and Stochastic Hybrid Systems for Early Contingency Detection in Data Center-Integrated Power Grids",
-   "desc": "This paper proposes a physics-informed spatio-temporal graph neural network method for early detection, identification and risk assessment of contingencies.",
+   "desc": "A physics-informed graph neural network aims to detect and assess power-grid contingencies early in grids integrated with data centers.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.43933",
    "dt": "Dec 27",
@@ -406,7 +406,7 @@
   {
    "n": 26,
    "title": "Quantile Models of Outage Share at Grid-Monitored Sites: Predictability Ceiling and Matched-Control Cold-Start Evaluation",
-   "desc": "We report these misses and give a short checklist for claims about new sites.",
+   "desc": "The study tests how well a site's own power records predict outages over the next 12 to 24 hours, including at new sites with little history.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.43954",
    "dt": "Dec 27",
@@ -422,7 +422,7 @@
   {
    "n": 27,
    "title": "Global Maximum Power Point Tracking for Photovoltaic Systems under Partial Shading with Minimal Measurement Sets",
-   "desc": "Experimental results demonstrate that the proposed method significantly reduces the measurement sets required for GMPPT.",
+   "desc": "The proposed method reduces the measurements needed to find the maximum power point of partially shaded photovoltaic systems.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46014",
    "dt": "Dec 29",
@@ -438,7 +438,7 @@
   {
    "n": 28,
    "title": "A roadmap for laser-plasma acceleration of spin-polarized protons and electrons",
-   "desc": "High-energy, spin-polarized particle beams are relevant for many physics applications, ranging from nuclear physics to polarized fusion.",
+   "desc": "The authors outline a roadmap for using laser-plasma accelerators to produce high-energy spin-polarized protons and electrons for nuclear physics and polarized fusion.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47096",
    "dt": "Dec 29",
@@ -454,7 +454,7 @@
   {
    "n": 29,
    "title": "Explainable and Reproducible Heat Transfer Models for Stacked Memory with Decentralized Topology",
-   "desc": "Structure functions read the heat path of stacked memory from a measured step response.",
+   "desc": "The paper develops explainable and reproducible models of heat transfer in stacked memory from measured thermal responses.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46333",
    "dt": "Dec 29",
@@ -470,7 +470,7 @@
   {
    "n": 30,
    "title": "Do Physical World Models Get Interventions Right? Exact Counterfactual Tests in Fission and Fusion",
-   "desc": "World models are often selected by forecast error on held-out trajectories, yet are used to predict what happens when actions change.",
+   "desc": "Fission-reactor and tokamak simulations test whether physical world models correctly predict the effects of changing actions.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.43794",
    "dt": "Dec 27",
@@ -486,7 +486,7 @@
   {
    "n": 31,
    "title": "No free lunch: what Willow's error-correction data teach about scaling",
-   "desc": "I propose a simple rule for that limit from two measured numbers.",
+   "desc": "A reanalysis of three public error-correction runs on Google's Willow processors identifies two problems missing from estimates for scaling up quantum computers.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46505",
    "dt": "Dec 29",
@@ -518,7 +518,7 @@
   {
    "n": 33,
    "title": "Exponential Predictive Advantage of Qubits over Bits",
-   "desc": "We draw the questions independently from a known distribution common to all labelling rules and training samples.",
+   "desc": "The authors show that a learner retaining a small number of qubits can exponentially outperform a classical learner on cumulative prediction questions.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47071",
    "dt": "Dec 29",
@@ -582,7 +582,7 @@
   {
    "n": 37,
    "title": "Small sublogarithmic magic-state distillation codes in prime dimension",
-   "desc": "In this work, we show that such codes can be small.",
+   "desc": "The paper constructs small magic-state distillation codes in prime dimensions for quantum error correction.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47101",
    "dt": "Dec 29",
@@ -645,8 +645,8 @@
   },
   {
    "n": 41,
-   "title": "100% Meissner diamagnetism in zero-field cooled highly compressed Pr$_4$Ni$_3$O$_{10}$",
-   "desc": "Finally, we invite the scientific community to develop detailed instructions regarding methods and procedures, and to clearly define the respective limitations of each method, concerning data obtained from experiments on the…",
+   "title": "100% Meissner diamagnetism in zero-field cooled highly compressed Pr4Ni3O10",
+   "desc": "The authors report complete Meissner diamagnetism in a highly compressed praseodymium nickelate cooled without an applied magnetic field.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46126",
    "dt": "Dec 29",
@@ -678,7 +678,7 @@
   {
    "n": 43,
    "title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
-   "desc": "Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations.",
+   "desc": "DPA4-OpenMD is a universal machine-learning interatomic potential for finite-temperature molecular dynamics across different materials.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46237",
    "dt": "Dec 29",
@@ -694,7 +694,7 @@
   {
    "n": 44,
    "title": "PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design",
-   "desc": "We show this on PhotonBench, a set of 64 silicon-photonic design tasks that range from one ring resonator to a routed multi-channel chip.",
+   "desc": "PhotonBench evaluates whether a single language-model call can replace many simulations across 64 silicon-photonic design tasks.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46612",
    "dt": "Dec 29",
@@ -726,7 +726,7 @@
   {
    "n": 46,
    "title": "Effective $k \\cdot p$ Theory for Hexagonal SiGe from First Principles",
-   "desc": "Microscopic calculations also reveal a strongly anisotropic Zeeman effect, with the longitudinal hole $g$-factor magnitude decreasing from approximately 21.0 in pristine 2H-Ge to 3.8 at $x_{\\mathrm{Si}} = 0.375$.",
+   "desc": "The authors derive a model of the electronic and optical properties of germanium-rich hexagonal silicon-germanium alloys from first-principles calculations.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46841",
    "dt": "Dec 29",
@@ -742,7 +742,7 @@
   {
    "n": 47,
    "title": "Do back-reaction forces matter for charge-carrier transport in halide perovskites?",
-   "desc": "We find that all three methods yield similar transport properties, including the magnitude and temperature dependence of the mobility, with even closer agreement for dispersive phonons.",
+   "desc": "Simulations assess whether forces exerted by charge carriers on the crystal lattice affect charge transport in halide perovskites.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46339",
    "dt": "Dec 29",
@@ -758,7 +758,7 @@
   {
    "n": 48,
    "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
-   "desc": "We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported.",
+   "desc": "An audit of a widely used superconductivity dataset examines ambiguous labels and how training data affect predictions of superconducting transition temperatures.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.47067",
    "dt": "Dec 29",
@@ -806,7 +806,7 @@
   {
    "n": 51,
    "title": "Next-Gen Car Manufacturing: Optimizing with Deep Reinforcement Learning and Digital Twins",
-   "desc": "Beyond that, we show that following the manufacturer's rule set can hinder the learning process and a reward function based on a digital twin improves the production performance.",
+   "desc": "The authors use deep reinforcement learning and digital twins to improve the sequencing of cars on automotive final assembly lines.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.43745",
    "dt": "Dec 27",
@@ -854,7 +854,7 @@
   {
    "n": 54,
    "title": "Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation",
-   "desc": "Furthermore, we show how accuracy increases with increasing assimilation data and how severe sparsity is handled.",
+   "desc": "A physics-informed model reconstructs the state of carbon-fibre fabric during composite forming, reducing prediction error at unseen locations by 81.6%.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.33648",
    "dt": "Dec 20",
@@ -870,7 +870,7 @@
   {
    "n": 55,
    "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
-   "desc": "Our findings show that retraining is essential for maintaining accuracy even when training data is significantly reduced.",
+   "desc": "The study finds that regularly retraining demand forecasts for industrial compressed-air systems maintains accuracy even with much less training data.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.45444",
    "dt": "Dec 28",
@@ -886,7 +886,7 @@
   {
    "n": 56,
    "title": "Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
-   "desc": "None of the three pre-registered claims holds: on this dataset the full ontology shows no detectable gain over its names.",
+   "desc": "Across five small language models converting production logs into knowledge graphs, a full manufacturing ontology showed no detectable gain over providing only its names.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.34915",
    "dt": "Dec 21",
@@ -950,7 +950,7 @@
   {
    "n": 60,
    "title": "Stronger Baselines for Text-Guided Protein Design",
-   "desc": "These baselines demonstrate the ease of satisfying existing computational criteria.",
+   "desc": "The authors establish stronger baseline methods for designing protein sequences from natural-language descriptions of desired functions.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.46659",
    "dt": "Dec 29",
@@ -982,7 +982,7 @@
   {
    "n": 62,
    "title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
-   "desc": "Viewing all peptides collectively as a physicochemical space embedded in a topological geometric space, we aim to comprehend its global structure and best utilize otherwise isolated observations.",
+   "desc": "The paper proposes sampling methods for predicting the physical and chemical properties of short peptides made of four or five amino acids.",
    "src": "arXiv",
    "url": "https://arxiv.org/abs/2612.45901",
    "dt": "Dec 28",
