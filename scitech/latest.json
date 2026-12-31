@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_at": "2026-12-30T20:18:38-0500",
+ "updated_at": "2026-12-30T21:16:15-0500",
  "built_at": "2026-12-30T05:31:39-0500",
  "stories": [
   {
@@ -1889,6 +1889,20 @@
    "img": "f050ff7967.jpg",
    "id": "uf050ff7967",
    "added_at": "2026-12-30T16:22:47-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 136,
+   "title": "Demand surges, but hurdles persist. How far can China’s chip drive go in 2027?",
+   "desc": "China’s semiconductor self-sufficiency drive is entering a pivotal phase in 2027, as tightening US export controls force local tech firms to rely more heavily on domestic chips. While Beijing’s push is helping local suppliers capture a larger market share in sectors including artificial intelligence",
+   "src": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
+   "dt": "Dec 30",
+   "img": "9368b1678b.jpg",
+   "id": "u9368b1678b",
+   "added_at": "2026-12-30T21:16:15-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"
