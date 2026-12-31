@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_at": "2026-12-30T21:16:15-0500",
+ "updated_at": "2026-12-30T22:18:07-0500",
  "built_at": "2026-12-30T05:31:39-0500",
  "stories": [
   {
@@ -917,6 +917,22 @@
   },
   {
    "n": 58,
+   "title": "Return on Technology: A TOGAF-Aligned Reference Architecture for AI-Enabled Digital Twins and Green Energy-as-a-Service",
+   "desc": "Digitalisation of energy systems has become a matter of statutory obligation as much as of commercial strategy. European Union law sets binding 2030 targets for renewable penetration and energy efficiency, requires interoperable access to machine-generated dat",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.47982",
+   "dt": "Dec 30",
+   "img": "",
+   "id": "u6b7bb53e43",
+   "added_at": "2026-12-30T22:18:07-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 59,
    "title": "A high-performance language neuroprosthesis using precentral gyrus activity",
    "desc": "We developed a prototype language neuroprosthesis in a participant with dysarthria due to ALS and intact language.",
    "src": "arXiv",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
    "desc": "We introduce TalkFold, allowing frontier large language models (LLMs) to control pretrained predictors from natural language without training.",
    "src": "arXiv",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
    "desc": "To address this, we introduce EpiFlow, a framework for target-conditioned epitope design that integrates discrete flow matching based on protein language models (PLMs) with post-training preference alignment.",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "Stronger Baselines for Text-Guided Protein Design",
    "desc": "The authors establish stronger baseline methods for designing protein sequences from natural-language descriptions of desired functions.",
    "src": "arXiv",
@@ -980,7 +996,7 @@
    "topic": ""
   },
   {
-   "n": 62,
+   "n": 63,
    "title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
    "desc": "Experiments on two human PPI datasets show that SALF consistently achieves superior overall performance over six representative baselines across both cold-start tasks.",
    "src": "arXiv",
@@ -996,7 +1012,7 @@
    "topic": ""
   },
   {
-   "n": 63,
+   "n": 64,
    "title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
    "desc": "The paper proposes sampling methods for predicting the physical and chemical properties of short peptides made of four or five amino acids.",
    "src": "arXiv",
@@ -1012,7 +1028,7 @@
    "topic": ""
   },
   {
-   "n": 64,
+   "n": 65,
    "title": "Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization",
    "desc": "We further develop Stepwise Group Relative Policy Optimization (Stepwise GRPO), which combines trajectory-level evaluation with fine-grained feedback on individual medication edits to improve credit assignment.",
    "src": "arXiv",
@@ -1028,7 +1044,7 @@
    "topic": ""
   },
   {
-   "n": 65,
+   "n": 66,
    "title": "Towards Free-Breathing 3D Ultrasound Imaging: A Respiratory Motion-Aware Robotic Framework",
    "desc": "In this work, we present a respiratory motion-aware robotic US framework towards free-breathing three-dimensional (3D) imaging.",
    "src": "arXiv",
@@ -1044,7 +1060,7 @@
    "topic": ""
   },
   {
-   "n": 66,
+   "n": 67,
    "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
    "desc": "We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV.",
    "src": "arXiv",
@@ -1060,7 +1076,7 @@
    "topic": ""
   },
   {
-   "n": 67,
+   "n": 68,
    "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
    "desc": "We present a method that removes demographic information from a text classifier trained on patient diagnostic codes to predict length of stay, while aiming to preserve its predictive utility.",
    "src": "arXiv",
