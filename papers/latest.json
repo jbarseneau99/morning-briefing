@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "updated_at": "2026-12-31T20:22:51-0500",
+ "updated_at": "2026-12-31T21:25:44-0500",
  "built_at": "2026-12-31T05:32:45-0500",
  "stories": [
   {
@@ -821,6 +821,22 @@
   },
   {
    "n": 52,
+   "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+   "desc": "Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts. We study an alternative in which the model writes its tool c",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.49260",
+   "dt": "Dec 30",
+   "img": "",
+   "id": "ue89bd79f34",
+   "added_at": "2026-12-31T21:25:44-0500",
+   "new": true,
+   "cat": "Manufacturing",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 53,
    "title": "CellCodex: An LLM-Based Virtual Cell for Genetic and Pharmacological Perturbations",
    "desc": "CellCodex is a language-model-based virtual cell for predicting how genetic changes and drugs alter gene activity.",
    "src": "arXiv",
@@ -836,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 54,
    "title": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
    "desc": "An adaptive loop of NMR experiments resolves ambiguities between molecular structures proposed by AI models.",
    "src": "arXiv",
@@ -852,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 55,
    "title": "Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses",
    "desc": "A causality-inspired model predicts synthetic-lethal interactions in human cancers to support targeted cancer therapy.",
    "src": "arXiv",
@@ -868,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 56,
    "title": "Commutative Algebra Uncovers Pathogens across Viruses and Bacteria",
    "desc": "An alignment-free mathematical framework compares genomes across viruses and bacteria of very different sizes.",
    "src": "arXiv",
@@ -884,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 57,
    "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
    "desc": "A new benchmark tests whether DNA language models can distinguish similar and repeated regions of the human genome.",
    "src": "arXiv",
@@ -900,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 58,
    "title": "Recovering variant-effect signals beyond protein language model likelihood",
    "desc": "The method improves prediction of genetic variant effects beyond the likelihood scores of protein language models.",
    "src": "arXiv",
@@ -916,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 59,
    "title": "Toward Default Mode Network Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder",
    "desc": "The paper investigates choosing the frequency of noninvasive vagus nerve stimulation for depression using brain-connectivity information.",
    "src": "arXiv",
@@ -932,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 60,
    "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
    "desc": "An in-context calibration method decodes movement from brain activity across different individuals, tasks and species.",
    "src": "arXiv",
@@ -948,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 60,
+   "n": 61,
    "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
    "desc": "Targeted experiments reveal differences between competing neural-network models of the human visual cortex.",
    "src": "arXiv",
@@ -964,7 +980,7 @@
    "topic": ""
   },
   {
-   "n": 61,
+   "n": 62,
    "title": "A Mathematical Model of Cell Navigation Through Confining Matrix via Protrusion-Based Mechanosensing",
    "desc": "A mathematical model describes how cells use extending and retracting protrusions to navigate through confined tissue-like matrices.",
    "src": "arXiv",
