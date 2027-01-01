@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated_at": "2027-01-01T13:18:19-0500",
+ "updated_at": "2027-01-01T14:20:11-0500",
  "built_at": "2027-01-01T05:35:16-0500",
  "stories": [
   {
@@ -1573,6 +1573,20 @@
   },
   {
    "n": 113,
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "desc": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+   "src": "Ars Technica",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "dt": "Jan 1",
+   "img": "fad64511b3.jpg",
+   "id": "ufad64511b3",
+   "added_at": "2027-01-01T14:20:11-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Quantum"
+  },
+  {
+   "n": 114,
    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
    "desc": "Samsung, imec and ASML demonstrated curved chip interconnects at an 18 nm pitch using high-NA EUV lithography.",
    "src": "Tom's Hardware",
@@ -1586,7 +1600,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 114,
+   "n": 115,
    "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
    "desc": "SK Hynix is developing denser cross-point memory intended to fill the gap between DRAM and NAND.",
    "src": "DigiTimes",
@@ -1600,7 +1614,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 115,
+   "n": 116,
    "title": "South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps",
    "desc": "Three South Korean organizations demonstrated a hybrid edge AI chip designed to adapt to changing models.",
    "src": "DigiTimes",
@@ -1614,7 +1628,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 116,
+   "n": 117,
    "title": "ETH Zurich Framework Delivers Up To 2.0× Faster GEMM On Tile-Based Accelerators",
    "desc": "ETH Zurich developed an automated framework that makes matrix multiplication up to twice as fast on tile-based accelerators.",
    "src": "Quantum Zeitgeist",
@@ -1628,7 +1642,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 117,
+   "n": 118,
    "title": "Will Chinese tech giants keep going with their massive AI spending in 2027?",
    "desc": "Chinese tech giants’ massive spending spree on artificial intelligence – estimated by global equity research firm Bernstein to be US$174 billion in 2026 – is expected to reach a turning point in 2027, as uncertainty over how strictly the US will enforce new curbs on overseas chip access leaves analy",
    "src": "South China Morning Post",
@@ -1642,7 +1656,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "The rise of the alt AI accelerators",
    "desc": "Nothing like a GPU shortage to focus minds and open pockets",
    "src": "The Register",
@@ -1656,7 +1670,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
    "desc": "The company also expects “limited” impact from the US semiconductor export controls.",
    "src": "The Straits Times",
@@ -1670,7 +1684,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan ",
    "desc": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
    "src": "Tomshardware",
@@ -1684,7 +1698,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "Taiwan president says ‘Taiwan is Taiwan, China is China’ after Trump remark",
    "desc": "Lai also pointed to investments by TSMC in the US as proof of Taiwan’s separate status from China.",
    "src": "The Straits Times",
@@ -1698,7 +1712,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
    "desc": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRA",
    "src": "IEEE Spectrum",
