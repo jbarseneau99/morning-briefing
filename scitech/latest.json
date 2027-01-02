@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "updated_at": "2027-01-02T05:36:32-0500",
+ "updated_at": "2027-01-02T07:23:51-0500",
  "built_at": "2027-01-02T05:36:32-0500",
  "stories": [
   {
@@ -579,6 +579,20 @@
   },
   {
    "n": 42,
+   "title": "Turkish Investment Funds Collapse Creates a Headache for Erdogan",
+   "desc": "Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.",
+   "src": "The New York Times",
+   "url": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html",
+   "dt": "Jan 2",
+   "img": "",
+   "id": "u7559ba32bf",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Investments and deals",
+   "sub": "Public markets & IPOs"
+  },
+  {
+   "n": 43,
    "title": "Forge Nano Secures $250M Pentagon Loan to Build Drone and Military EV Batteries",
    "desc": "Forge Nano secured a $250 million Pentagon loan to triple the capacity of its North Carolina drone-battery plant.",
    "src": "The Robotics Media",
@@ -592,7 +606,7 @@
    "sub": "Government contracts"
   },
   {
-   "n": 43,
+   "n": 44,
    "title": "CERN may have just uncovered the hidden structure of empty space",
    "desc": "CERN researchers may have found the first evidence of a long-predicted property of empty space at the Large Hadron Collider.",
    "src": "ScienceDaily",
@@ -606,7 +620,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 44,
+   "n": 45,
    "title": "A Hot Active Star is Sucking the Gas Away from its Planet",
    "desc": "Astronomers observed a young, active star stripping gas from its newborn planet with stellar winds.",
    "src": "Universe Today",
@@ -620,7 +634,7 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 45,
+   "n": 46,
    "title": "Cats always land on their feet — here's the physics behind why",
    "desc": "A physicist explains the biomechanics and physics that allow falling cats to turn and land on their feet.",
    "src": "Live Science",
@@ -634,7 +648,105 @@
    "sub": "Physics & Astronomy"
   },
   {
-   "n": 46,
+   "n": 47,
+   "title": "Four new year wildlife walks in Lincolnshire",
+   "desc": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+   "dt": "Jan 2",
+   "img": "dc24c9150e.jpg",
+   "id": "udc24c9150e",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 48,
+   "title": "Farming in Northern Ireland: Turbulent times - but what's ahead in 2027?",
+   "desc": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+   "dt": "Jan 2",
+   "img": "e252903331.jpg",
+   "id": "ue252903331",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 49,
+   "title": "How to build habits that actually last",
+   "desc": "Psychologists weigh in on how to build good habits and eliminate bad ones in 2027",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/how-to-build-habits-that-actually-last/",
+   "dt": "Jan 2",
+   "img": "b2ba257791.jpg",
+   "id": "ub2ba257791",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 50,
+   "title": "Solar eclipse and shooting stars: Celestial highlights for 2027",
+   "desc": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "dt": "Jan 1",
+   "img": "00078afc11.jpg",
+   "id": "u00078afc11",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 51,
+   "title": "Will there ever be an eighth row of the periodic table?",
+   "desc": "Scientists once thought adding an eighth row to the periodic table was impossible. Now, they say it's just a matter of time.",
+   "src": "Live Science",
+   "url": "https://www.livescience.com/chemistry/will-there-ever-be-an-eighth-row-of-the-periodic-table",
+   "dt": "Jan 2",
+   "img": "1d3c87dca3.jpg",
+   "id": "u1d3c87dca3",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 52,
+   "title": "Math Puzzle: Solution for a new year",
+   "desc": "Crack a worn-out combination lock in this math puzzle",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/math-puzzle-solution-year/",
+   "dt": "Jan 2",
+   "img": "3baec7df0d.jpg",
+   "id": "u3baec7df0d",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 53,
+   "title": "10 biggest space missions to look out for in 2027 — as China and the US race to the moon",
+   "desc": "Next year is shaping up to be an important time for space exploration, so let's look ahead to the biggest space missions coming in 2027.",
+   "src": "Live Science",
+   "url": "https://www.livescience.com/space/space-exploration/artemis-iii-to-change-7-the-biggest-space-missions-coming-in-2027",
+   "dt": "Jan 1",
+   "img": "b3e68ee182.jpg",
+   "id": "ub3e68ee182",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Physics & Astronomy"
+  },
+  {
+   "n": 54,
    "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
    "desc": "Scientists identified two types of brain cells with altered gene activity in people with depression.",
    "src": "ScienceDaily",
@@ -648,7 +760,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 47,
+   "n": 55,
    "title": "Timing is everything in new cancer vaccine design",
    "desc": "Researchers found that the timing of exposure to a cancer vaccine affects how well it trains the immune system.",
    "src": "Medical Xpress",
@@ -662,7 +774,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 48,
+   "n": 56,
    "title": "A natural molecule could help you lose weight without losing the joy of eating",
    "desc": "Researchers discovered a previously unknown appetite-regulating system that could lead to new weight-loss drugs.",
    "src": "ScienceDaily",
@@ -676,7 +788,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 49,
+   "n": 57,
    "title": "Bacterial debris can reset cells' internal clocks",
    "desc": "Debris from bacteria can reset the internal clocks of cells, with different cell types responding differently.",
    "src": "Ars Technica",
@@ -690,7 +802,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 50,
+   "n": 58,
    "title": "Calcifications in body tissues driven by universal pathology",
    "desc": "Researchers found a common disease process behind calcium deposits in the kidneys, heart and breast tissue.",
    "src": "Medical Xpress",
@@ -704,7 +816,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 51,
+   "n": 59,
    "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
    "desc": "People who avoided high blood pressure, diabetes and smoking in midlife lived nearly 13 more years without dementia.",
    "src": "ScienceDaily",
@@ -718,7 +830,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 52,
+   "n": 60,
    "title": "A natural compound in green tea may help build muscle and fight fat",
    "desc": "Scientists found that a compound in green tea activates a gut-brain signalling pathway linked to muscle and fat.",
    "src": "ScienceDaily",
@@ -732,7 +844,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 53,
+   "n": 61,
    "title": "New imaging technology spots genes that shape soybean roots",
    "desc": "A new imaging technique identified genes that shape the roots of soybean plants.",
    "src": "Phys.org",
@@ -746,7 +858,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 54,
+   "n": 62,
    "title": "The molecular flexibility of 'good' cholesterol offers new clues about its function in familial hypercholesterolemia",
    "desc": "A study of how flexible high-density lipoprotein is suggests high levels of so-called good cholesterol do not always indicate lower risk.",
    "src": "Medical Xpress",
@@ -760,7 +872,7 @@
    "sub": "Biology & Medicine"
   },
   {
-   "n": 55,
+   "n": 63,
    "title": "Why the world’s best coffee could taste worse in the future",
    "desc": "Rising nighttime temperatures and drought could make high-quality coffee less flavourful.",
    "src": "ScienceDaily",
@@ -774,7 +886,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 56,
+   "n": 64,
    "title": "Thirsty trees sway differently, camera footage shows",
    "desc": "Camera networks along highways and ski slopes showed that trees sway differently when they lack water.",
    "src": "Live Science",
@@ -788,7 +900,7 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 57,
+   "n": 65,
    "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
    "desc": "Alpine ski resorts are building new lifts as warming reduces snow cover.",
    "src": "The New York Times",
@@ -802,7 +914,21 @@
    "sub": "Earth & Climate"
   },
   {
-   "n": 58,
+   "n": 66,
+   "title": "India’s Darjeeling Tea Faces an Uncertain Future",
+   "desc": "Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.",
+   "src": "The New York Times",
+   "url": "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+   "dt": "Jan 2",
+   "img": "",
+   "id": "u1fbe571e34",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Earth & Climate"
+  },
+  {
+   "n": 67,
    "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
    "desc": "Chemists found that direct-current electrosynthesis can be as selective as alternating-current methods.",
    "src": "Phys.org",
@@ -816,7 +942,7 @@
    "sub": "Materials & Chemistry"
   },
   {
-   "n": 59,
+   "n": 68,
    "title": "Why Amazon Keeps Paying SpaceX to Launch Its Starlink Rival",
    "desc": "Amazon is preparing another Falcon 9 launch of 24 satellites for its Leo internet network, using rival SpaceX as its launch provider.",
    "src": "TeslaNorth",
@@ -830,7 +956,7 @@
    "sub": "Space"
   },
   {
-   "n": 60,
+   "n": 69,
    "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
    "desc": "Space.com surveys twelve major space missions planned for 2027, including Artemis III, Starship and Blue Moon.",
    "src": "Space.com",
@@ -844,7 +970,119 @@
    "sub": "Space"
   },
   {
-   "n": 61,
+   "n": 70,
+   "title": "APOD: 2027 January 2 - Galaxies in Space - NASA Science",
+   "desc": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written ",
+   "src": "NASA",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+   "dt": "Jan 2",
+   "img": "f2a2d7621d.jpg",
+   "id": "uf2a2d7621d",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 71,
+   "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+   "desc": "Israel reportedly targeted Supreme Leader Ayatollah Mojtaba Khamenei and other senior leaders.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/middle-east/trump-says-us-and-israel-have-launched-joint-campaign-against-iran",
+   "dt": "Jan 1",
+   "img": "ea701af705.jpg",
+   "id": "uea701af705",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 72,
+   "title": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting ",
+   "desc": "Pragya Singha Roy / Livemint : The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation — The Indian government has granted satellite communication licences to Starlink, Reliance Jio and OneWeb, cl",
+   "src": "Techmeme",
+   "url": "https://www.techmeme.com/270102/p1#a270102p1",
+   "dt": "Jan 2",
+   "img": "94d36b6ec4.jpg",
+   "id": "u94d36b6ec4",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 73,
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "desc": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "src": "Marketwatch",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "dt": "Jan 1",
+   "img": "",
+   "id": "u5178acfc95",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 74,
+   "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+   "desc": "Elon Musk said Thursday that SpaceX will not restrict users from deploying its newly released Grok 5 beta model for competing artificial intelligence research, positioning the launch against rival labs tightening limits on how their systems can be used to build other models.",
+   "src": "Businessinsider",
+   "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+   "dt": "Jan 1",
+   "img": "cdf2e25dcc.jpg",
+   "id": "ucdf2e25dcc",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 75,
+   "title": "SpaceX Likely to Buy Vercel – Get Better Coding – NextBigFuture.com",
+   "desc": "Grok 5 is the brain that writes the code. SpaceX has Grok Build which is the tool developers sit in while they build. Millions of developers press a button on Vercel and their app is suddenly live for the whole world. Vercel makes Next.js, the framework a huge share of the web is built on. ... Read ",
+   "src": "Nextbigfuture",
+   "url": "https://www.nextbigfuture.com/2027/01/spacex-likely-to-buy-vercel-get-better-coding.html",
+   "dt": "Jan 1",
+   "img": "",
+   "id": "ud03d442331",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 76,
+   "title": "Canadian astronaut calls for more collaboration in 2027 | CBC News",
+   "desc": "Canadian astronaut Joshua Kutryk is entering the new year with a new challenge: shaving his beard aboard the International Space Station.",
+   "src": "CBC",
+   "url": "https://www.cbc.ca/news/canada/edmonton/cda-space-kutryk-9.7478903?cmp=rss",
+   "dt": "Jan 1",
+   "img": "1aa000e44f.jpg",
+   "id": "u1aa000e44f",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 77,
+   "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid b",
+   "desc": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
+   "src": "Space.com",
+   "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+   "dt": "Jan 1",
+   "img": "4fafa88243.jpg",
+   "id": "u4fafa88243",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Space"
+  },
+  {
+   "n": 78,
    "title": "Arcee AI releases open-weight Neo-Flash and Neo-Lite models",
    "desc": "Arcee AI released Neo-Flash and Neo-Lite, two open-weight base models using a looped, sparsely activated architecture.",
    "src": "Arcee AI",
@@ -858,7 +1096,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 62,
+   "n": 79,
    "title": "China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate",
    "desc": "China’s robotics industry, led by Unitree and AgiBot, is aiming for 100,000 humanoid shipments in 2027.",
    "src": "South China Morning Post",
@@ -872,7 +1110,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 63,
+   "n": 80,
    "title": "Torso 4 humanoid robot puts fluid-driven artificial muscles to work",
    "desc": "The Torso 4 humanoid robot uses fluid-powered artificial muscles instead of conventional electric motors.",
    "src": "Interesting Engineering",
@@ -886,7 +1124,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 64,
+   "n": 81,
    "title": "Apodex releases Flash 1.0 foundation model for scientific research",
    "desc": "Apodex released Flash 1.0, a foundation model trained from scratch for scientific research.",
    "src": "PR Newswire",
@@ -900,7 +1138,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 65,
+   "n": 82,
    "title": "Tesla AI Chief Mocks Theory That Optimus Soccer Video Shows Humans",
    "desc": "Tesla’s AI chief dismissed claims that a video of Optimus robots playing soccer showed people in costumes.",
    "src": "Eletric Vehicles",
@@ -914,7 +1152,49 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 66,
+   "n": 83,
+   "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+   "desc": "Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.",
+   "src": "The New York Times",
+   "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+   "dt": "Jan 2",
+   "img": "",
+   "id": "u5e84b80df5",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 84,
+   "title": "Opinion: Canada may be the rare island of calm as 2027 puts all the world in a rage",
+   "desc": "In a time of economic and political volatility, our challenges seem relatively manageable",
+   "src": "The Globe and Mail",
+   "url": "https://www.theglobeandmail.com/business/commentary/article-canada-island-of-calm-ai-inflation/",
+   "dt": "Jan 2",
+   "img": "6b3640e724.jpg",
+   "id": "u6b3640e724",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 85,
+   "title": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
+   "desc": "AI note-taking company Plaud has confirmed that an unauthorized party accessed customer audio recordings, transcripts, and AI-generated summaries stored in its cloud infrastructure.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore",
+   "dt": "Dec 31",
+   "img": "902c4e3901.jpg",
+   "id": "u902c4e3901",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "AI & Robotics"
+  },
+  {
+   "n": 86,
    "title": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
    "desc": "Japan is using subsidies to accelerate perovskite solar cells, a next-generation photovoltaic material.",
    "src": "pv magazine",
@@ -928,7 +1208,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 67,
+   "n": 87,
    "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
    "desc": "Data centers are rethinking power distribution and using solid-state transformers as AI hardware moves to higher voltages.",
    "src": "The Register",
@@ -942,7 +1222,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 68,
+   "n": 88,
    "title": "New reactor process converts methane into lower-emission hydrogen and valuable graphite",
    "desc": "A reactor process turns methane into hydrogen and graphitized carbon, with modeled reductions in emissions.",
    "src": "The Brighter Side of News",
@@ -956,7 +1236,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 69,
+   "n": 89,
    "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
    "desc": "India installed a record 35.2 GW of solar power in the first nine months of 2026 as domestic manufacturing expanded.",
    "src": "pv magazine",
@@ -970,7 +1250,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 70,
+   "n": 90,
    "title": "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
    "desc": "Germany finalized grid fees for batteries, setting a capacity charge from 2029 and a deadline that affects investment decisions.",
    "src": "pv magazine",
@@ -984,7 +1264,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 71,
+   "n": 91,
    "title": "Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum",
    "desc": "Brazil’s utility-scale solar market slowed in 2026 as power curtailment and financing costs rose, while energy storage gained ground.",
    "src": "pv magazine",
@@ -998,7 +1278,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 72,
+   "n": 92,
    "title": "New York Veto’d Plug-In Solar. Is It Dangerous?",
    "desc": "New York vetoed legislation on plug-in solar kits, which can lower electricity bills but raise safety concerns.",
    "src": "The New York Times",
@@ -1012,7 +1292,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 73,
+   "n": 93,
    "title": "Navy plasma blasting strips submarine paint in shipboard first",
    "desc": "The US Navy used plasma blasting aboard a submarine for the first time to strip paint from equipment.",
    "src": "Interesting Engineering",
@@ -1026,7 +1306,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 74,
+   "n": 94,
    "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
    "desc": "Greece installed a record 2.9 GW of solar power in the first ten months of 2026, though curtailment reduced revenue.",
    "src": "pv magazine",
@@ -1040,7 +1320,21 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 75,
+   "n": 95,
+   "title": "US and Israel launch wave of strikes on Iran as Tehran retaliates with attacks around region",
+   "desc": "The United States military dropped its largest non-nuclear bomb on Iran on Friday night during a renewed wave of joint U.S.-Israeli airstrikes, according to U.S. officials.",
+   "src": "BBC",
+   "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t?post=asset:5b0d6ebe-29a8-4019-b460-e6f850e4124e",
+   "dt": "Jan 1",
+   "img": "4fd2ef390b.jpg",
+   "id": "u4fd2ef390b",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Energy & Nuclear"
+  },
+  {
+   "n": 96,
    "title": "Ojanvu unveils 336-qubit quantum computer",
    "desc": "India’s Ojanvu Quantum Labs launched Planck 2, a room-temperature photonic quantum computer with 336 programmable qubits, on a public cloud.",
    "src": "The Hans India",
@@ -1054,7 +1348,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 76,
+   "n": 97,
    "title": "Multi-ion optical clocks reach 17-digit precision in new study",
    "desc": "Researchers built optical clocks using calcium and strontium ions that measure frequency ratios to 17 digits of precision.",
    "src": "Interesting Engineering",
@@ -1068,7 +1362,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 77,
+   "n": 98,
    "title": "Quantum Computing Weekly Round-Up: Week Ending January 1, 2027",
    "desc": "NIST and five US agencies moved post-quantum cryptography deadlines earlier, and Rigetti delivered a 108-qubit system to India.",
    "src": "The Qubit Report",
@@ -1082,7 +1376,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 78,
+   "n": 99,
    "title": "Chinese team demos experimental lithography with 4 nm features",
    "desc": "A Chinese research team demonstrated experimental lithography that patterns 4-nanometre features using a diffuse electron beam.",
    "src": "Interesting Engineering",
@@ -1096,7 +1390,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 79,
+   "n": 100,
    "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
    "desc": "Apex Compute added super-resolution and ray reconstruction to its free AI graphics upscaling alternative to Nvidia’s DLSS.",
    "src": "Tom's Hardware",
@@ -1105,6 +1399,34 @@
    "img": "",
    "id": "ub9ebbf6961",
    "added_at": "2027-01-02T05:36:02-05:00",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 101,
+   "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 ",
+   "desc": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+   "dt": "Jan 1",
+   "img": "05b5244a14.jpg",
+   "id": "u05b5244a14",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Technology & Engineering",
+   "sub": "Semiconductors"
+  },
+  {
+   "n": 102,
+   "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still g",
+   "desc": "A modded GeForce RTX 2080 Ti now packs 22GB of VRAM, beating the GeForce RTX 5080, and matches the GeForce RTX 5060 Ti's 4,608 CUDA cores.",
+   "src": "Tomshardware",
+   "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+   "dt": "Jan 1",
+   "img": "2a2d76c7ce.jpg",
+   "id": "u2a2d76c7ce",
+   "added_at": "2027-01-02T07:23:51-0500",
    "new": true,
    "cat": "Technology & Engineering",
    "sub": "Semiconductors"

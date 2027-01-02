@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "updated_at": "2027-01-02T05:36:32-0500",
+ "updated_at": "2027-01-02T07:23:51-0500",
  "built_at": "2027-01-02T05:36:32-0500",
  "stories": [
   {
@@ -469,6 +469,22 @@
   },
   {
    "n": 30,
+   "title": "Generalized Rayleigh high-frequency theory for the 2D Helmholtz equation in a half-space subject to a radiation condition at infinity and a Dirichlet condition on 1D periodically-uneven boundaries II. Numerical results",
+   "desc": "My previous contribution generalized Rayleigh's theory of reflection gratings to 1D profiles of general shape. This was based on the use of an outgoing and evanescent plane wave representation of the diffracted field response of the grating to an incoming (pro",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.50843",
+   "dt": "Dec 31",
+   "img": "",
+   "id": "u726b08f0b0",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Energy & Nuclear",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 31,
    "title": "Weather-Dependent Wavelength-Protocol Selection for Satellite Quantum Key Distribution",
    "desc": "Chooses wavelengths and protocols for satellite quantum key distribution according to weather and atmospheric losses.",
    "src": "arXiv",
@@ -484,7 +500,7 @@
    "topic": ""
   },
   {
-   "n": 31,
+   "n": 32,
    "title": "Machine-learning-based characterization and tuning of quantum dot arrays from simulated charge-sensor data",
    "desc": "Uses machine learning on simulated sensor data to automate the characterization and tuning of quantum dot arrays.",
    "src": "arXiv",
@@ -500,7 +516,7 @@
    "topic": ""
   },
   {
-   "n": 32,
+   "n": 33,
    "title": "Deterministic Majorana braiding through quantum-dot-mediated fusion feedback",
    "desc": "Proposes a feedback method for deterministic operations on Majorana modes used in topological quantum computing.",
    "src": "arXiv",
@@ -516,7 +532,7 @@
    "topic": ""
   },
   {
-   "n": 33,
+   "n": 34,
    "title": "Trapped-ion quantum simulation of the traversable wormhole protocol in a sparse SYK model",
    "desc": "Uses trapped ions to simulate a protocol analogous to information transfer through a traversable wormhole.",
    "src": "arXiv",
@@ -532,7 +548,7 @@
    "topic": ""
   },
   {
-   "n": 34,
+   "n": 35,
    "title": "Quantum codes from noncommuting product checks",
    "desc": "Analyzes the size of a class of quantum error-correcting codes built from operations that need not commute.",
    "src": "arXiv",
@@ -548,7 +564,7 @@
    "topic": ""
   },
   {
-   "n": 35,
+   "n": 36,
    "title": "Device-independent quantum key distribution from bound entanglement",
    "desc": "Shows that certain bound entangled states can still produce secure encryption keys without trusting the devices.",
    "src": "arXiv",
@@ -564,7 +580,7 @@
    "topic": ""
   },
   {
-   "n": 36,
+   "n": 37,
    "title": "Criticality enables optimal quantum sensing with noisy detectors",
    "desc": "Studies how quantum systems near a phase transition can improve sensing when detectors are noisy.",
    "src": "arXiv",
@@ -580,7 +596,7 @@
    "topic": ""
   },
   {
-   "n": 37,
+   "n": 38,
    "title": "Quantum Machine Learning through Quantum Jumps with Provable Guarantees",
    "desc": "Introduces quantum machine learning based on quantum jumps, with mathematical guarantees.",
    "src": "arXiv",
@@ -596,7 +612,7 @@
    "topic": ""
   },
   {
-   "n": 38,
+   "n": 39,
    "title": "Data analytics via quantum optimization algorithms",
    "desc": "Applies quantum optimization algorithms to extract correlations from time-resolved measurement data.",
    "src": "arXiv",
@@ -612,7 +628,23 @@
    "topic": ""
   },
   {
-   "n": 39,
+   "n": 40,
+   "title": "Asymptotically optimal sequential unitary transposition",
+   "desc": "How many forward queries to an unknown $d$-dimensional unitary are needed to implement its transpose? We prove that exact deterministic transposition requires $(1/4+o(1))d\\ln d$ sequential queries. Resetting all auxiliary registers raises the minimum to $(1/2+",
+   "src": "arXiv",
+   "url": "https://arxiv.org/abs/2612.51182",
+   "dt": "Dec 31",
+   "img": "",
+   "id": "ued1346ec3d",
+   "added_at": "2027-01-02T07:23:51-0500",
+   "new": true,
+   "cat": "Quantum",
+   "sub": "",
+   "region": "",
+   "topic": ""
+  },
+  {
+   "n": 41,
    "title": "Stable strain-hardening and tensile ductility in metallic glasses by harnessing flow instability",
    "desc": "Reports a bulk zirconium-based metallic glass that stretches under tension and hardens without the usual brittle failure.",
    "src": "Nature",
@@ -628,7 +660,7 @@
    "topic": ""
   },
   {
-   "n": 40,
+   "n": 42,
    "title": "Language models infer atomic structures from multimodal characterization data",
    "desc": "Introduces a benchmark and tests how language models can infer crystal structures from multiple types of materials measurements.",
    "src": "arXiv",
@@ -644,7 +676,7 @@
    "topic": ""
   },
   {
-   "n": 41,
+   "n": 43,
    "title": "Spin fluctuations and superconductive pairing of pyramid trilayer La4Ni3O8 under high pressures",
    "desc": "Investigates why pressure raises the superconducting temperature of a nickelate compound previously reported above 100 K.",
    "src": "arXiv",
@@ -660,7 +692,7 @@
    "topic": ""
   },
   {
-   "n": 42,
+   "n": 44,
    "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
    "desc": "Compares reward designs for AI agents that balance competing objectives in materials design.",
    "src": "arXiv",
@@ -676,7 +708,7 @@
    "topic": ""
   },
   {
-   "n": 43,
+   "n": 45,
    "title": "Writing ferroelastic order with light",
    "desc": "Shows theoretically that changing the polarization of a light pulse can write a chosen structural state into ferroelastic materials.",
    "src": "arXiv",
@@ -692,7 +724,7 @@
    "topic": ""
   },
   {
-   "n": 44,
+   "n": 46,
    "title": "Nonlinear Optical Hallmarks of Layer-Stacking in MoS2 Bilayers",
    "desc": "Identifies optical signatures that distinguish different ways of stacking two-dimensional molybdenum disulfide layers.",
    "src": "arXiv",
@@ -708,7 +740,7 @@
    "topic": ""
   },
   {
-   "n": 45,
+   "n": 47,
    "title": "Brightness and purity optimization in resonantly driven neutral-exciton sources",
    "desc": "Optimizes the brightness and purity of single photons emitted by quantum dots.",
    "src": "arXiv",
@@ -724,7 +756,7 @@
    "topic": ""
   },
   {
-   "n": 46,
+   "n": 48,
    "title": "Manipulating magnetic phases in iron-rhodium with magnetic fields and ultrafast lasers",
    "desc": "Compares how magnetic fields and ultrafast laser pulses change the magnetic state of iron-rhodium.",
    "src": "arXiv",
@@ -740,7 +772,7 @@
    "topic": ""
   },
   {
-   "n": 47,
+   "n": 49,
    "title": "Magnetic-order control of spin and anomalous Hall transport in the layered antiferromagnet EuMn2Bi2",
    "desc": "Predicts how different magnetic arrangements control electrical and spin transport in a layered antiferromagnet.",
    "src": "arXiv",
@@ -756,7 +788,7 @@
    "topic": ""
   },
   {
-   "n": 48,
+   "n": 50,
    "title": "Electrical generation of phonon angular momentum in a chiral conductor",
    "desc": "Shows that a direct electric current can generate angular momentum in lattice vibrations of chiral tellurium.",
    "src": "arXiv",
@@ -772,7 +804,7 @@
    "topic": ""
   },
   {
-   "n": 49,
+   "n": 51,
    "title": "CellRUA: A shared runtime for industrial robot-use agents",
    "desc": "Presents a shared runtime that coordinates industrial robots and AI agents sharing production equipment, tested in a simulated line.",
    "src": "arXiv",
@@ -788,7 +820,7 @@
    "topic": ""
   },
   {
-   "n": 50,
+   "n": 52,
    "title": "Circadian clocks time targets of disease in human brain organoids",
    "desc": "Finds that human brain cells and organoids develop daily rhythms affecting sleep, synaptic signalling and disease-related targets.",
    "src": "Nature",
@@ -804,7 +836,7 @@
    "topic": ""
   },
   {
-   "n": 51,
+   "n": 53,
    "title": "Modulating Néel relaxation for in vivo molecular sensing with magnetic particle imaging",
    "desc": "Develops magnetic nanoprobes that convert biochemical activity into real-time signals for imaging inside living organisms.",
    "src": "Nature",
@@ -820,7 +852,7 @@
    "topic": ""
   },
   {
-   "n": 52,
+   "n": 54,
    "title": "Fine-tuning eat-me signal by phosphatidylserine unsaturation safeguards murine erythroid differentiation",
    "desc": "Shows that the composition of a cell-removal signal protects developing red blood cells in mice.",
    "src": "Nature",
@@ -836,7 +868,7 @@
    "topic": ""
   },
   {
-   "n": 53,
+   "n": 55,
    "title": "Reusable skills for EEG analysis with AI agents",
    "desc": "Provides reusable analysis procedures to help AI agents analyze brain-wave recordings reliably.",
    "src": "arXiv",
@@ -852,7 +884,7 @@
    "topic": ""
   },
   {
-   "n": 54,
+   "n": 56,
    "title": "Incorporating lineage knowledge into single-cell dynamics modelling",
    "desc": "Incorporates cell lineage information to reconstruct how individual cells change over time.",
    "src": "arXiv",
@@ -868,7 +900,7 @@
    "topic": ""
   },
   {
-   "n": 55,
+   "n": 57,
    "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
    "desc": "Examines how brain foundation models can be made more equitable across sex and gender beyond balancing training data.",
    "src": "arXiv",
@@ -884,7 +916,7 @@
    "topic": ""
   },
   {
-   "n": 56,
+   "n": 58,
    "title": "P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction",
    "desc": "Proposes a photonic neuromorphic framework for predicting how strongly drug candidates bind to target proteins.",
    "src": "arXiv",
@@ -900,7 +932,7 @@
    "topic": ""
   },
   {
-   "n": 57,
+   "n": 59,
    "title": "MonoEndoPos: Monocular metric position estimation for tendon-driven endoscopic robots",
    "desc": "Estimates the three-dimensional position of a flexible endoscopic robot using a single camera.",
    "src": "arXiv",
@@ -916,7 +948,7 @@
    "topic": ""
   },
   {
-   "n": 58,
+   "n": 60,
    "title": "Content and context in a computational model of cortical hierarchy",
    "desc": "Models how similarly organized cortical areas perform different computations depending on content and context.",
    "src": "arXiv",
@@ -932,7 +964,7 @@
    "topic": ""
   },
   {
-   "n": 59,
+   "n": 61,
    "title": "An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding",
    "desc": "Presents a solvable model of spiking neurons to explain how populations transmit rapidly changing signals.",
    "src": "arXiv",
