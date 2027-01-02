@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated_at": "2027-01-01T22:22:34-0500",
+ "updated_at": "2027-01-01T23:24:35-0500",
  "built_at": "2027-01-01T05:35:16-0500",
  "stories": [
   {
@@ -1041,6 +1041,20 @@
   },
   {
    "n": 75,
+   "title": "Trump declassifies sensitive intelligence on Iran",
+   "desc": "The White House plans to detail some of the material on Jan 2 as Trump seeks to justify renewing the war.",
+   "src": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/united-states/trump-declassifies-sensitive-intelligence-on-iran",
+   "dt": "Jan 1",
+   "img": "d5cea3f89c.jpg",
+   "id": "ud5cea3f89c",
+   "added_at": "2027-01-01T23:24:35-0500",
+   "new": true,
+   "cat": "Sciences",
+   "sub": "Materials & Chemistry"
+  },
+  {
+   "n": 76,
    "title": "FCC authorizes Starcloud to send 88,000 data center satellites into orbit",
    "desc": "The FCC authorized Starcloud to deploy up to 88,000 satellites for orbital data centres, with a first launch possible in 2028.",
    "src": "GeekWire",
@@ -1054,7 +1068,7 @@
    "sub": "Space"
   },
   {
-   "n": 76,
+   "n": 77,
    "title": "DARPA explores mining asteroids for rocket propellant",
    "desc": "DARPA is investigating asteroid mining as a source of propellant for space travel.",
    "src": "Defense News",
@@ -1068,7 +1082,7 @@
    "sub": "Space"
   },
   {
-   "n": 77,
+   "n": 78,
    "title": "NASA's MAGGIE Mission Enters Phase II Development",
    "desc": "NASA’s MAGGIE concept, a solar-powered aircraft for exploring Mars, entered its second development phase.",
    "src": "Universe Today",
@@ -1082,7 +1096,7 @@
    "sub": "Space"
   },
   {
-   "n": 78,
+   "n": 79,
    "title": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
    "desc": "Voyager 1 resumed sending science data after a 33-day interruption.",
    "src": "Universe Today",
@@ -1096,7 +1110,7 @@
    "sub": "Space"
   },
   {
-   "n": 79,
+   "n": 80,
    "title": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
    "desc": "NASA’s Curiosity rover surpassed 5,112 Martian days, setting a record for Mars surface missions.",
    "src": "Universe Today",
@@ -1110,7 +1124,7 @@
    "sub": "Space"
   },
   {
-   "n": 80,
+   "n": 81,
    "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
    "desc": "The International Space Station crew carried out experiments, relocated a Dragon spacecraft and performed repair spacewalks in December.",
    "src": "NASASpaceflight",
@@ -1124,7 +1138,7 @@
    "sub": "Space"
   },
   {
-   "n": 81,
+   "n": 82,
    "title": "APOD - 2027 January 1: An Atlas of the Southern Summer Sky - NASA Science",
    "desc": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
    "src": "NASA",
@@ -1138,7 +1152,7 @@
    "sub": "Space"
   },
   {
-   "n": 82,
+   "n": 83,
    "title": "2027 and Still Counting - NASA Science",
    "desc": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
    "src": "NASA",
@@ -1152,7 +1166,7 @@
    "sub": "Space"
   },
   {
-   "n": 83,
+   "n": 84,
    "title": "The moon looms large in past and future news from space, thanks to NASA’s Artemis ambitions",
    "desc": "Year in Space: Artemis 2, Starship and NASA's Roman Space Telescope were among the stars of 2026 — but there were some unmet expectations as well. Read More",
    "src": "GeekWire",
@@ -1166,7 +1180,7 @@
    "sub": "Space"
   },
   {
-   "n": 84,
+   "n": 85,
    "title": "SpaceX Grok 5 Specializes in Science, Chip Design, Engineering and Coding – NextBigFuture.com",
    "desc": "Grok specializes in recursive improvement, cybersecurity and finance while Claude is better engineering, chip design, hardware design and science. People keep saying Grok 5 is distilled from Anthropic It very clearly isn’t It scores very different in different domains on GDPx Vibes are also differen",
    "src": "Nextbigfuture",
@@ -1180,7 +1194,7 @@
    "sub": "Space"
   },
   {
-   "n": 85,
+   "n": 86,
    "title": "Grok 5 beta launches with faster replies in Grok Bot",
    "desc": "SpaceX launched the Grok 5 beta for Ultra subscribers and invited testers, saying first replies in Grok Bot are about 60% faster.",
    "src": "9to5Mac",
@@ -1194,7 +1208,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 86,
+   "n": 87,
    "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
    "desc": "River AI, founded by former xAI researchers, open-sourced River-1-Base, a 2.66-trillion-parameter language model developed in 60 days.",
    "src": "SiliconANGLE",
@@ -1208,7 +1222,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 87,
+   "n": 88,
    "title": "New York's AI safety law takes effect on Jan. 1 - with $3M fines for repeat violators",
    "desc": "New York’s RAISE Act took effect, imposing AI safety obligations and fines of up to $3 million for repeat violations.",
    "src": "ZDNET",
@@ -1222,7 +1236,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 88,
+   "n": 89,
    "title": "AI is coming up with math that even experts find strange",
    "desc": "Researchers, including former sceptics, say AI systems are producing mathematical ideas that experts find unfamiliar.",
    "src": "TechCrunch",
@@ -1236,7 +1250,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 89,
+   "n": 90,
    "title": "Tesla Optimus Version 3 Picking Up Fruit and Furniture",
    "desc": "Tesla demonstrated its third-generation Optimus humanoid picking up fruit and furniture.",
    "src": "NextBigFuture",
@@ -1250,7 +1264,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 90,
+   "n": 91,
    "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
    "desc": "Chinese lifestyle app Rednote is expanding into AI with its Dots models.",
    "src": "South China Morning Post",
@@ -1264,7 +1278,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 91,
+   "n": 92,
    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "desc": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
    "src": "CNBC",
@@ -1278,7 +1292,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 92,
+   "n": 93,
    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
    "desc": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
    "src": "Ars Technica",
@@ -1292,7 +1306,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 93,
+   "n": 94,
    "title": "New York’s new AI safety law requires developers to report critical incidents within 72 hours",
    "desc": "The law is among the first efforts by US states to regulate AI amid cyber breaches involving AI agents.",
    "src": "The Straits Times",
@@ -1306,7 +1320,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 94,
+   "n": 95,
    "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
    "desc": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
    "src": "The New York Times",
@@ -1320,7 +1334,7 @@
    "sub": "AI & Robotics"
   },
   {
-   "n": 95,
+   "n": 96,
    "title": "World-first: China completes MW-scale seawater green hydrogen trial",
    "desc": "China ran a megawatt-scale seawater hydrogen system for 80 hours, producing hydrogen with 99.99% purity.",
    "src": "Interesting Engineering",
@@ -1334,7 +1348,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 96,
+   "n": 97,
    "title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler",
    "desc": "Xcel Energy signed a 20-year agreement to supply electricity to a hyperscale data centre.",
    "src": "Bloomberg",
@@ -1348,7 +1362,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 97,
+   "n": 98,
    "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
    "desc": "Electric vehicles, data centres and summer heat pushed UK electricity demand up for the third consecutive year.",
    "src": "Carbon Brief",
@@ -1362,7 +1376,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 98,
+   "n": 99,
    "title": "Chile grid restrictions could increase renewable curtailment by 20%",
    "desc": "Chile’s new grid operating measures could increase the amount of renewable electricity that goes unused.",
    "src": "pv magazine",
@@ -1376,7 +1390,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 99,
+   "n": 100,
    "title": "China tests EV batteries in simulated -58°F cold and strong winds",
    "desc": "Battery maker CATL built a facility that tests electric-vehicle battery packs in extreme cold and strong winds.",
    "src": "Interesting Engineering",
@@ -1390,7 +1404,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 100,
+   "n": 101,
    "title": "AutoFlight's 2-Ton-Class eVTOL Sets New World Range Record with 905.6 km Flight",
    "desc": "AutoFlight’s two-tonne-class hybrid eVTOL completed a continuous 905.6 km flight.",
    "src": "PR Newswire",
@@ -1404,7 +1418,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 101,
+   "n": 102,
    "title": "Can a Robotic Puppy Offer Companionship? Tombot Prepares First Shipments",
    "desc": "When Alzheimer’s disease made it unsafe for his mother to keep her dog, Tom Stevens began searching for an alternative. His search eventually led to the founding of Tombot in 2017 and the development of Jennie, a fully autonomous robotic puppy designed to provide companionship. The California-based ",
    "src": "Eenewseurope",
@@ -1418,7 +1432,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 102,
+   "n": 103,
    "title": "Energy investing outlook for 2027: Four themes to watch",
    "desc": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
    "src": "CNBC",
@@ -1432,7 +1446,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 103,
+   "n": 104,
    "title": "2026 Cadillac Lyriq-V review: The best Cadillac I've reviewed",
    "desc": "I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the Optiq and the Vistiq . It’s the one I preferred: well balanced, comfortable, and seriously quick. It’s not perfect, though, starting with its efficiency. more…",
    "src": "Electrek",
@@ -1446,7 +1460,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 104,
+   "n": 105,
    "title": "Xi says ‘historic’ meeting with Trump, Putin positive for global stability",
    "desc": "The three leaders had pledged UN reform and lower nuclear risks.",
    "src": "The Straits Times",
@@ -1460,7 +1474,7 @@
    "sub": "Energy & Nuclear"
   },
   {
-   "n": 105,
+   "n": 106,
    "title": "US NIST Is Accelerating The Transition To Post-quantum Cryptography",
    "desc": "NIST is speeding up the migration to post-quantum cryptography because of advances in cryptanalysis and a new executive order.",
    "src": "Quantum Zeitgeist",
@@ -1474,7 +1488,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 106,
+   "n": 107,
    "title": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
    "desc": "The MINIONs compiler reduces error rates of quantum programs running on IBM chips.",
    "src": "Quantum Zeitgeist",
@@ -1488,7 +1502,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 107,
+   "n": 108,
    "title": "Reversing Quantum Scrambling Images Magnetic Fields Across 49 Qubits",
    "desc": "Researchers imaged two-dimensional magnetic fields by reversing quantum scrambling across 49 qubits.",
    "src": "Quantum Zeitgeist",
@@ -1502,7 +1516,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 108,
+   "n": 109,
    "title": "IBM And Columbia Prove Quantum ‘magic’ Hierarchy Stops At Its Fourteenth Level",
    "desc": "IBM and Columbia researchers proved that adding layers to a specific class of quantum computation stops providing added benefit.",
    "src": "Quantum Zeitgeist",
@@ -1516,7 +1530,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 109,
+   "n": 110,
    "title": "Flaws Found In Five Of Six Post-quantum Voting Prototypes",
    "desc": "Researchers mapping post-quantum voting systems found flaws in many electronic voting prototypes.",
    "src": "Quantum Zeitgeist",
@@ -1530,7 +1544,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 110,
+   "n": 111,
    "title": "Algorithm Cuts Three-qubit Circuits To 16 CNOT Gates",
    "desc": "A new algorithm constructs three-qubit quantum circuits using at most 16 CNOT gates.",
    "src": "Quantum Zeitgeist",
@@ -1544,7 +1558,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 111,
+   "n": 112,
    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
    "desc": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
    "src": "CNBC",
@@ -1558,7 +1572,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 112,
+   "n": 113,
    "title": "Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network",
    "desc": "Insider Brief Hong Kong Polytechnic University (PolyU) established a 150-kilometer quantum chip-based encryption network spanning eastern and western Hong Kong in collaboration with China Mobile Hong Kong and Hong Kong Broadband Network. Powered by 6.7 GHz quantum chips, the network integrates quant",
    "src": "Thequantuminsider",
@@ -1572,7 +1586,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 113,
+   "n": 114,
    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
    "desc": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
    "src": "Ars Technica",
@@ -1586,7 +1600,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 114,
+   "n": 115,
    "title": "Hybrid Quantum Sensor Improves Detection of Magnetic Field Strength And Direction",
    "desc": "Insider Brief Hebrew University of Jerusalem researchers developed a hybrid sensor combining diamond defects and rubidium vapor to improve measurements of magnetic field strength and direction. Laboratory tests showed the hybrid system roughly doubled sensitivity to magnetic field strength and tripl",
    "src": "Thequantuminsider",
@@ -1600,7 +1614,7 @@
    "sub": "Quantum"
   },
   {
-   "n": 115,
+   "n": 116,
    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
    "desc": "Samsung, imec and ASML demonstrated curved chip interconnects at an 18 nm pitch using high-NA EUV lithography.",
    "src": "Tom's Hardware",
@@ -1614,7 +1628,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 116,
+   "n": 117,
    "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
    "desc": "SK Hynix is developing denser cross-point memory intended to fill the gap between DRAM and NAND.",
    "src": "DigiTimes",
@@ -1628,7 +1642,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 117,
+   "n": 118,
    "title": "South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps",
    "desc": "Three South Korean organizations demonstrated a hybrid edge AI chip designed to adapt to changing models.",
    "src": "DigiTimes",
@@ -1642,7 +1656,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 118,
+   "n": 119,
    "title": "ETH Zurich Framework Delivers Up To 2.0× Faster GEMM On Tile-Based Accelerators",
    "desc": "ETH Zurich developed an automated framework that makes matrix multiplication up to twice as fast on tile-based accelerators.",
    "src": "Quantum Zeitgeist",
@@ -1656,7 +1670,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 119,
+   "n": 120,
    "title": "Will Chinese tech giants keep going with their massive AI spending in 2027?",
    "desc": "Chinese tech giants’ massive spending spree on artificial intelligence – estimated by global equity research firm Bernstein to be US$174 billion in 2026 – is expected to reach a turning point in 2027, as uncertainty over how strictly the US will enforce new curbs on overseas chip access leaves analy",
    "src": "South China Morning Post",
@@ -1670,7 +1684,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 120,
+   "n": 121,
    "title": "The rise of the alt AI accelerators",
    "desc": "Nothing like a GPU shortage to focus minds and open pockets",
    "src": "The Register",
@@ -1684,7 +1698,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 121,
+   "n": 122,
    "title": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
    "desc": "The company also expects “limited” impact from the US semiconductor export controls.",
    "src": "The Straits Times",
@@ -1698,7 +1712,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 122,
+   "n": 123,
    "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan ",
    "desc": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
    "src": "Tomshardware",
@@ -1712,7 +1726,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 123,
+   "n": 124,
    "title": "Taiwan president says ‘Taiwan is Taiwan, China is China’ after Trump remark",
    "desc": "Lai also pointed to investments by TSMC in the US as proof of Taiwan’s separate status from China.",
    "src": "The Straits Times",
@@ -1726,7 +1740,7 @@
    "sub": "Semiconductors"
   },
   {
-   "n": 124,
+   "n": 125,
    "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
    "desc": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRA",
    "src": "IEEE Spectrum",
