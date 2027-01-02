@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "updated_at": "2027-01-02T09:17:01-0500",
+ "updated_at": "2027-01-02T10:25:13-0500",
  "built_at": "2027-01-02T05:36:32-0500",
  "stories": [
   {
@@ -944,6 +944,38 @@
    "new": true,
    "region": "Africa",
    "topic": "Society & justice",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 60,
+   "title": "Falling Iranian missile debris kills several across the Middle East",
+   "desc": "Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+   "dt": "Jan 2",
+   "img": "b5d96aca41.jpg",
+   "id": "ub5d96aca41",
+   "added_at": "2027-01-02T10:25:13-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Geopolitics & conflict",
+   "cat": "Africa",
+   "sub": ""
+  },
+  {
+   "n": 61,
+   "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+   "desc": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for re",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+   "dt": "Jan 1",
+   "img": "",
+   "id": "udfd117513a",
+   "added_at": "2027-01-02T10:25:13-0500",
+   "new": true,
+   "region": "Africa",
+   "topic": "Geopolitics & conflict",
    "cat": "Africa",
    "sub": ""
   }
